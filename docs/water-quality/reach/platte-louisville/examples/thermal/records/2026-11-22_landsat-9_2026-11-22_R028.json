@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "kind": "water_temperature",
+  "reachId": "platte-louisville",
+  "date": "2026-11-22",
+  "datetimeUtc": "2026-11-22T17:06:06+00:00",
+  "sceneId": "platte-louisville:landsat-9_2026-11-22_R028",
+  "platform": "landsat-9",
+  "window": {
+    "pixels": 109,
+    "waterPixels": 107,
+    "surfaceTemperatureK": 280.631
+  },
+  "estimate": {
+    "target": "water_temperature",
+    "unit": "°C",
+    "level": "estimated",
+    "value": 7.48,
+    "interval": {
+      "low": 4.69,
+      "high": 10.27,
+      "coverage": 0.9,
+      "method": "split_conformal_absolute"
+    },
+    "modelId": "W1:water_temperature:core:platte-louisville",
+    "modelVersion": "1",
+    "modelCardSha256": "d563bb7e4283205b61f27c5a1c37c112dc2051eef5c64499c58128aab4962c78",
+    "basis": "preregistered_lockbox_site"
+  },
+  "provenance": {
+    "collection": "landsat-c2-l2",
+    "stacItems": [
+      {
+        "id": "LC09_L2SP_028031_20261122_02_T1",
+        "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC09_L2SP_028031_20261122_02_T1"
+      },
+      {
+        "id": "LC09_L2SP_028032_20261122_02_T1",
+        "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC09_L2SP_028032_20261122_02_T1"
+      }
+    ],
+    "codeCommit": "0c3c48bc7d2fee71588e0c62060a0d94bd383f8c",
+    "processingParamsSha256": "ab4acf3163454fe0e08fb676dbf4ccfecb8d08d1fbc97153a8123f0765f67507"
+  },
+  "recordSha256": "5543134a8cbc704d63c78065b602a8ab9935d3fa10c063382e4cb89725bc45d5"
+}

@@ -430,5 +430,29 @@
       "modelCardSha256": "d563bb7e4283205b61f27c5a1c37c112dc2051eef5c64499c58128aab4962c78",
       "basis": "preregistered_lockbox_site"
     }
+  },
+  {
+    "date": "2026-11-22",
+    "sceneId": "platte-louisville:landsat-9_2026-11-22_R028",
+    "file": "records/2026-11-22_landsat-9_2026-11-22_R028.json",
+    "recordSha256": "5543134a8cbc704d63c78065b602a8ab9935d3fa10c063382e4cb89725bc45d5",
+    "platform": "landsat-9",
+    "waterPixels": 107,
+    "estimate": {
+      "target": "water_temperature",
+      "unit": "\u00b0C",
+      "level": "estimated",
+      "value": 7.48,
+      "interval": {
+        "low": 4.69,
+        "high": 10.27,
+        "coverage": 0.9,
+        "method": "split_conformal_absolute"
+      },
+      "modelId": "W1:water_temperature:core:platte-louisville",
+      "modelVersion": "1",
+      "modelCardSha256": "d563bb7e4283205b61f27c5a1c37c112dc2051eef5c64499c58128aab4962c78",
+      "basis": "preregistered_lockbox_site"
+    }
   }
 ]

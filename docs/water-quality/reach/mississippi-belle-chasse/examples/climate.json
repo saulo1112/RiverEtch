@@ -6,7 +6,7 @@
     "url": "https://waterdata.usgs.gov/monitoring-location/USGS-07374525/"
   },
   "source": "USGS Water Data, daily mean values (OGC API)",
-  "through": "2026-11-29",
+  "through": "2026-11-30",
   "rules": {
     "coverage": 0.9,
     "lowWindowDays": 7,
@@ -258,7 +258,7 @@
       },
       {
         "year": 2026,
-        "days": 265,
+        "days": 266,
         "complete": false,
         "toDate": true,
         "provisional": true,
@@ -1381,10 +1381,10 @@
       ]
     },
     "latest": {
-      "day": "2026-11-29",
-      "value": 4927.1,
+      "day": "2026-11-30",
+      "value": 5125.3,
       "provisional": true,
-      "higherShare": 0.94,
+      "higherShare": 0.92,
       "values": 111
     }
   },
@@ -1716,7 +1716,7 @@
         "year": 2026,
         "complete": false,
         "toDate": true,
-        "low": 63,
+        "low": 64,
         "high": 0,
         "warm": null,
         "warmComplete": false,

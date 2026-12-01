@@ -1,0 +1,163 @@
+{
+  "schema": "riveretch.along-temperature.v1",
+  "reach": "platte-louisville",
+  "sceneId": "platte-louisville:landsat-9_2026-11-22_R028",
+  "date": "2026-11-22",
+  "thermalRecordSha256": "5543134a8cbc704d63c78065b602a8ab9935d3fa10c063382e4cb89725bc45d5",
+  "planSha256": "b8dd8664e8d651c8a5a0acaf7b491ed4d4970b1eeb327c80307e19f19cca70b3",
+  "card": "docs/water-quality/results/models/platte-louisville/water_temperature.json",
+  "modelCardSha256": "d563bb7e4283205b61f27c5a1c37c112dc2051eef5c64499c58128aab4962c78",
+  "modelId": "W1:water_temperature:core:platte-louisville",
+  "items": [
+    {
+      "id": "LC09_L2SP_028031_20261122_02_T1"
+    },
+    {
+      "id": "LC09_L2SP_028032_20261122_02_T1"
+    }
+  ],
+  "windows": [
+    {
+      "id": "w01",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w02",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w03",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w04",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w05",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w06",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w07",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w08",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w09",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w10",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w11",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w12",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w13",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w14",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w15",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w16",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w17",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w18",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w19",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w20",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w21",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w22",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w23",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w24",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w25",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w26",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w27",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w28",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w29",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w30",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w31",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w32",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w33",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w34",
+      "temperatureClass": "under_10"
+    },
+    {
+      "id": "w35",
+      "temperatureClass": "under_10"
+    }
+  ],
+  "codeCommit": "0c3c48bc7d2fee71588e0c62060a0d94bd383f8c",
+  "recordSha256": "4784428d7a2965dd8c14e25048f6e8ec270fecdeec0fe654b4b74b6113bf10c5"
+}
