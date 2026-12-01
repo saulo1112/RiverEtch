@@ -159,6 +159,7 @@
     "sentinel-2c_2026-11-07_R083": "recorded",
     "sentinel-2c_2026-11-10_R126": "recorded",
     "sentinel-2c_2026-11-20_R126": "not observable",
-    "sentinel-2c_2026-11-27_R083": "not observable"
+    "sentinel-2c_2026-11-27_R083": "not observable",
+    "sentinel-2c_2026-11-30_R126": "not observable"
   }
 }

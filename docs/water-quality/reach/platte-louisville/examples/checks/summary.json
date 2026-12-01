@@ -12,5 +12,5 @@
   "station": "USGS-06805500",
   "unit": "FNU",
   "note": "report-only; never a level (values may be provisional); --since: scenes before the card's commit too (their approved values were in the lock box)",
-  "checksSha256": "838dc934aefc8975d5d773fe03765283ef70f32bb7e557cc0e40849ff5f12d3d"
+  "checksSha256": "927ccefd307510bd334f75f5ea95d18ea8ffd71a5b5e69690627a1ef9879da9d"
 }
