@@ -1,10 +1,10 @@
-{"args":"ledger upgrade","exit":0,"last":"attested  docs/ledgers/ots/terrachain_platte-louisville_daily-record.132.ots"}
-{"args":"reach score --site all","exit":0,"last":"platte-louisville: {'t0': '2026-10-19T23:21:00+00:00', 'claims': 39, 'added': {}, 'skipped': {'retrospective: acquired before T0': 33, 'scored on a provisional value; not approved yet': 4, 'abstained': 1, 'no gauge value (final)': 1}}"}
-{"args":"reach run --site all","exit":0,"last":"firat-birecik: 0 records, 0 skipped, 0 failed, ~0.00 GB"}
+{"args":"ledger upgrade","exit":0,"last":"attested  docs/ledgers/ots/terrachain_platte-louisville_water-temperature.19.ots"}
+{"args":"reach score --site all","exit":0,"last":"platte-louisville: {'t0': '2026-10-19T23:21:00+00:00', 'claims': 40, 'added': {'no gauge value (final)': 1}, 'skipped': {'retrospective: acquired before T0': 33, 'scored on a provisional value; not approved yet': 4, 'abstained': 1, 'no gauge value (final)': 1}}"}
+{"args":"reach run --site all","exit":0,"last":"firat-birecik: 0 records, 1 skipped, 0 failed, ~0.00 GB"}
 {"args":"reach thermal --site mississippi-belle-chasse","exit":0,"last":"mississippi-belle-chasse: {'passes': 2, 'recorded': 0, 'checked': 22}"}
 {"args":"reach context --site mississippi-belle-chasse","exit":0,"last":"mississippi-belle-chasse: {'context_rows': 66}"}
 {"args":"reach render --site mississippi-belle-chasse","exit":0,"last":"mississippi-belle-chasse: {'maps': 44, 'drawn': 0, 'missing': []}"}
-{"args":"reach thermal --site platte-louisville","exit":0,"last":"platte-louisville: {'passes': 2, 'recorded': 1, 'checked': 19}"}
+{"args":"reach thermal --site platte-louisville","exit":0,"last":"platte-louisville: {'passes': 2, 'recorded': 0, 'checked': 19}"}
 {"args":"reach context --site platte-louisville","exit":0,"last":"platte-louisville: {'context_rows': 106}"}
 {"args":"reach render --site platte-louisville","exit":0,"last":"platte-louisville: {'maps': 21, 'drawn': 0, 'missing': []}"}
 {"args":"reach reread --site mississippi-st-joseph","exit":0,"last":"mississippi-st-joseph: 0 records, 0 skipped, 0 failed, ~0.00 GB"}
@@ -16,19 +16,19 @@
 {"args":"reach along --site mississippi-st-joseph","exit":0,"last":"mississippi-st-joseph: 0 records, 0 failed"}
 {"args":"reach along --site firat-birecik","exit":0,"last":"firat-birecik: 0 records, 0 failed"}
 {"args":"reach along-temperature --site mississippi-belle-chasse","exit":0,"last":"mississippi-belle-chasse: 0 records, 0 failed"}
-{"args":"reach along-temperature --site platte-louisville","exit":0,"last":"platte-louisville: 1 records, 0 failed"}
+{"args":"reach along-temperature --site platte-louisville","exit":0,"last":"platte-louisville: 0 records, 0 failed"}
 {"args":"reach check --site all --since 2026-01-01","exit":0,"last":"platte-louisville: CheckSummary(since='2026-01-01T00:00:00+00:00', rows=17, paired=11, mdsa=40.54302566146881, sspb=3.5628426395938995, approvals={'Approved': 2, 'Provisional': 9})"}
 {"args":"reach examples --site mississippi-belle-chasse --all-records","exit":0,"last":"mississippi-belle-chasse: /home/runner/work/RiverEtch/RiverEtch/docs/water-quality/reach/mississippi-belle-chasse/examples"}
 {"args":"reach examples --site platte-louisville --all-records","exit":0,"last":"platte-louisville: /home/runner/work/RiverEtch/RiverEtch/docs/water-quality/reach/platte-louisville/examples"}
 {"args":"reach examples --site mississippi-st-joseph --all-records","exit":0,"last":"mississippi-st-joseph: /home/runner/work/RiverEtch/RiverEtch/docs/water-quality/reach/mississippi-st-joseph/examples"}
 {"args":"reach examples --site firat-birecik --all-records","exit":0,"last":"firat-birecik: /home/runner/work/RiverEtch/RiverEtch/docs/water-quality/reach/firat-birecik/examples"}
 {"args":"reach examples --site missouri-hermann","exit":0,"last":"missouri-hermann: /home/runner/work/RiverEtch/RiverEtch/docs/water-quality/reach/missouri-hermann/examples"}
-{"args":"reach daily-record --site mississippi-belle-chasse","exit":0,"last":"mississippi-belle-chasse: 1 years sealed, 18 unchanged, through 2026-11-30"}
-{"args":"reach daily-record --site platte-louisville","exit":0,"last":"platte-louisville: 1 years sealed, 73 unchanged, through 2026-11-30"}
-{"args":"reach daily-record --site mississippi-st-joseph","exit":0,"last":"mississippi-st-joseph: 1 years sealed, 18 unchanged, through 2026-11-30"}
-{"args":"reach daily-record --site firat-birecik","exit":0,"last":"firat-birecik: 0 years sealed, 30 unchanged, through 2026-11-30"}
-{"args":"reach climate --site mississippi-belle-chasse --snapshot","exit":0,"last":"mississippi-belle-chasse: {'days': {'00060': 6280}, 'through': '2026-11-30', 'rankedYears': 16}"}
-{"args":"reach climate --site platte-louisville --snapshot","exit":0,"last":"platte-louisville: {'days': {'00010': 200, '00060': 26846}, 'through': '2026-11-30', 'rankedYears': 72}"}
-{"args":"reach climate --site mississippi-st-joseph --snapshot","exit":0,"last":"mississippi-st-joseph: {'days': {'00060': 6906}, 'through': '2026-11-30', 'rankedYears': 18}"}
-{"args":"reach climate --site firat-birecik --snapshot","exit":0,"last":"firat-birecik: {'days': {'river_discharge': 10926}, 'through': '2026-11-30', 'rankedYears': 29}"}
-{"args":"ledger stamp","exit":0,"last":"stamped   docs/ledgers/ots/terrachain_mississippi-st-joseph_daily-record.59.ots"}
+{"args":"reach daily-record --site mississippi-belle-chasse","exit":0,"last":"mississippi-belle-chasse: 1 years sealed, 18 unchanged, through 2026-12-01"}
+{"args":"reach daily-record --site platte-louisville","exit":0,"last":"platte-louisville: 1 years sealed, 73 unchanged, through 2026-12-01"}
+{"args":"reach daily-record --site mississippi-st-joseph","exit":0,"last":"mississippi-st-joseph: 1 years sealed, 18 unchanged, through 2026-12-01"}
+{"args":"reach daily-record --site firat-birecik","exit":0,"last":"firat-birecik: 1 years sealed, 29 unchanged, through 2026-12-01"}
+{"args":"reach climate --site mississippi-belle-chasse --snapshot","exit":0,"last":"mississippi-belle-chasse: {'days': {'00060': 6281}, 'through': '2026-12-01', 'rankedYears': 16}"}
+{"args":"reach climate --site platte-louisville --snapshot","exit":0,"last":"platte-louisville: {'days': {'00010': 200, '00060': 26847}, 'through': '2026-12-01', 'rankedYears': 72}"}
+{"args":"reach climate --site mississippi-st-joseph --snapshot","exit":0,"last":"mississippi-st-joseph: {'days': {'00060': 6907}, 'through': '2026-12-01', 'rankedYears': 18}"}
+{"args":"reach climate --site firat-birecik --snapshot","exit":0,"last":"firat-birecik: {'days': {'river_discharge': 10927}, 'through': '2026-12-01', 'rankedYears': 29}"}
+{"args":"ledger stamp","exit":0,"last":"stamped   docs/ledgers/ots/terrachain_firat-birecik_daily-record.70.ots"}
