@@ -7,7 +7,7 @@
     "context": true
   },
   "source": "USGS Water Data, daily mean values (OGC API)",
-  "through": "2026-12-02",
+  "through": "2026-12-03",
   "rules": {
     "coverage": 0.9,
     "lowWindowDays": 7,
@@ -259,14 +259,14 @@
       },
       {
         "year": 2026,
-        "days": 333,
+        "days": 334,
         "complete": false,
         "toDate": true,
         "provisional": true,
         "peak": 26419.6,
         "peakDay": "2026-07-07",
-        "low7": 7621.3,
-        "low7Day": "2026-12-02",
+        "low7": 7544.4,
+        "low7Day": "2026-12-03",
         "peakRank": null,
         "low7Rank": null
       }
@@ -1382,10 +1382,10 @@
       ]
     },
     "latest": {
-      "day": "2026-12-02",
-      "value": 7362.4,
+      "day": "2026-12-03",
+      "value": 7787.1,
       "provisional": true,
-      "higherShare": 0.9,
+      "higherShare": 0.81,
       "values": 126
     }
   },
