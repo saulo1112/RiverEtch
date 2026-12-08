@@ -1,16 +1,16 @@
 {
   "since": "2026-01-01T00:00:00+00:00",
-  "rows": 40,
-  "paired": 28,
-  "mdsa": 16.393478329958455,
-  "sspb": -1.9216532541628473,
+  "rows": 41,
+  "paired": 29,
+  "mdsa": 15.231180366568232,
+  "sspb": 0.8371794871794958,
   "approvals": {
     "Approved": 0,
-    "Provisional": 28
+    "Provisional": 29
   },
   "site": "mississippi-belle-chasse",
   "station": "USGS-07374525",
   "unit": "FNU",
   "note": "report-only; never a level (values may be provisional); --since: scenes before the card's commit too (their approved values were in the lock box)",
-  "checksSha256": "d301b97a7a56966cd628b5c7bb76a8ce0b3ad5a6b39827c1a91ebcc7fd0a9b0f"
+  "checksSha256": "2534805e8eedca255f7a71a5a9185a193334bb214e48ca310c657d8be9644832"
 }

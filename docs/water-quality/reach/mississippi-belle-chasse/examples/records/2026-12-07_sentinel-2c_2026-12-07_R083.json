@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 2,
+  "reachId": "mississippi-belle-chasse",
+  "date": "2026-12-07",
+  "sceneId": "mississippi-belle-chasse:sentinel-2c_2026-12-07_R083",
+  "stacItemIds": [
+    "S2C_15RYP_20261207_0_L2A",
+    "S2C_16RBU_20261207_0_L2A"
+  ],
+  "indices": {
+    "ndti": {
+      "upstream": -0.0433,
+      "downstream": -0.0515,
+      "reach": -0.0474,
+      "delta": -0.0082,
+      "zScore": {
+        "rule": "D0",
+        "upstream": -0.87,
+        "downstream": -0.77,
+        "delta": 0.04
+      }
+    },
+    "nirRed": {
+      "upstream": 0.117,
+      "downstream": 0.0936,
+      "reach": 0.1053,
+      "delta": -0.0234,
+      "zScore": {
+        "rule": "D0",
+        "upstream": -1.13,
+        "downstream": -1.03,
+        "delta": 0.55
+      }
+    }
+  },
+  "verdict": {
+    "rule": "D0",
+    "threshold": 3.0,
+    "anomalous": false,
+    "signals": []
+  },
+  "rain": {
+    "point": true,
+    "catchment": null,
+    "union": "yes"
+  },
+  "estimates": [
+    {
+      "target": "turbidity",
+      "unit": "FNU",
+      "level": "validated",
+      "value": 23.27,
+      "interval": {
+        "low": 16.0,
+        "high": 33.86,
+        "coverage": 0.9,
+        "method": "mondrian_split_conformal_log"
+      },
+      "relativeClass": null,
+      "modelId": "H3:turbidity:core:mississippi-belle-chasse",
+      "modelVersion": "1",
+      "modelCardSha256": "b7eceb64239d283e0a2bf5c2e7a9a9d5d125c7bc6e5c30b2b9c668ee15881331",
+      "validRange": [
+        7.1,
+        204.5
+      ],
+      "rangeMdsa": 19.7,
+      "abstainReason": null,
+      "basis": "preregistered_lockbox_site",
+      "atmosphericCorrection": {
+        "processor": "sen2cor",
+        "collection": "sentinel-2-l2a",
+        "processingBaseline": [
+          "05.13",
+          "05.13"
+        ]
+      }
+    }
+  ],
+  "climateContext": {
+    "status": "not_run",
+    "signal": null,
+    "modelId": null,
+    "expected": null,
+    "residual": null,
+    "residualZ": null,
+    "label": "not_evaluated",
+    "rule": "climate context not run",
+    "dischargePercentile": null,
+    "ensoPhase": null
+  },
+  "provenance": {
+    "collection": "sentinel-2-l2a",
+    "stacItems": [
+      {
+        "id": "S2C_15RYP_20261207_0_L2A",
+        "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/R/YP/2026/12/S2C_15RYP_20261207_0_L2A/S2C_15RYP_20261207_0_L2A.json",
+        "sha256": null,
+        "retrievedUtc": null
+      },
+      {
+        "id": "S2C_16RBU_20261207_0_L2A",
+        "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/16/R/BU/2026/12/S2C_16RBU_20261207_0_L2A/S2C_16RBU_20261207_0_L2A.json",
+        "sha256": null,
+        "retrievedUtc": null
+      }
+    ],
+    "codeCommit": "0c3c48bc7d2fee71588e0c62060a0d94bd383f8c",
+    "processingParamsSha256": "8a812db0b0802046ad289e44862d746f8b4e6f9e9c7752f7bf8bbc25ed0062f3",
+    "boaOffsetApplied": [
+      true,
+      true
+    ],
+    "processingBaseline": [
+      "05.13",
+      "05.13"
+    ]
+  },
+  "recordSha256": "344e6f03713619d7a7542da12d11358e44af0b583e3daa692142d8c1b3b2fc4d"
+}
