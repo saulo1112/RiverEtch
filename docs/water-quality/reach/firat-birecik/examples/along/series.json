@@ -5938,5 +5938,65 @@
       null,
       null
     ]
+  },
+  {
+    "sceneId": "firat-birecik:sentinel-2c_2026-12-10_R121",
+    "date": "2026-12-10",
+    "recordSha256": "6ab796f17b7df5648ce37fc89058fbc1b8b3058549e57978af02dac555dfb154",
+    "file": "records/2026-12-10_sentinel-2c_2026-12-10_R121.6ab796f17b7d.json",
+    "classes": [
+      "under_30",
+      "under_30",
+      "under_30",
+      null,
+      null,
+      "under_30",
+      "under_30",
+      "under_30",
+      "under_30",
+      "under_30",
+      null,
+      "under_30",
+      "under_30",
+      null,
+      "under_30",
+      "under_30"
+    ],
+    "values": [
+      1.97,
+      1.55,
+      1.74,
+      null,
+      null,
+      1.08,
+      1.29,
+      1.12,
+      1.17,
+      1.09,
+      null,
+      1.06,
+      1.11,
+      null,
+      1.65,
+      1.8
+    ],
+    "reasons": [
+      null,
+      null,
+      null,
+      "log_B04/B02 outside the training range",
+      "log_width_m outside the training range",
+      null,
+      null,
+      null,
+      null,
+      null,
+      "log_B04/B02 outside the training range",
+      null,
+      null,
+      "log_width_m outside the training range",
+      null,
+      null
+    ]
   }
 ]
