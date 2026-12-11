@@ -1394,5 +1394,60 @@
         "fnuClass": "under_30"
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "sceneId": "mississippi-st-joseph:sentinel-2c_2026-12-10_R126",
+    "file": "records/2026-12-10_sentinel-2c_2026-12-10_R126.json",
+    "recordSha256": "9a3740bfca45e6158f547efdf6564833ce54bfab4e5d2b0ee59b437979fa7501",
+    "indices": {
+      "ndti": {
+        "upstream": 0.0662,
+        "downstream": 0.0703,
+        "reach": 0.0683,
+        "delta": 0.0041,
+        "zScore": {
+          "rule": "D0",
+          "upstream": 0.39,
+          "downstream": 0.51,
+          "delta": 0.71
+        }
+      },
+      "nirRed": {
+        "upstream": 0.3024,
+        "downstream": 0.2972,
+        "reach": 0.2998,
+        "delta": -0.0052,
+        "zScore": {
+          "rule": "D0",
+          "upstream": 0.34,
+          "downstream": 0.29,
+          "delta": 0.26
+        }
+      }
+    },
+    "verdict": {
+      "rule": "D0",
+      "threshold": 3.0,
+      "anomalous": false,
+      "signals": []
+    },
+    "rain": {
+      "point": false,
+      "catchment": null,
+      "union": "unknown"
+    },
+    "estimates": [
+      {
+        "target": "turbidity",
+        "unit": "FNU",
+        "level": "unvalidated",
+        "value": 51.8,
+        "interval": null,
+        "relativeClass": null,
+        "abstainReason": null,
+        "fnuClass": "50_to_100"
+      }
+    ]
   }
 ]
