@@ -105,3 +105,5 @@ sentinel-2b_2026-11-14_R112,2026-11-14,2026-11-14T17:22:26+00:00,00300,dissolved
 sentinel-2b_2026-11-14_R112,2026-11-14,2026-11-14T17:22:26+00:00,00630,nitrate plus nitrite (as N),1.79,mg/L,Provisional
 sentinel-2c_2026-11-19_R112,2026-11-19,2026-11-19T17:22:25+00:00,00060,discharge,202.749,m³/s,Provisional
 sentinel-2c_2026-11-19_R112,2026-11-19,2026-11-19T17:22:25+00:00,00065,gage height,1.122,m,Provisional
+sentinel-2a_2026-12-11_R112,2026-12-11,2026-12-11T17:22:27+00:00,00060,discharge,206.571,m³/s,Provisional
+sentinel-2a_2026-12-11_R112,2026-12-11,2026-12-11T17:22:27+00:00,00065,gage height,1.131,m,Provisional
