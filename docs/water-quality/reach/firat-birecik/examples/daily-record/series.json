@@ -292,11 +292,11 @@
  {
   "year": 2026,
   "recordId": "firat-birecik:daily-record:2026",
-  "file": "records/2026_20261213T061704Z.json",
-  "recordSha256": "c1efd5648028d65909b5fcf0d90eb969acdd350306780d0b7d6640d83d2462df",
-  "date": "2026-12-12",
-  "fetchedUtc": "2026-12-13T06:17:04+00:00",
-  "records": 52,
-  "days": 346
+  "file": "records/2026_20261214T052528Z.json",
+  "recordSha256": "aaa5421e0e1e7dd42255bbdc48542e44681996f1362ad0c128e7dc706908f05f",
+  "date": "2026-12-13",
+  "fetchedUtc": "2026-12-14T05:25:28+00:00",
+  "records": 53,
+  "days": 347
  }
 ]
