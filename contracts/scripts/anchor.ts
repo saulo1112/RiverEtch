@@ -1,3 +1,7 @@
+// STEP 4 of 5: ANCHOR (Ethereum). Writes each ledger's head to a contract on the Sepolia testnet.
+// In: each ledger's head (the hash of its last line) and its number of lines.
+// Out: one transaction, and the list of anchors in docs/ledgers/anchors.jsonl.
+
 // Anchors RiverEtch's ledgers on Sepolia from the terminal, with the account in Hardhat's keystore
 // (SEPOLIA_PRIVATE_KEY). The transaction leaves the account directly, with no wallet in between.
 // It reuses the web app's own client, so it anchors exactly what the web app would.

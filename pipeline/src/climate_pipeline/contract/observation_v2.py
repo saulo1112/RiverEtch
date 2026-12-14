@@ -279,6 +279,9 @@ def canonical_json(record: ObservationRecordV2) -> str:
     return json.dumps(data, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
 
 
+# STEP 3 of 5: SEAL (2 of 3). The record's fingerprint.
+# In: a record. Out: the SHA-256 of its canonical JSON (one fixed way to write the same data).
+# Step 5 computes the same hash again in the browser.
 def record_hash(record: ObservationRecordV2) -> str:
     """SHA-256 of the record's canonical JSON.
 

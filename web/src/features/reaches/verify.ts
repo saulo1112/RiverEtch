@@ -1,3 +1,7 @@
+// STEP 5 of 5: CHECK (1 of 2). Anyone can check a record in their own browser.
+// In: the record, its ledger and its model card, as text.
+// Out: whether the hash still matches, the ledger is unbroken and the model card is the same.
+
 // Checks a record in the browser, as `climate-pipeline reach verify` does: its seal (SHA-256 of its
 // canonical JSON), its place in the hash-chained ledger and its model card's hash. "Change one
 // number first" sets the record's estimate to a value the reader picks, in memory, to show that a

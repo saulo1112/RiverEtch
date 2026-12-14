@@ -214,6 +214,9 @@ def scene_rows(rows: list[dict[str, Any]], station: Station, quality: QualityCon
     return {w: s[0] for w, s in full.items()}
 
 
+# STEP 1 of 5: READ. Turns one satellite pass into plain numbers.
+# In: the pass, the reach's river mask and the station's window.
+# Out: a Measure (colour indices, the model's inputs, and why the pass is unusable, if it is).
 def measure(acquisition: Acquisition, reader: MemoReader, result: Stage1Result,
             station: Station | None, window: str, sun: Mapping[str, float],
             quality: QualityConfig, d15: CalibrationConfig,

@@ -476,6 +476,9 @@ class State:
         path.write_text(json.dumps(doc, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
+# STEP 3 of 5: SEAL (3 of 3). Adds the sealed record to the reach's ledger.
+# In: the sealed record. Out: one new line at the end of ledger.jsonl.
+# Each line holds the hash of the line before it, so an old line cannot change unnoticed.
 def append_ledger(path: Path, rec: v2.ObservationRecordV2, file: str, created: str) -> None:
     """Append one record to the ledger; each line names the SHA-256 of the line before.
 

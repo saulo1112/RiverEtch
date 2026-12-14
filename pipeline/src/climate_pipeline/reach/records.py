@@ -157,6 +157,9 @@ def relative_class(value: float, history: Sequence[float]) -> v2.RelativeClass |
 VALUES_PREREGISTRATION = "docs/water-quality/preregistration-values.md"
 
 
+# STEP 2 of 5: ESTIMATE. Turns those numbers into a turbidity reading, or a reason to give none.
+# In: a Measure from step 1 and the river's model card (the trained model and its limits).
+# Out: an Estimate: a value with its 90 % range, a class, or the reason the model abstained.
 def estimate(
     card: Mapping[str, Any] | None, card_sha256: str, target: Target, measure: Measure,
     history: Sequence[float], window: WindowSettings, lab_dir: Path, with_value: bool = False,
@@ -252,6 +255,9 @@ def _ungauged(card: Mapping[str, Any], card_sha256: str, target: Target, measure
     return v2.Estimate.model_validate({**model, "fnuClass": cls})
 
 
+# STEP 3 of 5: SEAL (1 of 3). Builds the final record of the pass and seals it.
+# In: the Measure, its Estimates, the river's frozen history and the rain flags.
+# Out: a record that carries its own SHA-256, so any later edit shows.
 def record(reach_id: str, measure: Measure, baseline: Baseline, estimates: Sequence[v2.Estimate],
            rain: RainFlags, rainy: set[int], screening: ScreeningConfig, threshold: float,
            code_commit: str, params_sha256: str, supersedes: str | None = None

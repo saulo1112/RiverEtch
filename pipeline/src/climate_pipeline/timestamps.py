@@ -1,3 +1,6 @@
+# STEP 4 of 5: ANCHOR (Bitcoin). Proves a ledger already existed at a given time.
+# In: each ledger's head (the hash of its last line, which covers every line above).
+# Out: one .ots proof per head, which leads to a Bitcoin block.
 """Bitcoin timestamps of ledger heads (OpenTimestamps; rule v2, prospective-v2.md).
 
 A head is the SHA-256 of a ledger's last line; each line names the one before, so the head commits
