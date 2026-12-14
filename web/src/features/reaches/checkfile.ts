@@ -1,3 +1,4 @@
+// Serves STEP 5 of 5 (CHECK) for one record or table that someone was sent.
 // "Check a file": a RiverEtch record (JSON) or series (CSV) that reached someone outside the site
 // is compared, in their browser, with the reach's sealed records and its ledger. A record is
 // identical when its content matches its fingerprint, the fingerprint is a line of the ledger

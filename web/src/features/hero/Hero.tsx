@@ -1,3 +1,4 @@
+// The first screen: the 3D Earth, the stars and the satellite, with the text on top.
 import "./hero.css";
 import "./drag.css";
 

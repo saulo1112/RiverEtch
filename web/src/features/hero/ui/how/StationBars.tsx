@@ -1,3 +1,4 @@
+// Bars for each station: the satellite's error beside the error of guessing the usual value.
 import { useState } from "react";
 
 import { CASE_COPY, LEVEL_LABELS } from "../../../case/content.ts";

@@ -1,3 +1,4 @@
+// Goes with STEP 4 of 5 (ANCHOR): writes the list of anchors again, from the contract alone.
 // Rebuilds docs/ledgers/anchors.jsonl from the LedgerAnchor's state, read-only, through a public
 // Sepolia RPC (no key, no keystore, no transaction). `anchor.ts` does the same after anchoring.
 //

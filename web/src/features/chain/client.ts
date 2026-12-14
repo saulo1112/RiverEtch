@@ -1,3 +1,4 @@
+// Serves STEPS 4 and 5 of 5: anchor.ts writes through it, the browser reads through it.
 // Reads and writes the ledger anchor through ethers v6.
 import { Contract, id, type ContractRunner } from "ethers";
 
@@ -34,6 +35,7 @@ export async function readAnchors(
   label: string,
 ): Promise<ChainAnchor[]> {
   const target = contract(address, runner);
+  // The contract knows a ledger by the hash of its label (keccak256), not by the label itself.
   const subject = id(label);
   const total = Number(await call<bigint>(target, "count", subject));
   const rows = await Promise.all(

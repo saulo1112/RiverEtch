@@ -1,3 +1,4 @@
+// The Skip button shown while the camera flies from the globe to a river.
 import { SkipForward } from "lucide-react";
 
 /** Props of {@link SkipButton}. */

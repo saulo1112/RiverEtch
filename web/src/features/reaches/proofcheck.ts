@@ -1,3 +1,4 @@
+// Serves STEP 5 of 5 (CHECK) for a whole file that someone was sent.
 // "Check a file": a RiverEtch export (.zip), a CSV or a record (JSON) someone was sent, checked in
 // the browser against the site's own sealed records. Nothing inside the file is trusted: each row
 // is found by its fingerprint in the site's record list, compared cell by cell with the site's

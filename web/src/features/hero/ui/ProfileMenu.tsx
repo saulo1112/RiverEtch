@@ -1,3 +1,4 @@
+// The profile menu: a demo user (not a real account) and the optional wallet.
 import { focusForVisitor } from "../../ui/modality.ts";
 import { UserRound } from "lucide-react";
 import { useCallback, useEffect, useId, useRef, useState, type FocusEvent } from "react";

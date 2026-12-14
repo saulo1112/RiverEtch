@@ -1,3 +1,4 @@
+// Serves STEP 5 of 5 (CHECK).
 // What "Export with proof" and "Check a file" read in the browser: a reach's published files, its
 // record lists' posts on Ethereum (through the visitor's own wallet on the test network, else a
 // public node; null when neither answers, so nothing is shown as checked), the Bitcoin timestamps

@@ -1,3 +1,4 @@
+// Shown for the years before 2026: says that they were recomputed later and are not sealed.
 import { Download } from "lucide-react";
 
 import type { ReachData } from "../../reaches/types.ts";

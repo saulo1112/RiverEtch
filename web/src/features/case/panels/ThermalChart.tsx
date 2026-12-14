@@ -1,3 +1,4 @@
+// The year's water temperature from Landsat, beside the gauge's own value.
 import { useState, type KeyboardEvent } from "react";
 
 import { thermalValidatedAt } from "../../reaches/scene.ts";

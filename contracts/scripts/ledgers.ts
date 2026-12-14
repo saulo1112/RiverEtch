@@ -1,3 +1,4 @@
+// Serves STEP 4 of 5 (ANCHOR).
 // The ledgers RiverEtch anchors on Sepolia, and the anchoring log rebuilt from the contract.
 // Shared by `anchor.ts` (sends the anchors) and `anchor-log.ts` (read-only).
 //
@@ -49,7 +50,7 @@ export const REACHES_ANCHORED = ["mississippi-belle-chasse", "platte-louisville"
 /** The ungauged reaches: their observations only (no gauge, so no outcomes). */
 export const REACHES_UNGAUGED = ["mississippi-st-joseph", "firat-birecik"] as const;
 
-/** The anchoring log (a mirror of the chain's events). */
+/** The anchoring log (a mirror of the contract's state). */
 export const LOG = new URL("docs/ledgers/anchors.jsonl", ROOT);
 
 const ANCHOR = new Interface(LEDGER_ANCHOR_ABI);
@@ -186,7 +187,7 @@ export async function anchorsFromChain(
 }
 
 /**
- * Rewrites the anchoring log from the chain's events.
+ * Rewrites the anchoring log from the contract's state.
  *
  * @param provider - A Sepolia provider.
  * @param address - The contract.

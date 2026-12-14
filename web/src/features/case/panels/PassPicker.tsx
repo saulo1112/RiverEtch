@@ -1,3 +1,4 @@
+// A calendar of the satellite passes, one month at a time.
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
 

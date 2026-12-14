@@ -1,3 +1,4 @@
+// Serves STEP 5 of 5 (CHECK).
 // A small zip writer and reader for "Export with proof" and "Check a file", with no dependency.
 // The writer stores each file as it is (no compression: the export is a few hundred kilobytes of
 // text, and a stored zip is simple enough to check by hand). The reader opens stored files and,

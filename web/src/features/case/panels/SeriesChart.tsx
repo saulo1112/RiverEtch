@@ -1,3 +1,4 @@
+// The year's turbidity chart, one point per pass.
 import { useState, type KeyboardEvent } from "react";
 
 import { classEdges, classSpan, gaugeAt, isUngauged, turbidity } from "../../reaches/scene.ts";

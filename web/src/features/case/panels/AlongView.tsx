@@ -1,3 +1,4 @@
+// A grid of the whole river over the year: one column per pass, one row per stretch of river.
 import { useState, type KeyboardEvent, type PointerEvent } from "react";
 
 import {

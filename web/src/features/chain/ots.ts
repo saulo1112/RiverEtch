@@ -1,3 +1,4 @@
+// Serves STEP 5 of 5 (CHECK): follows a Bitcoin proof file (.ots) to its block.
 // OpenTimestamps proofs (rule v2, docs/water-quality/prospective-v2.md), read in the browser: parse a
 // detached `.ots` file, replay its hash path from the file digest to each attestation, and check a
 // Bitcoin attestation against a block header. Pure and synchronous; the format is
@@ -170,5 +171,6 @@ export interface BlockHeader {
  * @returns True when they match.
  */
 export function attests(a: Attestation & { kind: "bitcoin" }, header: BlockHeader): boolean {
+  // Explorers print the Merkle root with its bytes in reverse order.
   return header.height === a.height && bytesToHex(a.msg.slice().reverse()) === header.merkleRoot;
 }

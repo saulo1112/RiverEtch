@@ -1,3 +1,4 @@
+// Serves STEP 5 of 5 (CHECK): packs readings with their proofs, so others can check them.
 // "Export with proof": a reach's sealed readings as one zip, with what proves they have not
 // changed since they were fixed. Each dataset (turbidity, water temperature, and both along the
 // river) becomes a CSV whose every row carries its record's fingerprint (recordSha256), its cells

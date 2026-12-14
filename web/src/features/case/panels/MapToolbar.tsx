@@ -1,3 +1,4 @@
+// The map's top bar: which layer to show, comparing two passes, and downloads.
 import { Columns2, Download, Layers, X } from "lucide-react";
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 

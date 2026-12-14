@@ -1,3 +1,5 @@
+// The main card of a case: the reading, its range, whether it is sealed and anchored, and how
+// far off it tends to be.
 import {
   Anchor,
   ArrowLeft,

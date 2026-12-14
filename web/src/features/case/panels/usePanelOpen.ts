@@ -1,3 +1,4 @@
+// Remembers which panels the visitor left open.
 import { useState } from "react";
 
 /** The case view's panels that fold to a summary. */

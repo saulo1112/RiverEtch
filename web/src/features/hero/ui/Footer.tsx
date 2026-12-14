@@ -1,3 +1,4 @@
+// The first screen's bottom row: how many readings are sealed, the daily run's status and credits.
 import { ArrowUpRight } from "lucide-react";
 import { useEffect, useState } from "react";
 

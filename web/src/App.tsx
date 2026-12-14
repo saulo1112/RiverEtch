@@ -1,3 +1,5 @@
+// The app's root: moves between the globe (hero) and a river's case view, and back.
+// A link with ?case=<id>&pass=<key> opens a case directly.
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { CaseView, type CaseEntrance } from "./features/case/CaseView.tsx";

@@ -1,3 +1,5 @@
+// Serves STEP 5 of 5 (CHECK): the panel with "Export with proof" and "Check a file".
+// The contract's owner can also anchor from here (STEP 4).
 import {
   Anchor,
   Check,

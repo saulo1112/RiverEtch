@@ -1,3 +1,4 @@
+// Serves STEP 5 of 5 (CHECK): the window to download readings together with their proofs.
 import { Download, X } from "lucide-react";
 import { useEffect, useId, useRef, useState } from "react";
 

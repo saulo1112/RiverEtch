@@ -1,3 +1,4 @@
+// Goes with STEP 4 of 5 (ANCHOR): proves that the contract on the chain is the one in this repo.
 // Read-only check that the committed source reproduces the deployed LedgerAnchor, before (or
 // instead of) trusting an explorer's "verified" badge. Sends no transaction and needs no key.
 //

@@ -1,3 +1,4 @@
+// Shows STEP 5 of 5 (CHECK) live: change a real reading and watch its hash change.
 import { Check, Minus, Plus, RotateCcw, X } from "lucide-react";
 import { useEffect, useId, useState } from "react";
 

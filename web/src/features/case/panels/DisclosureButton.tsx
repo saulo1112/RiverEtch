@@ -1,3 +1,4 @@
+// The small arrow that shows or hides a panel's details.
 import { ChevronDown } from "lucide-react";
 
 /** Props of {@link DisclosureButton}. */

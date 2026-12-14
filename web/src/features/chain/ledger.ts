@@ -1,3 +1,4 @@
+// Serves STEPS 4 and 5 of 5: works out a ledger's head, and whether an anchor covers a record.
 // What a ledger's anchor on Sepolia proves about one of its records (pure; no wallet, no network).
 // A ledger line names the SHA-256 of the line before it, so the SHA-256 of a line (a head) commits
 // to every line above it. An anchor stores a head and the ledger's line count at a block's time:
@@ -80,11 +81,13 @@ export function anchorStatus(
   position: number,
   hashes: readonly string[],
 ): AnchorStatus {
+  // The first anchor that covers this line is the earliest proof of it.
   const index = anchors.findIndex((a) => a.lines > position);
   const anchor = anchors[index];
   if (position < 0 || anchor === undefined) {
     return { state: "pending", anchors: anchors.length };
   }
+  // The same line, hashed from the ledger we have now: if it differs, the ledger was changed.
   const local = hashes[anchor.lines - 1];
   const holds = local?.toLowerCase() === anchor.head.toLowerCase();
   return { state: holds ? "anchored" : "mismatch", anchor, index };

@@ -1,3 +1,4 @@
+// Serves STEPS 4 and 5 of 5 (ANCHOR and CHECK).
 // Where the ledger anchor lives: its Sepolia address (from Hardhat Ignition's deployment, read by
 // vite.config.ts, or VITE_LEDGER_ANCHOR_ADDRESS) and the explorer's links.
 
