@@ -1,3 +1,4 @@
+# Serves STEP 1 of 5 (READ): finds a river's satellite images in a public catalogue.
 """Sentinel-2 L2A scenes from a STAC API, parsed into typed records.
 
 Reflectance scaling is never hard-coded: each asset's ``raster:bands`` scale and offset are read

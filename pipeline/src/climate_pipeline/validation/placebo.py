@@ -1,3 +1,4 @@
+# Research: shuffles passes between dates of the same season, to see what chance alone gives.
 """Within-season placebo: shuffle the target's scenes between dates of the same season.
 
 A scene's measurements (NDTI at every glint limit, its checks and its glint share) move to

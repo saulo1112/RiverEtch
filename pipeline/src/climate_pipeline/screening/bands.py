@@ -1,3 +1,5 @@
+# Serves STEP 1 of 5 (READ): turns raw pixel numbers into reflectance (the share of light
+# the water sends back).
 """Surface reflectance from an acquisition's items, each scaled with its own STAC metadata."""
 
 from __future__ import annotations

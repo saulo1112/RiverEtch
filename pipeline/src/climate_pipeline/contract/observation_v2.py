@@ -1,3 +1,4 @@
+# Serves STEP 3 of 5 (SEAL): what a record holds, the rules it must follow, and its hash.
 """The observation record v2: one published scene of a reach, with estimates at declared levels.
 
 A sibling of v1 (``contract.observation``), which stays as it is. v2 adds what the water-quality
@@ -275,6 +276,7 @@ def canonical_json(record: ObservationRecordV2) -> str:
     Returns:
         The text that :func:`record_hash` hashes.
     """
+    # The hash field is left out: a record cannot contain the hash of itself.
     data = record.model_dump(mode="json", by_alias=True, exclude={"record_sha256"})
     return json.dumps(data, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
 

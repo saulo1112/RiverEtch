@@ -1,3 +1,5 @@
+# Serves STEPS 3 and 4 of 5: lists the files fixed in advance (model cards, rules) in a
+# hash-chained ledger of their own, which is then anchored like the others.
 """``climate-pipeline ledger``: the frozen-artifacts ledger (prospective scoring, rule v1).
 
 Before any prospective pass is scored, the files that decide its estimate and its score (the model

@@ -1,3 +1,4 @@
+# Research: downloads the images and gauge readings that v7.py tests.
 """Water-quality v7 and v7.1 (preregistration): the fetch.
 
 ``fetch`` snapshots, under ``inputs/v7/``, everything v7's evaluation reads:

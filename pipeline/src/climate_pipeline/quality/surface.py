@@ -1,3 +1,4 @@
+# Research: measures how much of a river's channel is covered by water on a pass.
 """The water surface of a reach's active channel (preregistration v7, A).
 
 Its area of interest is fixed once, from the frozen geometry: the corridor's pixels whose SCL water

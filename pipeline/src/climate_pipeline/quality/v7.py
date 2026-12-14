@@ -1,3 +1,4 @@
+# Research: tests estimates of river flow, conductance, oxygen and water temperature.
 """Water-quality v7 and v7.1's evaluation (preregistration v7 and v7.1).
 
 Read from v7's snapshots (``fetch_v7``), v6's Landsat windows at the Platte and v6's

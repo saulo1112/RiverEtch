@@ -1,3 +1,5 @@
+# Runs STEPS 1 to 3 of 5 for each new satellite pass: read it, estimate, seal the record.
+# Start at run(); append_ledger() adds the sealed record to the ledger.
 """``climate-pipeline reach baseline`` and ``reach run``: observation records v2 of a reach.
 
 ``baseline`` runs once per reach. On the frozen baseline's usable scenes it measures NIR/red per
@@ -489,6 +491,7 @@ def append_ledger(path: Path, rec: v2.ObservationRecordV2, file: str, created: s
         created: UTC time of the run.
     """
     lines = path.read_text(encoding="utf-8").splitlines() if path.exists() else []
+    # The last line already holds the hash of the one above it, so this covers the whole ledger.
     previous = hashlib.sha256(lines[-1].encode()).hexdigest() if lines else None
     line = {"sceneId": rec.scene_id, "date": rec.date, "recordSha256": rec.record_sha256,
             "file": file, "createdUtc": created, "previousLineSha256": previous}  # fmt: skip

@@ -1,3 +1,4 @@
+# Serves STEP 1 of 5 (READ): reads an image's pixels onto one fixed grid.
 """Thin typed adapter around rasterio, the only module that imports it.
 
 Every scene is read onto one fixed grid per site (the site's UTM zone, 20 m for SCL and B11,

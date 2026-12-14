@@ -1,3 +1,4 @@
+# Research: searches many model variants for a smaller turbidity error on the Magdalena.
 """v3, round 1: the open search to halve the Magdalena turbidity error (preregistration).
 
 The candidate space crosses three training pair sets (±3 days with stable flow, ±7 and ±15 days),

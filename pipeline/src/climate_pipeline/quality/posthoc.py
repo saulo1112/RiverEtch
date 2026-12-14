@@ -1,3 +1,5 @@
+# Research: fits models on the Magdalena itself, and measures their error on stations that
+# were left out of the fit.
 """v2.1: the post-hoc calibration on the Magdalena (preregistration, checkpoint 2 decisions).
 
 The frozen test was used once by v2. Here five predeclared candidates are fitted on Magdalena

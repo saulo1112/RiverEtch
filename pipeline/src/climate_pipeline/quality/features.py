@@ -1,3 +1,4 @@
+# Serves STEP 1 of 5 (READ): turns a window's band values into the model's inputs.
 """The feature set F of Route A (preregistered in ``pipeline/water-quality.yaml``).
 
 From each scene's band medians: the log of eight bands and six ratios (floored), B8A - B11 and B11

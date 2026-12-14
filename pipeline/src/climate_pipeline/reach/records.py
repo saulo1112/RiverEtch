@@ -1,3 +1,4 @@
+# Holds STEP 2 of 5 (ESTIMATE), in estimate(), and the start of STEP 3 (SEAL), in record().
 """Observation records v2 of a reach's scenes: z-scores, estimates and the sealed record.
 
 A record never changes once sealed, so a new scene's z-scores compare it with the frozen baseline
@@ -183,6 +184,8 @@ def estimate(
     none = v2.Estimate(target=target.id, unit=unit, level="none")
     if card is None:
         return none
+    # The first problem found is the reason given: a bad pass, a window that could not be read, a
+    # window too poor to use, or an input outside what the model was trained on.
     reason = (measure.exclusion or measure.window_problem
               or window_abstain_reason(measure.stats, window)
               or cards.outside_range(card, measure.window))  # fmt: skip
@@ -207,6 +210,7 @@ def estimate(
             processor="sen2cor", collection="sentinel-2-l2a",
             processing_baseline=[i.processing_baseline for i in measure.items]),
     }  # fmt: skip
+    # Only these two levels show a value, and never without its 90 % range.
     if not reason and level in ("validated", "estimated"):
         low, high = cards.interval(card, value, COVERAGE)
         if math.isfinite(high) and low > 0:

@@ -1,3 +1,4 @@
+# Research: tests whether Landsat images improve the Colombian models.
 """Phase 3: the Landsat 8/9 candidates and sensitivities (preregistration, checkpoint 2).
 
 * **The Landsat set:** L1 (log-log OLS on NIR/red, Colombian Landsat pairs off the Magdalena) and

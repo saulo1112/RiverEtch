@@ -1,3 +1,5 @@
+# Research: trains and tests the models on Colombian rivers. Its conformal() also makes the
+# 90 % ranges that the model cards carry.
 """Route A of the water-quality validation v2, Colombian part: pairs, A1, intervals and levels.
 
 Pairs follow D15's matching (local dates, nearest usable scene, replicates as medians, censored

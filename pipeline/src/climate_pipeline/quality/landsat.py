@@ -1,3 +1,4 @@
+# Research: reads Landsat 8/9 images at the wide Colombian stations, as a second satellite.
 """Phase 3: Landsat 8/9 Collection 2 Level-2 at the wide Colombian stations (preregistration).
 
 ``select_stations`` writes the stations whose main channel is at least 240 m wide (their D15

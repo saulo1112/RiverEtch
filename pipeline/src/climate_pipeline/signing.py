@@ -1,3 +1,4 @@
+# Goes with STEP 4 of 5 (ANCHOR): signs each ledger's head, to show who published it.
 """``climate-pipeline sign``: post-quantum signatures of ledger heads (ML-DSA-65, FIPS 204).
 
 A ledger's head (the SHA-256 of its last line) commits to every record above it, so signing heads

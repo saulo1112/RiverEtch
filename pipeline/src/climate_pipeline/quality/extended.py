@@ -1,3 +1,4 @@
+# Research: measures more images near the Colombian water samples, to train on more pairs.
 """v3's imagery: Sentinel-2 L2A windows within ±15 days of the Colombian samples.
 
 The v2 snapshot holds the acquisitions within ±3 days of a sample. v3 trains on longer matchups,

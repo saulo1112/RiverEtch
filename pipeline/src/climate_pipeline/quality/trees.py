@@ -1,3 +1,4 @@
+# Serves STEP 2 of 5 (ESTIMATE): runs the trained decision trees with numpy alone.
 """A4's gradient-boosted trees, evaluated with numpy from LightGBM's JSON dump.
 
 LightGBM runs only in the separate lab environment (``pipeline/lab``); the pipeline reads the model
@@ -74,6 +75,7 @@ class Forest:
         if cached is not None:
             return cached
         total = 0.0
+        # Follow each tree down to a leaf (marked by feature -1), then add up the leaves.
         for nodes in self._compiled:
             feature, value, left, right = nodes[0]
             while feature >= 0:

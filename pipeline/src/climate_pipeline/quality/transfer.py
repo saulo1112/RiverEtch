@@ -1,3 +1,5 @@
+# Serves STEP 2 of 5 (ESTIMATE): the models trained on US rivers, and the correction that
+# fits them to Colombian data.
 """Route A's transfer models: pretrained on the USGS pilot, adjusted to Colombian units.
 
 * **A2** is a log-log OLS on B8A/B04 fitted on USGS pairs.

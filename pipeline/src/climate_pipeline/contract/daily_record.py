@@ -1,3 +1,4 @@
+# Serves STEP 3 of 5 (SEAL): what a year of river flow holds, and its hash.
 """The daily record (v1): one calendar year of a reach's daily river flow, as published.
 
 The flow the Climate tab shows (preregistration-daily-record.md) comes from a station (USGS daily

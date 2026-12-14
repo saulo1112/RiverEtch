@@ -1,3 +1,4 @@
+# Research: downloads the samples, gauge readings and images that v6.py tests.
 """Water-quality v6: more variables at the demo reaches (preregistration v6) — the fetch.
 
 ``fetch`` snapshots, under ``inputs/v6/``, everything v6's evaluation reads, raw:

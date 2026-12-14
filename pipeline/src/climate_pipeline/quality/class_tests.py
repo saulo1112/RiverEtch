@@ -1,3 +1,4 @@
+# Research: does the model pick the right turbidity class more often than a simple guess?
 """The class tests beside the transfer test, each run once after its anchor.
 
 * ``docs/water-quality/preregistration-class-baseline.md``: always guessing the most common class

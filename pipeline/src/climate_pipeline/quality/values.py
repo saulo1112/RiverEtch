@@ -1,3 +1,5 @@
+# Serves STEP 1 of 5 (READ) with measure(), which reads a station's windows.
+# The rest downloads the data that trained the models.
 """The value snapshots of the water-quality validation v2, for the frozen Colombian station list.
 
 * the turbidity and TSS samples of the selected points (``62gv-3857``, since the start date);

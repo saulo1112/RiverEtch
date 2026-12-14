@@ -1,3 +1,5 @@
+# Serves STEP 2 of 5 (ESTIMATE) with window_abstain_reason(), which says when an image is too
+# poor to give a value. The rest is model research.
 """Calibration models (Stage 3), published semi-analytical models (Stage 4) and abstention.
 
 Targets are fitted in log space: water-quality variables are roughly log-normal. A feature

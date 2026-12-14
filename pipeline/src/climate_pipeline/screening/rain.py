@@ -1,3 +1,4 @@
+# Serves STEP 3 of 5 (SEAL): the rain before a pass, kept in the record as context.
 """Hourly precipitation from the Open-Meteo historical archive and the rain windows used.
 
 Open-Meteo's archive is a reanalysis-based grid (kilometres to tens of kilometres), so it can miss

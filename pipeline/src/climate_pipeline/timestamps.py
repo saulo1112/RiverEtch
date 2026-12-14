@@ -222,6 +222,7 @@ def stamp(root: Path, calendars: Sequence[str] = CALENDARS,
         if current is None:
             continue
         path = proof_path(root, ledger.label, current[1])
+        # The file name holds the line count: no new lines, nothing to stamp.
         if path.exists():
             continue
         _write(path, stamp_digest(current[0], calendars, submit))

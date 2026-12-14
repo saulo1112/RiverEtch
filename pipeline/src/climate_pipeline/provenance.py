@@ -1,3 +1,4 @@
+# Serves STEP 3 of 5 (SEAL): finds the code commit that each record names.
 """Provenance of generated outputs: git blobs and commits, and library versions."""
 
 from __future__ import annotations

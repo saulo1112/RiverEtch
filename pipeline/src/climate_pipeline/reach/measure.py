@@ -1,3 +1,4 @@
+# Holds STEP 1 of 5 (READ): see measure(), at the end of the file.
 """One scene of a reach: NDTI and NIR/red per sub-reach, and the estimate station's window.
 
 The sub-reaches are the screening's, from the water frequency of the frozen geometry period; the
@@ -253,6 +254,7 @@ def measure(acquisition: Acquisition, reader: MemoReader, result: Stage1Result,
                 row, stats = scenes[window].features, scenes[window].stats
         except Exception as error:  # a failed window read is an abstention, not a failed run
             problem = f"window read failed: {error}"
+    # Free this pass's pixels from memory before the next one is read.
     reader.forget(acquisition)
     return Measure(
         key=acquisition.key, day=extract.local_date(acquisition, quality.timezone),
