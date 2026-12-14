@@ -1,3 +1,4 @@
+# Research: checks published formulas against the same Magdalena samples. Never in a record.
 """Route B of the water-quality validation v2: ACOLITE (DSF, RAdCor) with published models.
 
 A physics check, report-only: nothing here reaches a record. The pairs are D15's Magdalena pairs

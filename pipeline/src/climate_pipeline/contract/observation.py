@@ -1,3 +1,5 @@
+# Serves STEP 3 of 5 (SEAL): the first version of the record. Version 2 still uses its
+# verdict, rain, climate and provenance parts.
 """The observation record: one published scene of a reach, saying what was and was not calibrated.
 
 A record carries the scene, its relative index (NDTI, never NTU), the D0 z-scores and the

@@ -1,3 +1,4 @@
+// Serves STEPS 4 and 5 of 5 (ANCHOR and CHECK).
 // ethers v6 on top of wagmi's viem clients (D11), as wagmi's Ethers.js adapters guide documents
 // (https://wagmi.sh/react/guides/ethers): a read-only provider from the configured transport and a
 // signer from the connected wallet.

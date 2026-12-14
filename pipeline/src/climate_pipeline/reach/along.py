@@ -1,3 +1,4 @@
+# Does STEPS 1 to 3 of 5 for turbidity at many points along the river, not only one.
 """Turbidity classes along a whole reach (preregistration-along-river.md).
 
 A record's estimate is read on one window: the station's, or a reach's reading spot. This module

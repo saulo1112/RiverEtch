@@ -1,3 +1,4 @@
+# Serves STEP 1 of 5 (READ): measures the small window of water around a station.
 """Imagery for the calibration validation: station geometry, window statistics, water extent.
 
 Reads Sentinel-2 L2A COGs through the screening's reader, scaling each item with its own

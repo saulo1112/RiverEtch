@@ -1,3 +1,4 @@
+// Shows the last daily run: when it updated, the newest sealed reading and the latest proofs.
 import { ArrowUpRight, X } from "lucide-react";
 import { useEffect, useId, useRef } from "react";
 

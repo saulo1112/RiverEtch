@@ -1,3 +1,4 @@
+# Research: tests turbidity and sediment models on Magdalena images corrected by ACOLITE.
 """v2.2, Stage A: a post-hoc calibration on ACOLITE RAdCor (preregistration, checkpoint 2).
 
 The Magdalena pairs Route B already has under RAdCor (D15's pairs and 300 m windows) are scored

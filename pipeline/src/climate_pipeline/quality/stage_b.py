@@ -1,3 +1,4 @@
+# Research: lists the images still to process with ACOLITE.
 """v4, section C: the scenes RAdCor Stage B needs (preregistration, v2.2 Stage B).
 
 Stage B processes, with ACOLITE RAdCor, the Magdalena pairs of v2's sensitivity set (±1 day, or

@@ -1,3 +1,4 @@
+// Starts the web app: puts App on the page, inside the wallet and data-loading providers.
 import "@rainbow-me/rainbowkit/styles.css";
 import "./index.css";
 

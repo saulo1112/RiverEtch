@@ -1,3 +1,4 @@
+# Research: repeats the anomaly test with one assumption changed at a time.
 """Assumption variants: robust z-scores under each baseline rule, anomaly flags and persistence.
 
 D0 is the screening's rule (``screening.stage2.robust_z`` for a reach without regime changes);

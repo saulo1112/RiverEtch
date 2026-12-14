@@ -1,3 +1,4 @@
+// Two bars: the satellite's error beside the error of simply guessing the usual value.
 import { History, Satellite } from "lucide-react";
 
 import { CASE_COPY } from "../content.ts";

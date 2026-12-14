@@ -1,3 +1,4 @@
+// One river's card on the cases screen: preview, place, error and last pass.
 import { ArrowRight } from "lucide-react";
 import { useEffect, useId, useState, type Ref } from "react";
 

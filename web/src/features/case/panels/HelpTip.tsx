@@ -1,3 +1,4 @@
+// The "?" button that explains the number beside it.
 import { CircleHelp } from "lucide-react";
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";

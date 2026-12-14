@@ -1,3 +1,4 @@
+// Serves STEP 5 of 5 (CHECK): checks a record's Bitcoin proof and its signature.
 // The two witnesses beside the Sepolia anchor, read in the browser from the daily run's published
 // files (the repository's data branch): an OpenTimestamps proof that a ledger head covering the
 // record existed by a Bitcoin block (checked against public block explorers, which must agree),

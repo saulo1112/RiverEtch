@@ -1,3 +1,4 @@
+// The map's buttons (zoom, compass, fit, 3D), the readout under the cursor and the scale bar.
 import { Compass, Minus, Plus, Scan } from "lucide-react";
 
 import type { ReachData } from "../../reaches/types.ts";

@@ -1,3 +1,5 @@
+# Every `climate-pipeline` command starts here.
+# `reach run` does STEPS 1 to 3 of 5; `ledger stamp` does the Bitcoin half of STEP 4.
 """Command-line entry point of the pipeline.
 
 ``climate-pipeline screening`` runs the data-driven site screening (see

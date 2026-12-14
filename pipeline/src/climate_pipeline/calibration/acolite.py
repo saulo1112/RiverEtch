@@ -1,3 +1,5 @@
+# Research: lists the images to process with ACOLITE, another way to remove the
+# atmosphere's effect from an image.
 """Stage 2c: the Level-1C scenes ACOLITE needs, and the L2A pixels it is measured over.
 
 ACOLITE runs outside this package, in its own environment (``pipeline/acolite/``), on Level-1C

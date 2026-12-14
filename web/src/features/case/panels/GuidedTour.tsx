@@ -1,3 +1,4 @@
+// The guided tour: highlights one control at a time and explains it.
 import { focusForVisitor } from "../../ui/modality.ts";
 import {
   useCallback,

@@ -1,3 +1,4 @@
+// The date button of the main card: opens a calendar of the year's passes.
 import { CalendarDays } from "lucide-react";
 import { useEffect, useId, useRef, useState } from "react";
 import { createPortal } from "react-dom";

@@ -1,3 +1,4 @@
+# Research: trains a model for one river with a gauge, then tests it once on years kept aside.
 """Gauged rivers validated on a temporal lock box: v4's Hermann (section A) and v5's rivers.
 
 A gauged reach has a continuous, approved series at a USGS site. Its pairs are every clear Earth

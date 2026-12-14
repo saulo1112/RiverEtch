@@ -1,3 +1,4 @@
+# Research: tests the Magdalena models on years they had not seen.
 """v4, section B: Magdalena round 3 (exploratory), a known station validated forward in time.
 
 The product runs at stations with history, so the error that matters is a known station's on dates

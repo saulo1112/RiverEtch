@@ -1,3 +1,4 @@
+// The last card of the cases screen: opens the form to ask for a new river.
 import { Plus } from "lucide-react";
 import type { Ref } from "react";
 

@@ -1,3 +1,4 @@
+# Does STEPS 1 to 3 of 5 for water temperature, from Landsat images.
 """Water temperature records and the gauge's context at a reach (preregistration v6, C and D).
 
 ``thermal`` records each Landsat 8/9 pass of a reach that has a water-temperature card

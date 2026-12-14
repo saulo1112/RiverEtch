@@ -1,3 +1,4 @@
+// The "Go to coordinates" box: moves the reading spot to the nearest stretch of river.
 import { X } from "lucide-react";
 import { useEffect, useId, useRef, useState, type ClipboardEvent } from "react";
 

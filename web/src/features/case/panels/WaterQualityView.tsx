@@ -1,3 +1,4 @@
+// The selected pass: what the satellite estimates, and what the gauge measured.
 import type { CSSProperties } from "react";
 
 import { ALONG_CLASSES, TEMPERATURE_CLASSES } from "../../reaches/along.ts";

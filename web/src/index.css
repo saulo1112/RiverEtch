@@ -1,3 +1,4 @@
+/* Page-wide defaults: dark background, system font, no margins, no focus ring. */
 :root {
   color-scheme: dark;
   font-family:

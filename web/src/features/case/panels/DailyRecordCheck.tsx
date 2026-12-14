@@ -1,3 +1,5 @@
+// Serves STEP 5 of 5 (CHECK) for river flow: checks a year's sealed record, and compares it
+// with what its source publishes now.
 import { GitCompareArrows, ShieldCheck } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 

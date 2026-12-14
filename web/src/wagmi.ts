@@ -1,3 +1,4 @@
+// Wallet settings: the Sepolia test network only. A wallet is optional in the app.
 import { getDefaultConfig } from "@rainbow-me/rainbowkit";
 import { http } from "wagmi";
 import { sepolia } from "wagmi/chains";

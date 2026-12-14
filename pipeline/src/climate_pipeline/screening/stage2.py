@@ -1,3 +1,5 @@
+# Serves STEPS 1 and 3 of 5: measures NDTI (how turbid the water looks, with no unit) and
+# its z-scores (how unusual that is for this river), which go into the record.
 """Stage 2: NDTI series, robust baselines and anomalies on the selected sites.
 
 NDTI = (red - green) / (red + green) on surface reflectance. It is a relative index: its level

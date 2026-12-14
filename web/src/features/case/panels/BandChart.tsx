@@ -1,3 +1,4 @@
+// A chart of one stretch of river where each pass falls in a class, not at an exact value.
 import { useState, type KeyboardEvent } from "react";
 
 import { CASE_COPY, daysBetween, formatDate } from "../content.ts";

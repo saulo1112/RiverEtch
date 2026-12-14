@@ -1,3 +1,4 @@
+// The first screen's text: the headline and its two buttons.
 import { ArrowRight } from "lucide-react";
 import { useCallback, useState, type Ref, type RefCallback } from "react";
 

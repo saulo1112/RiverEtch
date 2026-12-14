@@ -1,3 +1,4 @@
+// Serves STEP 5 of 5 (CHECK): shows the result of a check, one step at a time.
 import { Check, Clock, Download, Link2, Unlink, X } from "lucide-react";
 import { useEffect, useId, useRef, type ReactNode } from "react";
 

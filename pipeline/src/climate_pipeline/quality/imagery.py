@@ -1,3 +1,4 @@
+# Serves STEP 1 of 5 (READ): finds images in two catalogues and sets a station's windows.
 """Imagery of the water-quality validation v2: two L2A sources, small station windows.
 
 One source serves each date: Planetary Computer before the split date, Earth Search from it on.

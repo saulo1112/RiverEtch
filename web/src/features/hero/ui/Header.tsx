@@ -1,3 +1,4 @@
+// The first screen's top bar: the name and the profile button.
 import { BRAND_PARTS, HEADER, WORDMARK_ACCENT } from "./content.ts";
 import { ProfileMenu } from "./ProfileMenu.tsx";
 

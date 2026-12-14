@@ -1,3 +1,4 @@
+# Research: tests the model on each river with a gauge, and picks the two demo rivers.
 """v5: the gauged rivers where the pipeline can show values (preregistration v5).
 
 Every river that met v5's fixed data criteria is validated with Hermann's locked-test protocol

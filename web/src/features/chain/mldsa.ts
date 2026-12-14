@@ -1,3 +1,4 @@
+// Serves STEP 5 of 5 (CHECK): checks who signed a ledger's head.
 // Post-quantum signatures of ledger heads (ML-DSA-65, FIPS 204), verified in the browser with
 // @noble/post-quantum, an implementation independent of the pipeline's signer (pqcrypto,
 // pipeline/src/climate_pipeline/signing.py). The statement and the context string are the

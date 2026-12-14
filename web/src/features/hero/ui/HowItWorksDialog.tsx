@@ -1,3 +1,4 @@
+// The "How it works" window: six short chapters, from the problem to the limits.
 import { focusForVisitor } from "../../ui/modality.ts";
 import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from "react";

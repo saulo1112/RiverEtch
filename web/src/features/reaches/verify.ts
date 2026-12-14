@@ -1,3 +1,7 @@
+// STEP 5 of 5: CHECK (1 of 2). Anyone can check a record in their own browser.
+// In: the record, its ledger and its model card, as text.
+// Out: whether the hash still matches, the ledger is unbroken and the model card is the same.
+
 // Checks a record in the browser, as `climate-pipeline reach verify` does: its seal (SHA-256 of its
 // canonical JSON), its place in the hash-chained ledger and its model card's hash. "Change one
 // number first" sets the record's estimate to a value the reader picks, in memory, to show that a
@@ -209,6 +213,7 @@ export async function verifyRecord(
     throw new Error("the record is not a JSON object");
   }
   const stated = typeof record.recordSha256 === "string" ? record.recordSha256 : "";
+  // The hash was made without its own field, so that field is removed before hashing again.
   const content: JsonObject = { ...record };
   delete content.recordSha256;
   const altered = alter === undefined ? null : change(content, alter, windowId);
@@ -220,6 +225,7 @@ export async function verifyRecord(
   let previous: string | null = null;
   let position = -1;
   const links: LedgerLink[] = [];
+  // Walk the ledger from its first line: each line must name the hash of the one before it.
   for (const line of lines) {
     const entry = JSON.parse(line) as {
       previousLineSha256: string | null;
@@ -245,6 +251,7 @@ export async function verifyRecord(
   let cardMatches: boolean | null = null;
   const named = firstEstimate(record)?.value.modelCardSha256 ?? record.modelCardSha256;
   if (cardText !== null && typeof named === "string") {
+    // Python escapes accents when it hashes a card, but not a record: hence `true` here.
     cardMatches = (await sha256Hex(canonical(parseJson(cardText), true))) === named;
   }
   return {

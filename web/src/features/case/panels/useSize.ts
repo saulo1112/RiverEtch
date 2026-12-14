@@ -1,3 +1,4 @@
+// Gives a chart the current size of its box, so it can redraw when that changes.
 import { useEffect, useRef, useState, type RefObject } from "react";
 
 /**

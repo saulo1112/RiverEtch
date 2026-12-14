@@ -1,3 +1,4 @@
+// The Climate tab: the gauge's own history, year by year. Nothing here is a satellite estimate.
 import { useState, type PointerEvent } from "react";
 
 import {

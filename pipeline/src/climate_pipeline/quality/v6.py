@@ -1,3 +1,4 @@
+# Research: tests estimates of suspended sediment and of water temperature.
 """Water-quality v6's evaluation (preregistration v6): the SSC chain and water temperature.
 
 Read from v6's snapshots (``variables.fetch``) and v5's turbidity evaluations:

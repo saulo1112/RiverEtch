@@ -1,3 +1,4 @@
+# Does STEPS 1 to 3 of 5 for water temperature at many points along the river.
 """Water temperature classes along a whole reach (preregistration-along-temperature.md).
 
 A water-temperature record reads one window: the station's core, on Landsat's 30 m pixels. This

@@ -1,3 +1,4 @@
+// The year buttons above a calendar, which say if that year is sealed or recomputed.
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
 import { CASE_COPY } from "../content.ts";

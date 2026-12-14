@@ -1,3 +1,4 @@
+// A small drawing of a river's shape, for its card.
 import { useId, useMemo } from "react";
 
 import { NDTI_RAMP } from "../../case/ramp.ts";

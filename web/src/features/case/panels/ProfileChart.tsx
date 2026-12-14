@@ -1,3 +1,4 @@
+// A chart of one pass along the river, from upstream to downstream.
 import { useState } from "react";
 
 import type { ProfilePoint } from "../../reaches/analysis.ts";

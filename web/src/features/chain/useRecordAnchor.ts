@@ -1,3 +1,4 @@
+// Serves STEP 5 of 5 (CHECK).
 // Whether one record is covered by an anchor on Sepolia, for the case file's trust strip. The
 // ledger and its anchors are read once per reach and kept for the session, so stepping through the
 // passes (the time-lapse) does not query the RPC again.

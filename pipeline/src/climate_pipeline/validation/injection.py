@@ -1,3 +1,4 @@
+# Research: adds a fake signal of known size to a copy of the data, to see if it is found.
 """Injection-recovery: what the unchanged detector finds when a known step is added to a copy.
 
 A step of a given size is added to the downstream sub-reach's NDTI of one real scene at a time

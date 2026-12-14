@@ -1,3 +1,4 @@
+# Serves STEP 3 of 5 (SEAL): what a water-temperature record holds, and its hash.
 """The water-temperature record (v1): one Landsat 8/9 pass of a reach (preregistration v6, C).
 
 Landsat passes are not Sentinel-2 passes, so water temperature gets its own records beside the

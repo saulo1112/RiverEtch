@@ -1,3 +1,4 @@
+# Serves STEP 1 of 5 (READ): decides which passes show the river clearly enough to read.
 """Stage 1: how often each candidate reach can be observed, from SCL only.
 
 Pass 1 reads every acquisition's SCL onto the site grid and accumulates the water frequency;

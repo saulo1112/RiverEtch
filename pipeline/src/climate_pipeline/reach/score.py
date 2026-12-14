@@ -1,3 +1,4 @@
+# Comes after STEP 4 of 5: compares each anchored reading with the river gauge's own value.
 """``climate-pipeline reach score``: the prospective outcomes of anchored claims (rule v1).
 
 The rule is ``docs/water-quality/prospective.md``. A claim is a sealed record of a demo reach (its

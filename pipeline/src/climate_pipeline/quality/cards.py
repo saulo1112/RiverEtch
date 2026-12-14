@@ -1,3 +1,5 @@
+# Serves STEP 2 of 5 (ESTIMATE). A model card is a trained model with its limits and its known
+# error: estimate() applies it, interval() gives the 90 % range.
 """The product's model cards: the selected model, refit, with everything a record needs to use it.
 
 After the single test evaluation, the selected candidate is refit with the Magdalena pairs (A1 on
@@ -247,10 +249,12 @@ def interval(card: Mapping[str, Any], value: float, coverage: float) -> tuple[fl
     if not q or not math.isfinite(value):
         return math.nan, math.nan
     edges = q["edges"]
+    # Low, middle and high estimates each have their own error.
     k = 0 if value < edges[0] else 1 if value < edges[1] else 2
     width = q["q"].get(f"{coverage:g}", [None] * 3)[k]
     if width is None:
         return 0.0, math.inf
+    # The error was measured on logarithms, so the range divides and multiplies the value.
     return value * math.exp(-width), value * math.exp(width)
 
 

@@ -1,3 +1,5 @@
+# Serves STEP 1 of 5 (READ) with SceneRow and candidate_values(), the numbers of one window.
+# The rest pairs water samples with images, to train models.
 """Samples, scene windows and their pairing (offline, from the committed snapshots).
 
 A sample meets the usable scene of its station nearest in local date within the window; a tie

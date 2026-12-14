@@ -1,3 +1,4 @@
+// The stars behind the globe, always in the same places because the random seed is fixed.
 import {
   AdditiveBlending,
   BufferGeometry,

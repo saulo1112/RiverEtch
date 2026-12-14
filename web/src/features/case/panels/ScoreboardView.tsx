@@ -1,3 +1,4 @@
+// The track record: how many gauge values fell inside the satellite's expected range.
 import { Anchor, CircleCheck, CircleDashed, CircleSlash, CircleX, History } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 

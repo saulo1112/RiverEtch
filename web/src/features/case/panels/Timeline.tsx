@@ -1,3 +1,4 @@
+// The bottom panel: its tabs (such as passes, climate and track record) and the time-lapse.
 import { Pause, Play, SkipBack, SkipForward } from "lucide-react";
 import { useState, type ReactNode } from "react";
 

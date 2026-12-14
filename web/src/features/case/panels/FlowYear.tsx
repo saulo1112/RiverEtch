@@ -1,3 +1,4 @@
+// A year of river flow, day by day, beside what is usual for each date.
 import { useEffect, useState, type PointerEvent } from "react";
 
 import { reachYear } from "../../reaches/archive.ts";

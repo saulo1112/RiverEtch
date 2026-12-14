@@ -1,3 +1,4 @@
+# Serves STEP 3 of 5 (SEAL) for river flow: seals each year as its source published it.
 """The daily flow record, sealed year by year (preregistration-daily-record.md).
 
 ``reach daily-record`` fetches a reach's whole daily record as ``reach climate`` does (the USGS

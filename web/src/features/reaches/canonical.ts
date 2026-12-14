@@ -1,3 +1,7 @@
+// STEP 5 of 5: CHECK (2 of 2). Rewrites a record exactly as Python did before hashing it.
+// In: the record's JSON text. Out: its canonical text and that text's SHA-256.
+// A single different character would give another hash.
+
 // The pipeline's canonical JSON, recomputed in the browser so anyone can check a record's seal.
 // Python hashes `json.dumps(data, sort_keys=True, separators=(",", ":"))`. Parsing a file with
 // JSON.parse would lose how each number was written (Python writes 3.0, JavaScript 3), so this

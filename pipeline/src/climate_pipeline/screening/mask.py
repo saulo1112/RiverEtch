@@ -1,3 +1,4 @@
+# Serves STEP 1 of 5 (READ): finds the river's pixels and the two stretches that are measured.
 """River mask, centerline, corridor and sub-reaches derived from the SCL water frequency.
 
 Nothing is drawn by hand. The river is where SCL says "water" in at least a configured share of

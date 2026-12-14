@@ -1,3 +1,4 @@
+// Loads the Earth's images and draws the satellite's surfaces (foil, solar cells, mirrors) in code.
 import {
   CanvasTexture,
   DataTexture,

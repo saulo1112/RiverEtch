@@ -1,3 +1,4 @@
+// Serves STEP 5 of 5 (CHECK).
 // The two witnesses beside a record's post on Ethereum, from the daily run's published files: the
 // Bitcoin timestamp of a head that covers it, and that head's quantum-safe signature. Shared by
 // "Check this reading" and "Check this record" (the daily flow record).

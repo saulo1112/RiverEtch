@@ -1,13 +1,17 @@
+// STEP 4 of 5: ANCHOR (Ethereum). Writes each ledger's head to a contract on the Sepolia testnet.
+// In: each ledger's head (the hash of its last line) and its number of lines.
+// Out: one transaction, and the list of anchors in docs/ledgers/anchors.jsonl.
+
 // Anchors RiverEtch's ledgers on Sepolia from the terminal, with the account in Hardhat's keystore
 // (SEPOLIA_PRIVATE_KEY). The transaction leaves the account directly, with no wallet in between.
 // It reuses the web app's own client, so it anchors exactly what the web app would.
 //
 //   npx hardhat run scripts/anchor.ts --network sepolia
 //
-// The ledgers are listed in `ledgers.ts`: the frozen artifacts and each demo reach's observations,
-// water temperatures and outcomes. Only ledgers with more lines than their last anchor are sent, in
-// one batch; run it again after new records. Afterwards it rebuilds docs/ledgers/anchors.jsonl from
-// the contract's state (also possible without a key: `npx tsx scripts/anchor-log.ts`).
+// The ledgers are listed in `ledgers.ts`. Only those with more lines than their last anchor are
+// sent, in one batch; run it again after new records. Afterwards it rebuilds
+// docs/ledgers/anchors.jsonl from the contract's state (also possible without a key:
+// `npx tsx scripts/anchor-log.ts`).
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
@@ -37,6 +41,7 @@ for (const { label, path } of ledgers()) {
     continue; // the ledger does not exist yet
   }
   const anchors = await readAnchors(ethers.provider, address, label);
+  // A ledger only grows, so comparing line counts shows if it has lines not anchored yet.
   const done = anchors.at(-1)?.lines ?? 0;
   console.log(`${label}: ${String(lines)} lines, anchored up to ${String(done)}`);
   if (lines > done) {
