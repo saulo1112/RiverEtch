@@ -1,3 +1,9 @@
+"""Test quality/transfer.py: feature set F, the US models and the Colombian adjustment.
+
+In:  synthetic pairs and the committed settings.
+Out: pass or fail.
+"""
+
 import math
 from datetime import date
 from pathlib import Path

@@ -1,4 +1,8 @@
-"""v7 and v7.1: oxygen saturation, the power law, the linear candidates and the levels."""
+"""Test quality/v7.py: oxygen saturation, power laws, linear candidates and levels.
+
+In:  published tables and synthetic data.
+Out: pass or fail.
+"""
 
 import math
 from datetime import UTC, datetime

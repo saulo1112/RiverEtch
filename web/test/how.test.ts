@@ -1,3 +1,7 @@
+// Test the "How it works" numbers against the committed results and climate files.
+// In:  the committed results.
+// Out: pass or fail. Every number the dialog states is recomputed here.
+
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";

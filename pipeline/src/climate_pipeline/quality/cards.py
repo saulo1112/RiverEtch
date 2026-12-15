@@ -1,6 +1,9 @@
-# Serves STEP 2 of 5 (ESTIMATE). A model card is a trained model with its limits and its known
-# error: estimate() applies it, interval() gives the 90 % range.
-"""The product's model cards: the selected model, refit, with everything a record needs to use it.
+"""Apply a model card: turn one window's features into a turbidity value and its 90 % range.
+
+Step 2 of 5 (ESTIMATE). A card is a trained model, plus its limits and its known error.
+
+In:  a model card (JSON) and the features of one window.
+Out: estimate() gives a value, interval() its 90 % range, level_of() how far to trust it.
 
 After the single test evaluation, the selected candidate is refit with the Magdalena pairs (A1 on
 every Colombian pair; A2-A4 keep their USGS pretraining and refit the Colombian adjustment). Its

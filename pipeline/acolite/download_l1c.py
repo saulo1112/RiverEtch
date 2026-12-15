@@ -1,3 +1,7 @@
+# Download the Level-1C products the ACOLITE comparison needs, with your own Copernicus account.
+# In:  acolite/scenes.csv, and your login (asked for, kept in memory, never written anywhere).
+# Out: pipeline/out/l1c/<name>.SAFE folders, MD5-checked. With --process, ACOLITE runs on each.
+# The docstring below is also this script's --help text.
 """Download the Stage 2c Level-1C products from Copernicus Data Space with your own account.
 
 Run it yourself, in your own terminal, from ``pipeline/``::

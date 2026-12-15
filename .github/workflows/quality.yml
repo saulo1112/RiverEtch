@@ -1,3 +1,9 @@
+# Recompute the water-quality results offline and check that they match the published ones.
+# In:  the committed snapshots, fitted models and pipeline/water-quality.yaml. No network.
+# Out: pass when every output, model cards included, hashes as in its MANIFEST, fail otherwise.
+#
+# Three checks: the main validation, the test on rivers the model never saw, and the class tests.
+
 name: Water quality
 
 # Recomputes the water-quality validation v2 (D16) offline from the committed snapshots and compares

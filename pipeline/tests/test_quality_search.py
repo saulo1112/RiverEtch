@@ -1,3 +1,9 @@
+"""Test quality/search.py: the candidate space, the weighted ridge and nested LOSO.
+
+In:  synthetic pairs with a clean relation.
+Out: pass or fail.
+"""
+
 import math
 from datetime import date, timedelta
 from pathlib import Path

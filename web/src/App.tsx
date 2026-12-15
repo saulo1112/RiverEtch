@@ -1,5 +1,9 @@
-// The app's root: moves between the globe (hero) and a river's case view, and back.
-// A link with ?case=<id>&pass=<key> opens a case directly.
+// Switch between the globe (the hero) and one river's case view, and back.
+// Website shell: the first component React renders.
+//
+// In:  the URL. ?case=<id>&pass=<key> opens a river and a pass directly.
+// Out: the hero or the case view, with the camera flight between them.
+
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { CaseView, type CaseEntrance } from "./features/case/CaseView.tsx";

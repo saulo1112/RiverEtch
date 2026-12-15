@@ -1,3 +1,7 @@
+// Test hero/ui/thumbnail.ts: a river's outline fits its card, north up.
+// In:  hand-made and real centrelines.
+// Out: pass or fail.
+
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";

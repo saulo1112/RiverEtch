@@ -1,7 +1,9 @@
-# STEP 4 of 5: ANCHOR (Bitcoin). Proves a ledger already existed at a given time.
-# In: each ledger's head (the hash of its last line, which covers every line above).
-# Out: one .ots proof per head, which leads to a Bitcoin block.
-"""Bitcoin timestamps of ledger heads (OpenTimestamps; rule v2, prospective-v2.md).
+"""Timestamp each ledger's head on Bitcoin (OpenTimestamps), to prove it existed by then.
+
+Step 4 of 5 (ANCHOR, Bitcoin side). No key: Bitcoin's proof of work carries the evidence.
+
+In:  each ledger's head (the hash of its last line, which covers every line above it).
+Out: one .ots proof per head in docs/ledgers/ots/, which upgrade() ties to a Bitcoin block.
 
 A head is the SHA-256 of a ledger's last line; each line names the one before, so the head commits
 to every line above it. ``stamp`` submits each ledger's current head to public OpenTimestamps
@@ -204,6 +206,10 @@ def stamp_digest(digest: bytes, calendars: Sequence[str] = CALENDARS,
     return proof
 
 
+# The life of a proof, in three calls:
+#   1. stamp()    today: send the head to the calendars; the proof is "pending".
+#   2. upgrade()  hours later: a calendar has put it in a Bitcoin block; fetch that path.
+#   3. verify()   any time after: replay the path up to the block header's Merkle root.
 def stamp(root: Path, calendars: Sequence[str] = CALENDARS,
           submit: Callable[[str, bytes], Timestamp] | None = None) -> list[Path]:  # fmt: skip
     """Stamp every ledger whose current head has no proof yet.

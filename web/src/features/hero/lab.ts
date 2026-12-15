@@ -1,6 +1,6 @@
-// `?lab=satellite`: the satellite alone with orbit controls, for close inspection. It reuses the
-// hero's satellite rig (materials, environment, lights, shoulder) and the same bloom chain, but
-// never loads globe.gl.
+// Show the satellite alone with orbit controls, for close inspection (`?lab=satellite`).
+// In:  a container. Out: the hero's satellite and bloom, without globe.gl.
+
 import {
   ACESFilmicToneMapping,
   HalfFloatType,

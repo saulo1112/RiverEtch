@@ -1,4 +1,6 @@
-// The map's key: what the colours, the hatching and the amber outline mean.
+// Show the map's key: what the colours, the hatching and the amber outline mean.
+// In:  the layer shown. Out: the legend.
+
 import { CASE_COPY } from "../content.ts";
 import { ALONG_CLASSES, CLASS_COLORS } from "../../reaches/along.ts";
 import type { LayerMode } from "../map.ts";

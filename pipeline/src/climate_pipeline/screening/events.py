@@ -1,4 +1,9 @@
-"""The documented event catalog and how events are matched to scenes.
+"""Match documented events (floods, spills) to satellite passes, and count hits and misses.
+
+Research: part of the screening.
+
+In:  the event catalog and a site's scored passes.
+Out: per event observable or not, hit or miss, and the chance rate to compare with.
 
 An event is "observable" when at least one usable scene falls in its window (a few days before
 to a week or so after). An observable event is a hit when any anomaly score in the window

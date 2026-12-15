@@ -1,4 +1,9 @@
-// Serves STEP 5 of 5 (CHECK) for a whole file that someone was sent.
+// Check a whole file someone was sent (a zip, CSV or record) against the site's sealed records.
+// Step 5 of 5 (CHECK). Nothing inside the file is trusted; its proofs are only compared.
+//
+// In:  the file's bytes, and the site's records, ledgers, anchors and proofs.
+// Out: a FileReport: each row found by its fingerprint and compared cell by cell.
+//
 // "Check a file": a RiverEtch export (.zip), a CSV or a record (JSON) someone was sent, checked in
 // the browser against the site's own sealed records. Nothing inside the file is trusted: each row
 // is found by its fingerprint in the site's record list, compared cell by cell with the site's
@@ -6,6 +11,7 @@
 // posts are read from Ethereum, and its Bitcoin timestamps and signatures are checked as the
 // single-reading check does. The proofs inside a zip are only compared with that, never used. A
 // fingerprint proves a reading was not changed after its date, not that it is right.
+
 import { anchorStatus, ledgerPath, subjectLabel, type ChainAnchor } from "../chain/ledger.ts";
 import type { BlockHeader } from "../chain/ots.ts";
 import {

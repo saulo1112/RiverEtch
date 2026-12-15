@@ -1,6 +1,8 @@
-"""Extreme days of a demo reach's gauge record (rule v1, section 5): the thresholds, the counts and
-ranks per year, what the satellite saw and the lock box's pairs, from synthetic values and from the
-committed files (they reproduce the counts disclosed in docs/water-quality/prospective.md)."""
+"""Test reach/extremes.py: thresholds, counts and ranks of extreme days.
+
+In:  synthetic values, and the committed files (they must give the disclosed counts).
+Out: pass or fail.
+"""
 
 import json
 from datetime import date, timedelta

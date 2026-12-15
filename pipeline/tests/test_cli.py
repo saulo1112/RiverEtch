@@ -1,3 +1,9 @@
+"""Test cli.py: the version, the help text, and arguments that must go together.
+
+In:  command lines.
+Out: pass or fail.
+"""
+
 from importlib.metadata import version
 
 import pytest

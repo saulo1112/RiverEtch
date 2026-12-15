@@ -1,4 +1,6 @@
-// The year's water temperature from Landsat, beside the gauge's own value.
+// Chart the year's water temperature from Landsat, beside the gauge's own value.
+// In:  the temperature records and the gauge's readings. Out: an SVG chart.
+
 import { useState, type KeyboardEvent } from "react";
 
 import { thermalValidatedAt } from "../../reaches/scene.ts";

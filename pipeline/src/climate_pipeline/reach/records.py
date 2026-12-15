@@ -1,12 +1,20 @@
-# Holds STEP 2 of 5 (ESTIMATE), in estimate(), and the start of STEP 3 (SEAL), in record().
-"""Observation records v2 of a reach's scenes: z-scores, estimates and the sealed record.
+"""Turn one satellite pass into a sealed record: score it, estimate turbidity, seal it.
 
-A record never changes once sealed, so a new scene's z-scores compare it with the frozen baseline
-only (the reach's scenes up to ``baseline_end``), under the D0 rule of the screening: season group
-of at least 8 values, else all of at least 12, sigma = max(1.4826 MAD, floor). The verdict follows
-from the NDTI z-scores alone; NIR/red gets the same rule as context. An estimate shows a value only
-where its model card's level for the predicted range is validated or estimated, and nothing when
-any abstention rule applies.
+Step 2 (ESTIMATE) and the start of step 3 (SEAL). reach/run.py calls it once per pass.
+
+In:  a Measure (step 1's band averages per sub-reach), the river's frozen Baseline, its model cards.
+Out: an ObservationRecordV2 that carries its own SHA-256.
+
+The three functions worth knowing:
+    z_scores()  How unusual is this pass compared with the river's own past?
+    estimate()  A turbidity value with its 90 % range, a class, or the reason we give none.
+    record()    Put it all together and seal it.
+
+Why the history is frozen: a sealed record can never change, so every new pass is compared with
+the same past (the passes up to ``baseline_end``), never with passes that came after it.
+The z-score uses median and MAD instead of mean and standard deviation, so one cloudy pass in the
+history can't drag the baseline: sigma = max(1.4826 MAD, floor), from 8 values of the same season,
+else 12 of any. Only NDTI decides the verdict; NIR/red is scored the same way as context.
 """
 
 from __future__ import annotations
@@ -285,6 +293,7 @@ def record(reach_id: str, measure: Measure, baseline: Baseline, estimates: Seque
     Returns:
         The sealed record.
     """
+    # Score both indices against the frozen history. Only NDTI feeds the verdict below.
     ndti_z = z_scores(baseline.ndti, baseline.days, signals(measure.ndti), measure.day, rainy,
                       screening)  # fmt: skip
     nir_z = z_scores(baseline.nir_red, baseline.days, signals(measure.nir_red), measure.day,
@@ -307,4 +316,5 @@ def record(reach_id: str, measure: Measure, baseline: Baseline, estimates: Seque
             processing_baseline=[i.processing_baseline for i in measure.items]),
         supersedes=supersedes,
     )  # fmt: skip
+    # The seal: SHA-256 of the record's canonical JSON, written into the record itself.
     return v2.seal(rec)

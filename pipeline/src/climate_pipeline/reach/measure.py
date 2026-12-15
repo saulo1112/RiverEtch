@@ -1,5 +1,9 @@
-# Holds STEP 1 of 5 (READ): see measure(), at the end of the file.
-"""One scene of a reach: NDTI and NIR/red per sub-reach, and the estimate station's window.
+"""Measure one satellite pass over a river: NDTI and NIR/red per sub-reach, and the station window.
+
+Step 1 of 5 (READ): see measure(), at the end of the file.
+
+In:  one Sentinel-2 L2A pass, read only over the box around the reach.
+Out: a Measure: the band averages per sub-reach, and the station window's features.
 
 The sub-reaches are the screening's, from the water frequency of the frozen geometry period; the
 scene is read only over the box around them. The estimate station's 300 m and core windows are
@@ -238,11 +242,14 @@ def measure(acquisition: Acquisition, reader: MemoReader, result: Stage1Result,
     Returns:
         The measure.
     """
+    # a) NDTI per sub-reach, with the pixel guards; an unusable pass comes back with its reason.
     scene = measure_acquisition(result, acquisition, reader, screening)
+    # b) NIR/red on the same pixels, only for a usable pass.
     ratio = nir_red(result, acquisition, reader, screening) if not scene.exclusion else {}
     row: Mapping[str, float] = {}
     stats: Mapping[str, float] = {}
     problem = "no estimate station"
+    # c) The station's small window: the features the model card was trained on.
     if station is not None:
         try:
             rows = values.measure(acquisition, "earth-search", reader, station.windows,

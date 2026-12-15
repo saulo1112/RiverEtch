@@ -1,5 +1,9 @@
-# Research: checks published formulas against the same Magdalena samples. Never in a record.
-"""Route B of the water-quality validation v2: ACOLITE (DSF, RAdCor) with published models.
+"""Check published physics-based models against the same Magdalena samples (route B).
+
+Research: report-only; nothing here ever reaches a record.
+
+In:  ACOLITE's reflectances (DSF and RAdCor) and L2A's, on the same pairs.
+Out: each correction and model's error, and the adjacency verdict.
 
 A physics check, report-only: nothing here reaches a record. The pairs are D15's Magdalena pairs
 (the same samples, scenes and matching rules); the reflectances are ACOLITE's medians over the

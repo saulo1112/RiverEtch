@@ -1,4 +1,7 @@
-// The year's turbidity chart, one point per pass.
+// Chart the year's turbidity, one point per pass.
+// In:  the year's records: values with ranges, or classes.
+// Out: an SVG chart, selectable by pointer and keyboard.
+
 import { useState, type KeyboardEvent } from "react";
 
 import { classEdges, classSpan, gaugeAt, isUngauged, turbidity } from "../../reaches/scene.ts";

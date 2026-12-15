@@ -1,4 +1,7 @@
 /*
+ * Style the hero's UI layer, scoped under .hero-ui.
+ * In:  the overlay's markup, and --gx/--gy/--d written by the scene. Out: its layout.
+ *
  * Hero UI layer. Styles are scoped under .hero-ui (shared tokens: styles/tokens.css); the overlay
  * is a direct child of .hero, so `.hero > div` already stretches it over the section and
  * `.hero > *` gives it the globe centre (--gx/--gy) and the disc size (--d) written by the scene.

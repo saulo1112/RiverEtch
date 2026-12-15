@@ -1,3 +1,9 @@
+"""Test screening/report.py: table formatting and exclusion categories.
+
+In:  small rows.
+Out: pass or fail.
+"""
+
 from pathlib import Path
 
 import pandas as pd

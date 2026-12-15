@@ -1,3 +1,7 @@
+# Run ACOLITE's atmospheric correction over each station's window, in ACOLITE's own environment.
+# In:  the scene list, the L2A window rows and pixels, and the Level-1C folders in out/l1c.
+# Out: acolite-windows.csv (median reflectance per window), run-log.csv and manifest.csv.
+# The docstring below is also this script's --help text.
 """Stage 2c runner: ACOLITE over the station windows, in ACOLITE's own environment.
 
 Run it with the separate environment's Python, never the project's (README.md), from

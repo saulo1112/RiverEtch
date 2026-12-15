@@ -1,3 +1,9 @@
+"""Test validation/verdict.py: the verdict follows the criteria, and the binomial tail.
+
+In:  hand-made criteria results.
+Out: pass or fail.
+"""
+
 import math
 
 import pytest

@@ -1,4 +1,6 @@
-// The cases screen: rivers checked against a gauge first, then rivers with none.
+// Show the cases screen: rivers checked against a gauge first, then rivers with none.
+// In:  the catalog and each reach's summary. Out: the panel of cards.
+
 import { ArrowLeft, CircleHelp } from "lucide-react";
 import { useId, useState, type Ref } from "react";
 

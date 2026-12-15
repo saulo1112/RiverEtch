@@ -1,4 +1,9 @@
-"""A reach's station window in its earlier years (preregistration-along-river.md, section 5).
+"""Estimate turbidity at a river's station for the years before its sealed records.
+
+Not sealed: recomputed from committed files, for the web's turbidity chart.
+
+In:  station-windows.csv (every pass since 2019) and the reach's frozen card.
+Out: history.json, each pass labelled trained on, tested on, after both, or never seen.
 
 The baseline measured the station's (or the reading spot's) window on every pass from 2019
 (``station-windows.csv``, committed). This module reads each of those passes with the reach's own

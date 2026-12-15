@@ -1,5 +1,6 @@
-// Every tunable of the hero scene lives here. Units: globe radius R = 100 scene units, angles in
-// degrees unless a name says otherwise, times in seconds. Colors are sRGB hex strings.
+// Set every tunable of the hero scene: quality, Earth, camera, orbit, satellite, effects.
+// In:  `?quality=low|high` and other URL options.
+// Out: constants. Globe radius is 100, angles in degrees, times in seconds, colours sRGB.
 
 /** Rendering quality preset name; `?quality=low|high` overrides the default. */
 export type QualityName = "low" | "high";

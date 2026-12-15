@@ -1,4 +1,5 @@
-// Easing curves shared by the hero dive and the map flight.
+// Define the easing curves shared by the hero dive and the map flight.
+// In:  progress from 0 to 1. Out: eased progress, also from 0 to 1.
 
 /** An easing curve: maps progress 0..1 to eased progress (0 → 0, 1 → 1). */
 export type Easing = (t: number) => number;

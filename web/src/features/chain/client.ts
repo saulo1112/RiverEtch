@@ -1,5 +1,9 @@
-// Serves STEPS 4 and 5 of 5: anchor.ts writes through it, the browser reads through it.
-// Reads and writes the ledger anchor through ethers v6.
+// Read and write the LedgerAnchor contract through ethers v6.
+// Steps 4 and 5 of 5: anchor.ts writes through it, and the browser reads through it.
+//
+// In:  a provider (to read) or a signer (to write), and the ledgers' subjects.
+// Out: each ledger's anchors on Sepolia, or the anchoring transaction.
+
 import { Contract, id, type ContractRunner } from "ethers";
 
 import { LEDGER_ANCHOR_ABI } from "./abi.ts";

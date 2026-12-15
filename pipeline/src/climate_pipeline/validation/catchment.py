@@ -1,4 +1,9 @@
-"""Rain coincidence for the validation: the screening's point rule, the catchment rule, the union.
+"""Decide whether rain explains an anomaly: rain at a point, across the catchment, or either.
+
+Research: part of the validation.
+
+In:  the catchment's grid points and Open-Meteo's hourly rain.
+Out: per pass, the point flag, the catchment flag and their union.
 
 The catchment rule samples Open-Meteo at the committed grid points; points that Open-Meteo serves
 from the same grid cell are merged. Window sums follow ``RainSeries.window_sum`` exactly (whole

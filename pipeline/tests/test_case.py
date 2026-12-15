@@ -1,3 +1,9 @@
+"""Test validation/case.py: the demo's case file and its simulated permit.
+
+In:  a small synthetic reach and its scenes.
+Out: pass or fail. A failure means a real name or a "real" permit could reach the UI.
+"""
+
 import json
 from datetime import UTC, date, datetime
 

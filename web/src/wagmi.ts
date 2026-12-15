@@ -1,4 +1,6 @@
-// Wallet settings: the Sepolia test network only. A wallet is optional in the app.
+// Configure the wallet connection: the Sepolia test network only. A wallet is optional.
+// In:  VITE_* settings. Out: wagmi's config.
+
 import { getDefaultConfig } from "@rainbow-me/rainbowkit";
 import { http } from "wagmi";
 import { sepolia } from "wagmi/chains";

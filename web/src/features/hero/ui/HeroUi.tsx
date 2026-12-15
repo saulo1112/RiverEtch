@@ -1,5 +1,6 @@
-// The hero's UI layer over the scene: the header with the profile menu, and one screen at a time
-// (the entry copy, or the demo analyst's cases), the bottom row and the "How it works" dialog.
+// Layer the UI over the hero scene: header, one screen at a time, footer, "How it works".
+// In:  which screen is open. Out: the overlay.
+
 import { focusForVisitor } from "../../ui/modality.ts";
 import "@fontsource-variable/inter-tight";
 import "@fontsource-variable/geist-mono";

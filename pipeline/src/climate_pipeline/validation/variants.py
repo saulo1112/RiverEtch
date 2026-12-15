@@ -1,5 +1,9 @@
-# Research: repeats the anomaly test with one assumption changed at a time.
-"""Assumption variants: robust z-scores under each baseline rule, anomaly flags and persistence.
+"""Repeat the anomaly test with one assumption changed at a time.
+
+Research: part of the validation.
+
+In:  the reach's NDTI series and each variant's baseline rule.
+Out: z-scores, anomaly flags and persistent episodes per variant.
 
 D0 is the screening's rule (``screening.stage2.robust_z`` for a reach without regime changes);
 every other variant changes one thing. Episodes merge anomalous scenes that are close in time.

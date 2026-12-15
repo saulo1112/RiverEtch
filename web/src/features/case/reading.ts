@@ -1,7 +1,6 @@
-// Pure helpers that turn a model card's locked-test numbers into words a reader can use: how many
-// times smaller the satellite's error is than guessing the river's usual value, how many test
-// passes fell inside the 90 % range, and which way an estimate tends to lean. No React, so the
-// web tests run them directly. (Ordinals come from `reaches/climate.ts`.)
+// Turn a model card's test numbers into words: how much better than guessing, how often inside.
+// In:  the card's locked-test numbers.
+// Out: the gain over guessing the usual value, the passes inside the 90 % range, the lean.
 
 /** How the satellite's error compares with guessing the river's usual value. */
 export type Gain =

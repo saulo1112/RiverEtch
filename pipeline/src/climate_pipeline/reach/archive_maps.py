@@ -1,4 +1,9 @@
-"""The earlier years' images, 2019 to 2025, on the map (preregistration-archive-maps.md).
+"""Draw the map and true-colour image of each pass from 2019 to 2025. Run by archive-maps.yml.
+
+Not sealed and not estimated: only images, drawn with the same code as a 2026 pass.
+
+In:  the passes a reach's archive/<year>.json lists.
+Out: the images, published on the data branch only.
 
 The earlier years' passes (``archive.run``) keep no image. This module draws, for every pass a
 reach's ``archive/<year>.json`` lists and only those, the same two images a 2026 record's pass has,

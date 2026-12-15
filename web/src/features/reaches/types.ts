@@ -1,6 +1,8 @@
-// The files the pipeline writes for the web (docs/water-quality/reach/README.md, "Files for the
-// web"), as the case view reads them. Records follow the observation record v2 contract
-// (docs/schema/observation-record.v2.schema.json); only the fields the UI uses are typed.
+// Type the files the pipeline writes for the website, as the case view reads them.
+// In:  nothing. Out: types only.
+//
+// Records follow docs/schema/observation-record.v2.schema.json; only the fields the UI uses are
+// typed.
 
 /** A `[longitude, latitude]` pair in decimal degrees (GeoJSON order). */
 export type LngLat = readonly [number, number];

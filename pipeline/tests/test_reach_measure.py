@@ -1,3 +1,9 @@
+"""Test reach/measure.py: reading only the corridor gives the same pixels as the full grid.
+
+In:  a synthetic site.
+Out: pass or fail.
+"""
+
 from pathlib import Path
 
 import numpy as np

@@ -1,8 +1,7 @@
-// DEVELOPMENT ONLY (`?tiles=stub`): a `stub://` tile protocol that draws tiles on a canvas, so the
-// flythrough can be checked without network access to the imagery and terrain servers. Imagery is a
-// dark checker labelled with its z/x/y; elevation is continuous Terrarium-encoded hills. Add
-// `&tileDelay=<ms>` to make every tile arrive late, like over a slow network
-// (`window.__stubTileDelay` overrides it at run time).
+// Draw fake map tiles on a canvas, so the flythrough can be tested offline. Development only.
+// In:  `?tiles=stub` in the URL; `&tileDelay=<ms>` makes every tile arrive late.
+// Out: a `stub://` tile protocol: dark labelled imagery and smooth Terrarium hills.
+
 import { addProtocol } from "maplibre-gl";
 
 const SIZE = 256;

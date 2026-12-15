@@ -1,3 +1,7 @@
+// Test hero/drag.ts: latitude limits, momentum and the globe's frame.
+// In:  numbers.
+// Out: pass or fail.
+
 import assert from "node:assert/strict";
 import { test } from "node:test";
 

@@ -1,4 +1,9 @@
-"""Network snapshots of every raw input, each recorded with URL, status, bytes, SHA-256 and time.
+"""Download each raw input once, recording its URL, status, size, SHA-256 and time.
+
+Research: not part of the five steps.
+
+In:  public sources: IDEAM, datos.gov.co, Open-Meteo, CHIRPS, ACOLITE's repository.
+Out: snapshot files under the calibration's inputs folder, and one manifest row each.
 
 Snapshots are written under the calibration's ``inputs`` folder and committed, so the analysis
 reruns offline. Long IDEAM series are committed as the verbatim header plus the lines inside the

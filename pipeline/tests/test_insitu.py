@@ -1,3 +1,9 @@
+"""Test validation/insitu.py: matching samples and levels to passes, and the reading rule.
+
+In:  synthetic samples, levels and passes.
+Out: pass or fail.
+"""
+
 import math
 from datetime import UTC, date, datetime, timedelta
 from pathlib import Path

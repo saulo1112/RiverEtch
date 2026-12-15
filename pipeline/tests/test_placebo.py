@@ -1,3 +1,9 @@
+"""Test validation/placebo.py: shuffling within a season keeps dates and seasons.
+
+In:  synthetic scene records.
+Out: pass or fail, and the same result on every run.
+"""
+
 import random
 from datetime import date, timedelta
 from pathlib import Path

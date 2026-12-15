@@ -1,4 +1,8 @@
 // SPDX-License-Identifier: UNLICENSED
+// Test LedgerAnchor.sol in Solidity: who owns it, what an anchor stores, how batches behave.
+// In:  a fresh contract for each test.
+// Out: pass or fail. The fuzz test tries many growing ledgers and checks every anchor is kept.
+
 pragma solidity ^0.8.34;
 
 import {Test} from "forge-std/Test.sol";

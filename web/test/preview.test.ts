@@ -1,3 +1,7 @@
+// Test hero/ui/preview.ts: outline, loading, loaded and failed thumbnails.
+// In:  each loading state.
+// Out: pass or fail. A card must never show a broken image.
+
 import assert from "node:assert/strict";
 import { test } from "node:test";
 

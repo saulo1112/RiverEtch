@@ -1,5 +1,9 @@
-# Research: lists the images still to process with ACOLITE.
-"""v4, section C: the scenes RAdCor Stage B needs (preregistration, v2.2 Stage B).
+"""List the scenes still to process with ACOLITE RAdCor (v4, section C).
+
+Research: not part of the five steps.
+
+In:  the Magdalena pairs Route B lacks.
+Out: scenes.csv and l2a-windows.csv (committed), and a pixel file (not committed).
 
 Stage B processes, with ACOLITE RAdCor, the Magdalena pairs of v2's sensitivity set (±1 day, or
 ±3 days with stable flow, core window) that Route B lacks. This module lists them, without any

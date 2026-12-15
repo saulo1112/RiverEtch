@@ -1,3 +1,7 @@
+// Test the first screen's counts of rivers and sealed passes against the committed records.
+// In:  the committed ledgers.
+// Out: pass or fail. A live ledger must be counted as the build counts it.
+
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { test } from "node:test";

@@ -1,9 +1,13 @@
+// List the demo's rivers, and what the globe needs before their files load.
+// In:  nothing. Out: each case's id, where to dive, and how the map frames it.
+//
 // The demo's cases: the two gauged reaches the water-quality validation v5 chose by its
 // preregistered rule, the ungauged reach of the transfer test, and the reach outside the tested
 // region (docs/water-quality/report.md). Everything a case shows comes from the pipeline's
 // committed files (docs/water-quality/reach/<id>/examples/, served under /data/reaches);
 // this catalog only holds what the globe needs before those files load: where to dive and how the
 // map frames the reach.
+
 import type { LngLat } from "./types.ts";
 
 /** One case of the demo workspace. */

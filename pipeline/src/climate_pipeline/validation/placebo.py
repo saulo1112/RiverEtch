@@ -1,5 +1,9 @@
-# Research: shuffles passes between dates of the same season, to see what chance alone gives.
-"""Within-season placebo: shuffle the target's scenes between dates of the same season.
+"""Shuffle passes between dates of the same season, to see what chance alone would give.
+
+Research: part of the validation.
+
+In:  the target reach's passes and its rain flags.
+Out: the placebo counts to set beside the real ones.
 
 A scene's measurements (NDTI at every glint limit, its checks and its glint share) move to
 another date of the same season; the date's rain flag stays. S1, the number of D0 anomalies that

@@ -1,8 +1,11 @@
-// Goes with STEP 4 of 5 (ANCHOR): writes the list of anchors again, from the contract alone.
-// Rebuilds docs/ledgers/anchors.jsonl from the LedgerAnchor's state, read-only, through a public
-// Sepolia RPC (no key, no keystore, no transaction). `anchor.ts` does the same after anchoring.
+// Rebuild docs/ledgers/anchors.jsonl from the contract alone. Read-only.
+// Goes with step 4 of 5 (ANCHOR).
+//
+// In:  the LedgerAnchor contract on Sepolia, through a public RPC. No key, no transaction.
+// Out: docs/ledgers/anchors.jsonl, one line per anchor. anchor.ts does the same after anchoring.
 //
 //   npx tsx scripts/anchor-log.ts            (from contracts/; SEPOLIA_PUBLIC_RPC overrides the RPC)
+
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 

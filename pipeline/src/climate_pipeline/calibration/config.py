@@ -1,4 +1,10 @@
-"""Settings of the calibration validation (``pipeline/calibration.yaml``), validated on load."""
+"""Load pipeline/calibration.yaml, and refuse it if any setting is missing or wrong.
+
+Research: the settings of the calibration study.
+
+In:  pipeline/calibration.yaml.
+Out: a frozen CalibrationConfig, so no setting can change during a run.
+"""
 
 from __future__ import annotations
 

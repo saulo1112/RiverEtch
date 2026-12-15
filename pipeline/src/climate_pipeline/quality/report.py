@@ -1,4 +1,9 @@
-"""Outputs of the water-quality validation v2, the MANIFEST and its verification.
+"""Write the water-quality study's outputs and MANIFEST, and check a rerun against them.
+
+Research tooling: CI runs verify() on every relevant change (quality.yml).
+
+In:  the results of quality/run.py.
+Out: CSV, JSON and Markdown files and their MANIFEST; verify() lists any that disagree.
 
 As in D15, every CSV, JSON and Markdown output is deterministic (no times, sorted keys, rounded
 floats), so a recomputation from the committed snapshots matches the MANIFEST byte for byte on the

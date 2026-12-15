@@ -1,6 +1,10 @@
-# Runs STEPS 1 to 3 of 5 for each new satellite pass: read it, estimate, seal the record.
-# Start at run(); append_ledger() adds the sealed record to the ledger.
-"""``climate-pipeline reach baseline`` and ``reach run``: observation records v2 of a reach.
+"""Publish each new satellite pass of a river as a sealed record. The heart of the daily run.
+
+Steps 1 to 3 of 5: read the pass, estimate, seal the record and add it to the ledger.
+Start at run(); append_ledger() chains the sealed record into ledger.jsonl.
+
+In:  the reach's settings, its frozen baseline and model cards, and the new passes (STAC).
+Out: records/<pass>.json, ledger.jsonl, latest.json, series.json under out/reach/<site>/.
 
 ``baseline`` runs once per reach. On the frozen baseline's usable scenes it measures NIR/red per
 sub-reach and the estimate station's windows, and NDTI again (compared with the frozen value as a
@@ -615,17 +619,21 @@ def run(cfg: ReachConfig, root: Path, site_id: str, since: date | None, until: d
     hashes = {t: cards.card_hash(c) for t, c in s.cards.items()}
     guards = s.quality.window.as_calibration()
     with_value = values_anchored(root)
+    # The hash of the three settings files goes into every record, so a changed setting shows.
     settings = config_path or root / "pipeline" / "reach.yaml"
     params = hashlib.sha256(b"".join(p.read_bytes() for p in (
         settings, root / cfg.screening_config, root / cfg.quality_config))).hexdigest()  # fmt: skip
     commit = head()
     created = datetime.now(UTC).isoformat(timespec="seconds")
+    # Every Sentinel-2 pass over the reach in the date range, from the public catalogue.
     acqs, sun = imagery.search(s.quality, "earth-search", _bbox(s.site), since, until)
     summary = RunSummary(EXIT_OK)
     scene_mb = corridor_mb(s.corridor.grid) + (BAND_MB["earth-search"] if s.station else 0.0)
-    for acq in sorted(acqs, key=lambda a: (a.datetime, a.key)):
+    for acq in sorted(acqs, key=lambda a: (a.datetime, a.key)):  # oldest first
+        # A pass already recorded or skipped is never read again (state.json remembers it).
         if acq.key in state.decided:
             continue
+        # Stop cleanly at a cap (network or disk); the next run resumes from this pass.
         if summary.network_mb / 1000 >= cfg.budgets.max_gb:
             summary.stopped = f"network cap of {cfg.budgets.max_gb:g} GB reached"
             summary.exit_code = EXIT_CAP
@@ -636,6 +644,8 @@ def run(cfg: ReachConfig, root: Path, site_id: str, since: date | None, until: d
             summary.stopped, summary.exit_code = str(error), EXIT_CAP
             break
         try:
+            # 1. READ. The cloud mask (SCL) first, because it's small; the bands only if the
+            #    river is visible.
             summary.network_mb += SCL_MB * 5
             if not m.observable(acq, s.reader, s.full, s.screening):
                 if hasattr(s.reader, "forget"):
@@ -648,11 +658,13 @@ def run(cfg: ReachConfig, root: Path, site_id: str, since: date | None, until: d
             if measure.exclusion:
                 state.decided[acq.key] = summary.skipped[acq.key] = f"excluded: {measure.exclusion}"
                 continue
+            # 2. ESTIMATE. One estimate per target (turbidity, TSS), or the reason for none.
             estimates = [
                 records.estimate(s.cards.get(t.id), hashes.get(t.id, ""), t, measure,
                                  baseline.estimates.get(t.id, []), guards, lab, with_value)
                 for t in s.quality.targets if t.id in s.reach.targets
             ]  # fmt: skip
+            # 3. SEAL. Build the record; it comes back with its SHA-256 written inside.
             rec = records.record(site_id, measure, baseline, estimates,
                                  rain_flags(s, acq, http, cache), set(s.reach.rainy_months),
                                  s.screening, cfg.threshold, commit, params)  # fmt: skip
@@ -661,6 +673,7 @@ def run(cfg: ReachConfig, root: Path, site_id: str, since: date | None, until: d
             summary.failed[acq.key] = str(error)
             summary.exit_code = EXIT_PARTIAL
             continue
+        # Save the record, then chain it into the ledger (the last part of step 3).
         file = f"records/{rec.date}_{acq.key}.json"
         (folder / file).write_text(rec.model_dump_json(indent=2, by_alias=True) + "\n",
                                    encoding="utf-8", newline="\n")  # fmt: skip
@@ -682,7 +695,7 @@ def run(cfg: ReachConfig, root: Path, site_id: str, since: date | None, until: d
     capped = summary.exit_code == EXIT_CAP and left
     state.resume = min(a.datetime.date() for a in left).isoformat() if capped else None
     state.save(folder / "state.json")
-    write_views(folder)
+    write_views(folder)  # series.json and latest.json: the files the website reads
     return summary
 
 

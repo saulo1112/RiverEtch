@@ -1,3 +1,9 @@
+"""Test calibration/sources.py: snapshots, their manifest, retries and read errors.
+
+In:  fake HTTP responses.
+Out: pass or fail. A failure means an input could be saved without its provenance.
+"""
+
 import csv
 import io
 import math

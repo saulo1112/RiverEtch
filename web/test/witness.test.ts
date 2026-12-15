@@ -1,3 +1,7 @@
+// Test chain/witness.ts: which proof covers a line, block headers, and the head's signature.
+// In:  committed proofs and signatures, and fake explorers.
+// Out: pass or fail. Headers count only when the explorers that answer agree.
+
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";

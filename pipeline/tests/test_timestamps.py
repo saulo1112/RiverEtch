@@ -1,10 +1,8 @@
-"""Bitcoin timestamps of ledger heads (OpenTimestamps): a real Bitcoin-attested example proof
-verifies against its block header and fails against any other; a pending proof stays pending;
-stamping and upgrading work offline with injected calendars; the ledger list mirrors the anchor
-script's.
+"""Test timestamps.py: a real Bitcoin proof verifies, and any other block or hash doesn't.
 
-The fixtures ``hello-world.txt(.ots)`` and ``incomplete.txt(.ots)`` are the example proofs of
-github.com/opentimestamps/opentimestamps-client (``examples/``, commit 5d5d325b2a70)."""
+In:  a committed proof, and fake calendars for stamping offline.
+Out: pass or fail. Also checks Python stamps the same ledgers anchor.ts anchors.
+"""
 
 import hashlib
 import re

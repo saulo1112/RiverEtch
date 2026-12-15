@@ -1,3 +1,7 @@
+// Test that the incremental colorizer writes exactly what colorize() writes.
+// In:  a small packed map, revealed step by step.
+// Out: pass or fail.
+
 import assert from "node:assert/strict";
 import { test } from "node:test";
 

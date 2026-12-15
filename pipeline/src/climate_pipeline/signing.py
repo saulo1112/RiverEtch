@@ -1,5 +1,9 @@
-# Goes with STEP 4 of 5 (ANCHOR): signs each ledger's head, to show who published it.
-"""``climate-pipeline sign``: post-quantum signatures of ledger heads (ML-DSA-65, FIPS 204).
+"""Sign each ledger's head with a post-quantum key (ML-DSA-65), to show who published it.
+
+Goes with step 4 of 5 (ANCHOR). The owner signs by hand; the website verifies.
+
+In:  the ledgers' heads, and the private key in ~/.riveretch/ (never in the repository).
+Out: docs/ledgers/signatures.jsonl, detached: no record or ledger line changes.
 
 A ledger's head (the SHA-256 of its last line) commits to every record above it, so signing heads
 says who published each state of a ledger, in a scheme a quantum computer is not known to break

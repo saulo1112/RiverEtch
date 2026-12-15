@@ -1,4 +1,6 @@
-// Shown for the years before 2026: says that they were recomputed later and are not sealed.
+// Explain the years before 2026: recomputed later with the frozen models, and not sealed.
+// In:  the year shown. Out: the notice and a download link.
+
 import { Download } from "lucide-react";
 
 import type { ReachData } from "../../reaches/types.ts";

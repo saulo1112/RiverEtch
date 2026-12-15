@@ -1,7 +1,7 @@
-"""The baseline validation (Magdalena settings) on the synthetic reaches of the Urrá test.
+"""Test the baseline validation end to end, with the Magdalena settings, on synthetic reaches.
 
-The target carries five injected turbid passes, so it must not read as quiet; the in-situ data
-come from a mocked open-data endpoint whose turbidity follows the synthetic NDTI.
+In:  the synthetic reaches of the Urra test, with injected turbid passes.
+Out: pass or fail on quietness, corridors, injection, the demo event and the outputs.
 """
 
 import csv

@@ -1,5 +1,5 @@
-// GLSL snippets shared by the hero's custom materials. All of them work in linear HDR color,
-// before the tone mapping and color space chunks.
+// Share GLSL snippets among the hero's materials: a soft brightness limit and dithering.
+// In:  nothing. Out: GLSL strings, in linear HDR colour, before tone mapping.
 
 /**
  * `heroLuminance(rgb)` (Rec. 709) and `heroShoulder(rgb, knee, maxLuminance)`: a soft luminance

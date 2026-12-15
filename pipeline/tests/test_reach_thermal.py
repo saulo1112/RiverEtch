@@ -1,3 +1,9 @@
+"""Test reach/thermal.py: temperature estimates, abstention, and the record's seal.
+
+In:  hand-made cards and passes.
+Out: pass or fail. An edit must break the seal.
+"""
+
 import json
 from pathlib import Path
 

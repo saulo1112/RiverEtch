@@ -1,6 +1,6 @@
 /*
- * Wallet control (profile menu and case-view corner). Colors and type come from the shared tokens
- * (styles/tokens.css), which both the hero overlay and the case view define.
+ * Style the wallet control. Colours and type come from the shared tokens (styles/tokens.css).
+ * In:  the control's markup. Out: its layout.
  */
 
 .wallet {

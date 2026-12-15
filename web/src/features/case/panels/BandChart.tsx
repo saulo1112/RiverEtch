@@ -1,4 +1,7 @@
-// A chart of one stretch of river where each pass falls in a class, not at an exact value.
+// Chart one stretch of river where each pass falls in a class, not at an exact value.
+// In:  the passes' classes for that stretch.
+// Out: an SVG chart of class bands over time.
+
 import { useState, type KeyboardEvent } from "react";
 
 import { CASE_COPY, daysBetween, formatDate } from "../content.ts";

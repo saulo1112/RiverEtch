@@ -1,4 +1,6 @@
-// One pass in numbers: how much of the river was seen, what was lost, and the spread of NDTI.
+// Show one pass in numbers: how much of the river was seen, what was lost, the spread of NDTI.
+// In:  the pass's statistics (reaches/analysis.ts). Out: the panel.
+
 import type { PassStats } from "../../reaches/analysis.ts";
 import { CASE_COPY } from "../content.ts";
 import { rampRgb } from "../ramp.ts";

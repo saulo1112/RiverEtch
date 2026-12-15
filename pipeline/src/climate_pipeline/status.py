@@ -1,4 +1,7 @@
-"""``climate-pipeline status``: what the daily run did, for the web app's status panel.
+"""Write status.json: what the daily run did, for the website's status panel.
+
+In:  the run's own step log and the committed files on the data branch.
+Out: status.json: steps, exit codes, newest record, anchor and timestamp, recent failures.
 
 The daily workflow (``.github/workflows/daily.yml``) writes ``status.json`` on the ``data``
 branch after every run: the run's steps and exit codes, the last successful run, the newest

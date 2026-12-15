@@ -1,3 +1,9 @@
+// Show one river: the satellite map, its panels, and the flight in from the globe.
+// Website UI. The panels inside it run step 5 (CHECK) on demand.
+//
+// In:  the reach's id and files (records, ledger, maps, geometry), and the chosen pass.
+// Out: the case view: map, case file, legend, record and timeline panels, toolbar.
+//
 // The case view: a MapLibre map of the reach under night shades, with the case file, legend,
 // record and timeline panels, the map's toolbar and controls, and the optional wallet in the
 // corner. In a flythrough it mounts hidden at the top-down handoff pose, crossfades in over the
@@ -6,6 +12,7 @@
 // river, the pass's statistics, a time-lapse of the year and two passes compared side by side. The
 // map module is loaded on demand (loadMap.ts) and created once per mount, StrictMode double mounts
 // included.
+
 import { focusForVisitor } from "../ui/modality.ts";
 import "@fontsource-variable/inter-tight";
 import "@fontsource-variable/geist-mono";

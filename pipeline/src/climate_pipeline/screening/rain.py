@@ -1,5 +1,9 @@
-# Serves STEP 3 of 5 (SEAL): the rain before a pass, kept in the record as context.
-"""Hourly precipitation from the Open-Meteo historical archive and the rain windows used.
+"""Fetch hourly rain before a pass, from the Open-Meteo archive.
+
+Serves step 3 of 5 (SEAL): the record keeps it as context, never as a measurement.
+
+In:  a site's points and a time range.
+Out: a RainSeries, and the rain sums over the windows before each pass.
 
 Open-Meteo's archive is a reanalysis-based grid (kilometres to tens of kilometres), so it can miss
 convective Andean showers; the screening samples the site center plus upstream points and treats

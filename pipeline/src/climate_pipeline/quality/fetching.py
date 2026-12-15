@@ -1,4 +1,9 @@
-"""The network side of the water-quality validation v2: the Colombian station selection.
+"""Choose the Colombian stations of the water-quality study from metadata only.
+
+Research: not part of the five steps.
+
+In:  station catalogues, and imagery to judge each point's main channel and width.
+Out: stations.csv, committed before any value is fetched.
 
 ``fetch_stations`` reads metadata only (no sample value): the water-quality points of each listed
 stream with a sample since the start date, their catalogue coordinates, the discharge and level

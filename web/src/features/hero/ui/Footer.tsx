@@ -1,4 +1,6 @@
-// The first screen's bottom row: how many readings are sealed, the daily run's status and credits.
+// Show the first screen's bottom row: sealed readings so far, the daily run's status, credits.
+// In:  the evidence counts and status.json. Out: the footer.
+
 import { ArrowUpRight } from "lucide-react";
 import { useEffect, useState } from "react";
 

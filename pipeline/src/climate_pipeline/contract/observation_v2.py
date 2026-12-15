@@ -1,5 +1,9 @@
-# Serves STEP 3 of 5 (SEAL): what a record holds, the rules it must follow, and its hash.
-"""The observation record v2: one published scene of a reach, with estimates at declared levels.
+"""Define the record every turbidity reading is published as (v2): its fields, rules and seal.
+
+Step 3 of 5 (SEAL): seal() writes the SHA-256 of the canonical JSON into the record itself.
+
+In:  the values reach/records.py computes for one pass.
+Out: an ObservationRecordV2. Pydantic refuses to build it if any rule is broken.
 
 A sibling of v1 (``contract.observation``), which stays as it is. v2 adds what the water-quality
 validation v2 (D16) decides:
@@ -278,6 +282,8 @@ def canonical_json(record: ObservationRecordV2) -> str:
     """
     # The hash field is left out: a record cannot contain the hash of itself.
     data = record.model_dump(mode="json", by_alias=True, exclude={"record_sha256"})
+    # Sorted keys and no spaces: the same data always gives the same text, so the same hash.
+    # web/src/features/reaches/canonical.ts writes it exactly the same way in the browser.
     return json.dumps(data, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
 
 

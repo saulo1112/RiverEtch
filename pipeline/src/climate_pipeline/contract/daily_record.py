@@ -1,5 +1,9 @@
-# Serves STEP 3 of 5 (SEAL): what a year of river flow holds, and its hash.
-"""The daily record (v1): one calendar year of a reach's daily river flow, as published.
+"""Define the daily-flow record: one year of a river's flow, kept exactly as its source gave it.
+
+Serves step 3 of 5 (SEAL), sealed the same way as the turbidity records.
+
+In:  a year of daily values from USGS (a station) or GloFAS (a flood model, on the Firat).
+Out: a DailyRecordV1 whose recordSha256 is the SHA-256 of its canonical JSON.
 
 The flow the Climate tab shows (preregistration-daily-record.md) comes from a station (USGS daily
 means) or, on the Firat, a flood model (GloFAS v4): RiverEtch does not measure it. A record keeps

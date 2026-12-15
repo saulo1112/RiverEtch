@@ -1,4 +1,9 @@
-// Serves STEP 5 of 5 (CHECK): packs readings with their proofs, so others can check them.
+// Pack a river's sealed readings and every proof that they haven't changed into one zip.
+// Step 5 of 5 (CHECK): whoever receives it can check it again. Built in the browser.
+//
+// In:  the reach's records, ledgers, anchors, Bitcoin proofs, signatures and model cards.
+// Out: a zip with CSVs, records, ledgers, proofs, a manifest of SHA-256s and a READ-ME.
+//
 // "Export with proof": a reach's sealed readings as one zip, with what proves they have not
 // changed since they were fixed. Each dataset (turbidity, water temperature, and both along the
 // river) becomes a CSV whose every row carries its record's fingerprint (recordSha256), its cells
@@ -7,6 +12,7 @@
 // that cover the rows, the public key, the model sheets, a manifest of every file with its
 // SHA-256, and a short READ-ME. Everything is built in the browser; nothing is uploaded. A
 // fingerprint proves a reading was not changed after its date, not that the reading is right.
+
 import {
   anchorStatus,
   ledgerPath,

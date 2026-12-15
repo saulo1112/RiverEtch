@@ -1,3 +1,7 @@
+// Test case/reading.ts: the gain over guessing, the hit count and the lean.
+// In:  the committed model cards.
+// Out: pass or fail.
+
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";

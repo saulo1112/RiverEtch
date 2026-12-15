@@ -1,3 +1,10 @@
+// Configure Hardhat for the LedgerAnchor contract: compiler, test folders and the Sepolia network.
+// In:  RPC URL and keys from environment variables or the Hardhat keystore (only to deploy).
+// Out: the settings every `npx hardhat` command in contracts/ runs with.
+//
+// The "production" profile (optimizer on) is the build that was deployed; scripts/bytecode-check.ts
+// compiles it again to prove the contract on the chain came from this source.
+
 import hardhatToolboxMochaEthersPlugin from "@nomicfoundation/hardhat-toolbox-mocha-ethers";
 import { configVariable, defineConfig } from "hardhat/config";
 

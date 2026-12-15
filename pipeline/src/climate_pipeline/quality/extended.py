@@ -1,5 +1,9 @@
-# Research: measures more images near the Colombian water samples, to train on more pairs.
-"""v3's imagery: Sentinel-2 L2A windows within ±15 days of the Colombian samples.
+"""Measure more passes near the Colombian samples (within 15 days), to train on more pairs.
+
+Research: not part of the five steps.
+
+In:  the selected Colombian stations and their sample dates.
+Out: imagery/windows-extended.csv. The earlier snapshots stay untouched.
 
 The v2 snapshot holds the acquisitions within ±3 days of a sample. v3 trains on longer matchups,
 so this fetch measures, at every selected Colombian station with samples (the Magdalena first),

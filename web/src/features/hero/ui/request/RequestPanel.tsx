@@ -1,5 +1,7 @@
-// "Request a study reach": a form that sends and stores nothing. Submitting only shows a summary of
-// what was entered, held in React state; there is no network call and no storage of any kind.
+// Show "Request a study reach": a form that sends nothing and stores nothing.
+// In:  what the visitor types.
+// Out: a summary of it, kept in React state only. No network call, no storage.
+
 import { focusForVisitor } from "../../../ui/modality.ts";
 import "./request.css";
 

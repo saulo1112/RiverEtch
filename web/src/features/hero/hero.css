@@ -1,4 +1,7 @@
-/* Hero: CSS sky and poster planet behind a transparent WebGL canvas. Always dark. */
+/*
+ * Style the hero: CSS sky and a poster planet behind a transparent WebGL canvas. Always dark.
+ * In:  the hero's markup. Out: its layout and backdrop.
+ */
 
 .hero {
   position: relative;

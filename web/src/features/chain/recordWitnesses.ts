@@ -1,7 +1,7 @@
-// Serves STEP 5 of 5 (CHECK).
-// The two witnesses beside a record's post on Ethereum, from the daily run's published files: the
-// Bitcoin timestamp of a head that covers it, and that head's quantum-safe signature. Shared by
-// "Check this reading" and "Check this record" (the daily flow record).
+// Gather the two proofs beside a record's Ethereum anchor: its Bitcoin timestamp and signature.
+// Step 5 of 5 (CHECK). Shared by "Check this reading" and the daily flow record's check.
+// In:  the record's ledger line. Out: the Bitcoin and signature witnesses, checked.
+
 import { loadProof, loadSignatures, loadStatus } from "../reaches/data.ts";
 import {
   checkBitcoin,

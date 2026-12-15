@@ -1,5 +1,7 @@
-// Every string of the case view, and the formatters its panels share. A value in FNU appears only
-// with its level, its interval and the error its locked test measured; NDTI stays relative.
+// Hold every string of the case view, and the number formatters its panels share.
+// In:  values from records and cards.
+// Out: text. A value in FNU never appears without its level, its interval and its tested error.
+
 import type { Level } from "../reaches/types.ts";
 
 // The locked tests' years (preregistration.md, "Splits": 2023-12-01..2026-09-30, for turbidity

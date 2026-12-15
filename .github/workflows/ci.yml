@@ -1,3 +1,6 @@
+# Test every change before it reaches main: formatting, lint, strict types, tests and a full build.
+# In:  the commit of a pull request, or of a push to main.
+# Out: pass or fail, from two jobs that run side by side: contracts & web (Node), pipeline (Python).
 name: CI
 
 # Pull requests cover feature branches; pushes are only built on main, so a branch with an open PR

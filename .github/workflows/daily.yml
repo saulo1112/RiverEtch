@@ -1,7 +1,11 @@
-# The daily run of the reaches, without the owner's machine (docs/release.md): restore the working
-# state from the `data` branch, run pipeline/scripts/daily.sh (score, seal, publish, Bitcoin
-# timestamps), write status.json, and commit everything back to `data`. It needs no secret: it
-# never signs, anchors or touches `main`, so the submitted commit stays as it was tagged.
+# Run the whole system twice a day on GitHub: read, estimate, seal and timestamp the new passes.
+# In:  yesterday's state from the `data` branch, and whatever the satellites saw since.
+# Out: new sealed records, Bitcoin timestamps and status.json, committed back to `data`.
+#
+# Order: restore the state, run pipeline/scripts/daily.sh, publish to `data` (3 tries if it moved).
+# Why it holds no secret: it never signs, anchors on Ethereum or touches main. The owner does those
+# by hand (pipeline/scripts/anchor-pending.ps1), so nothing in this workflow could forge a record.
+
 name: Daily run
 
 on:

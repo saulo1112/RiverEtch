@@ -1,4 +1,9 @@
-"""Generated outputs of a validation: CSV tables, results.md, the manifest, figures, the case.
+"""Write a validation's tables, results.md, manifest, figures and case file.
+
+Research: part of the validation.
+
+In:  the results of validation/run.py.
+Out: files under the validation's results folder, committed byte for byte.
 
 The files under the validation's results folder (e.g. ``docs/urra-validation/results/``) are
 written by the run and committed as evidence, byte for byte (they are kept out of Prettier). The

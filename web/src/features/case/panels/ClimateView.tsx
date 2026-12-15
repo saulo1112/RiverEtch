@@ -1,4 +1,9 @@
-// The Climate tab: the gauge's own history, year by year. Nothing here is a satellite estimate.
+// Show the Climate tab: the gauge's own history, year by year.
+// Nothing here is a satellite estimate.
+//
+// In:  the river's climate.json (peaks, lows, warmest days, extreme-day counts).
+// Out: charts and tables of the gauge's measurements.
+
 import { useState, type PointerEvent } from "react";
 
 import {

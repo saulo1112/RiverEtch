@@ -1,4 +1,6 @@
-// The first screen's text: the headline and its two buttons.
+// Show the first screen's text: the headline and its two buttons.
+// In:  what the buttons do. Out: the headline block.
+
 import { ArrowRight } from "lucide-react";
 import { useCallback, useState, type Ref, type RefCallback } from "react";
 

@@ -1,17 +1,14 @@
-// STEP 4 of 5: ANCHOR (Ethereum). Writes each ledger's head to a contract on the Sepolia testnet.
-// In: each ledger's head (the hash of its last line) and its number of lines.
-// Out: one transaction, and the list of anchors in docs/ledgers/anchors.jsonl.
-
-// Anchors RiverEtch's ledgers on Sepolia from the terminal, with the account in Hardhat's keystore
-// (SEPOLIA_PRIVATE_KEY). The transaction leaves the account directly, with no wallet in between.
-// It reuses the web app's own client, so it anchors exactly what the web app would.
+// Write each ledger's latest hash to the LedgerAnchor contract on Sepolia, in one transaction.
+// Step 4 of 5 (ANCHOR, Ethereum). The owner runs it by hand, with the key in Hardhat's keystore.
+//
+// In:  every ledger's head (the hash of its last line) and its line count, listed in ledgers.ts.
+// Out: one transaction, then docs/ledgers/anchors.jsonl rebuilt from the contract's state.
+//
+// It reuses the web app's own client, so it anchors exactly what the website would.
+// Only ledgers that grew since their last anchor are sent, so a second run sends only what's new.
 //
 //   npx hardhat run scripts/anchor.ts --network sepolia
-//
-// The ledgers are listed in `ledgers.ts`. Only those with more lines than their last anchor are
-// sent, in one batch; run it again after new records. Afterwards it rebuilds
-// docs/ledgers/anchors.jsonl from the contract's state (also possible without a key:
-// `npx tsx scripts/anchor-log.ts`).
+
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
@@ -25,6 +22,7 @@ const DEPLOYMENT = new URL(
   import.meta.url,
 );
 
+// 1. Connect: the contract's address from Ignition's deployment, the owner's account.
 const { ethers } = await network.create("sepolia");
 const addresses = JSON.parse(readFileSync(DEPLOYMENT, "utf8")) as Record<string, string>;
 const address = addresses["LedgerAnchorModule#LedgerAnchor"];
@@ -34,6 +32,7 @@ if (address === undefined || signer === undefined) {
 }
 console.log(`contract ${address}\naccount  ${await signer.getAddress()}`);
 
+// 2. Compare: each ledger's line count now, against the last anchor the contract holds.
 const pending = [];
 for (const { label, path } of ledgers()) {
   const { head, lines } = await headOf(path);
@@ -49,6 +48,7 @@ for (const { label, path } of ledgers()) {
   }
 }
 
+// 3. Send: one transaction for every ledger that grew.
 if (pending.length === 0) {
   console.log("Every ledger is already anchored up to its last line.");
 } else {
@@ -57,5 +57,6 @@ if (pending.length === 0) {
     `Anchored ${String(pending.length)} ledgers.\nhttps://sepolia.etherscan.io/tx/${hash}`,
   );
 }
+// 4. Mirror: rewrite anchors.jsonl from the contract's state, so the log matches the chain.
 const logged = await writeLog(ethers.provider, address);
 console.log(`${String(logged.length)} anchors in ${fileURLToPath(LOG)} (commit it)`);

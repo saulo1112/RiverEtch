@@ -1,4 +1,6 @@
-// A small drawing of a river's shape, for its card.
+// Draw a small outline of a river's shape, for its card.
+// In:  the reach's geometry. Out: an SVG.
+
 import { useId, useMemo } from "react";
 
 import { NDTI_RAMP } from "../../case/ramp.ts";

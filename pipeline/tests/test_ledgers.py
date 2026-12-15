@@ -1,3 +1,9 @@
+"""Test ledgers.py: the frozen-artifacts ledger lists each file once and chains its lines.
+
+In:  temporary files and a temporary ledger.
+Out: pass or fail. A failure means a frozen file could change unnoticed.
+"""
+
 import hashlib
 import json
 from datetime import UTC, datetime

@@ -1,3 +1,9 @@
+"""Test reach/score.py: only claims anchored before their outcome are scored.
+
+In:  synthetic records, anchors, Bitcoin proofs and gauge readings.
+Out: pass or fail.
+"""
+
 import hashlib
 import json
 import math

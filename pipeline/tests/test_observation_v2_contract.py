@@ -1,3 +1,9 @@
+"""Test contract/observation_v2.py, the record every reading is published as.
+
+In:  the committed schema, and records that break each rule on purpose.
+Out: pass or fail. Dishonest estimates must be refused by both the model and the schema.
+"""
+
 import copy
 import json
 from pathlib import Path

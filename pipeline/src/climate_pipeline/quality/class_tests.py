@@ -1,5 +1,9 @@
-# Research: does the model pick the right turbidity class more often than a simple guess?
-"""The class tests beside the transfer test, each run once after its anchor.
+"""Test whether the model picks the right turbidity class more often than a simple guess.
+
+Research: each test ran once, after its preregistration was anchored.
+
+In:  the transfer test's 298 pooled pairs, rebuilt from the committed models.
+Out: the class results and their MANIFEST under docs/water-quality/results/.
 
 * ``docs/water-quality/preregistration-class-baseline.md``: always guessing the most common class
   (under 30, 30 to 100, 100 FNU and over), next to the model's 185 of 298;

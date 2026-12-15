@@ -1,5 +1,7 @@
-// The prospective check's CSV (`checks/checks.csv`, written by `climate-pipeline reach check`):
-// each recorded pass beside the gauge's value at its overpass, labelled approved or provisional.
+// Parse the gauge checks: each recorded pass beside the gauge's value at its overpass.
+// In:  checks/checks.csv (and the thermal and context CSVs).
+// Out: typed rows, each labelled approved or provisional.
+
 import type { ContextReading, GaugeCheck, ThermalCheck } from "./types.ts";
 
 /**

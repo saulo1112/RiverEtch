@@ -1,3 +1,9 @@
+"""Test reach/render.py: how NDTI, place and sub-reach are packed into a map's pixels.
+
+In:  small arrays.
+Out: pass or fail.
+"""
+
 import numpy as np
 
 from climate_pipeline.reach import render

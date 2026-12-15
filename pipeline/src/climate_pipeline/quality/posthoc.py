@@ -1,6 +1,9 @@
-# Research: fits models on the Magdalena itself, and measures their error on stations that
-# were left out of the fit.
-"""v2.1: the post-hoc calibration on the Magdalena (preregistration, checkpoint 2 decisions).
+"""Fit models on the Magdalena itself, scoring each on stations left out of its fit (v2.1).
+
+Research: not part of the five steps. A level found here is never called validated.
+
+In:  the Magdalena pairs, and five candidates declared in advance.
+Out: held-out errors of the whole procedure (selection included), levels and a final card.
 
 The frozen test was used once by v2. Here five predeclared candidates are fitted on Magdalena
 pairs, and the error that counts comes from nested leave-one-station-out (LOSO). For each held-out

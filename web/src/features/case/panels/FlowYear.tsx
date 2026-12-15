@@ -1,4 +1,7 @@
-// A year of river flow, day by day, beside what is usual for each date.
+// Chart a year of river flow, day by day, beside what's usual for each date.
+// In:  the year's sealed daily record and the usual-flow band.
+// Out: an SVG line chart.
+
 import { useEffect, useState, type PointerEvent } from "react";
 
 import { reachYear } from "../../reaches/archive.ts";

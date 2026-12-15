@@ -1,4 +1,9 @@
-"""Generated outputs: small CSV tables and a Markdown summary under docs/site-screening/results/.
+"""Write the screening's CSV tables and Markdown summary.
+
+Research: part of the screening.
+
+In:  the results of a screening run.
+Out: files under docs/site-screening/results/, committed as evidence.
 
 These files are produced by the run and committed as evidence. The hand-written interpretation
 lives in docs/site-screening/report.md.

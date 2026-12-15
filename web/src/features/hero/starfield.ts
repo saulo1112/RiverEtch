@@ -1,4 +1,6 @@
-// The stars behind the globe, always in the same places because the random seed is fixed.
+// Draw the stars behind the globe, always in the same places because the seed is fixed.
+// In:  the quality preset. Out: a three.js Points object.
+
 import {
   AdditiveBlending,
   BufferGeometry,

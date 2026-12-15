@@ -1,3 +1,7 @@
+// Test the along-river views: windows, class colours, the reading spot and earlier years.
+// In:  the committed along-river files and small hand-made passes.
+// Out: pass or fail. Earlier years must show as recomputed, never as sealed.
+
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";

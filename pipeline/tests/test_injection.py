@@ -1,3 +1,9 @@
+"""Test validation/injection.py: a known step added to a copy is found as often as expected.
+
+In:  synthetic scene records.
+Out: pass or fail. Also checks the real series is never touched.
+"""
+
 import copy
 import math
 import random

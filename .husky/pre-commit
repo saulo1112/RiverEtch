@@ -1,1 +1,5 @@
+# Check the staged files before every commit. lint-staged.config.js says which tool runs on what.
+# In:  the files staged with `git add`.
+# Out: the commit goes ahead, or stops and shows what to fix.
+
 npx lint-staged

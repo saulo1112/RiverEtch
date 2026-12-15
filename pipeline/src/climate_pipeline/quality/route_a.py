@@ -1,6 +1,9 @@
-# Research: trains and tests the models on Colombian rivers. Its conformal() also makes the
-# 90 % ranges that the model cards carry.
-"""Route A of the water-quality validation v2, Colombian part: pairs, A1, intervals and levels.
+"""Train and test the turbidity models on Colombian rivers (route A, model A1).
+
+Research, except conformal(), which also makes the 90 % ranges the model cards carry.
+
+In:  Colombian sample-scene pairs; the Magdalena is held out until its single test.
+Out: fitted models, their 90 % intervals, and a level for each predicted range.
 
 Pairs follow D15's matching (local dates, nearest usable scene, replicates as medians, censored
 values never fitted). The primary window is +-1 day; +-3 days is a sensitivity allowed only when

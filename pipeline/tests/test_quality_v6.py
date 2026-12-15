@@ -1,3 +1,9 @@
+"""Test quality/v6.py: ratings, the sediment chain and the temperature levels.
+
+In:  synthetic readings with known answers.
+Out: pass or fail.
+"""
+
 import math
 from datetime import UTC, datetime, timedelta
 

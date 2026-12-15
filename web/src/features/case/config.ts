@@ -1,4 +1,5 @@
-// Tunables of the case map: tile sources, grading, terrain and the river line. Colors are sRGB.
+// Set the case map's tunables: tile sources, colour grading, terrain and the river line.
+// In:  nothing. Out: constants. Colours are sRGB.
 
 const IMAGERY_LAYER = "s2cloudless-2024_3857";
 

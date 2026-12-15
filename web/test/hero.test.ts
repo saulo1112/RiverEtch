@@ -1,3 +1,7 @@
+// Test the hero paragraph: 45 words, and it never says "error".
+// In:  hero/ui/content.ts.
+// Out: pass or fail.
+
 import assert from "node:assert/strict";
 import { test } from "node:test";
 

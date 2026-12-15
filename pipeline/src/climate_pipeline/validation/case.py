@@ -1,4 +1,9 @@
-"""The case file the demo reads: the reach, its real scenes and a clearly simulated permit.
+"""Build the case file the demo reads: the reach, its real scenes and a clearly simulated permit.
+
+Research: from the earlier Urra validation.
+
+In:  the validation's results and its public-source context.
+Out: a CaseFile; real company names stay in the context block, never in the UI block.
 
 The ``ui`` block names the river and the municipality, never the dam or the company; any permit
 in it is simulated. Real names live only in ``context.sources``, marked as public-source context.

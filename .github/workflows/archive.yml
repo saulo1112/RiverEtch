@@ -1,8 +1,10 @@
-# The earlier years, 2019 to 2025 (docs/water-quality/preregistration-archive.md): read once, by
-# hand, after that preregistration's line is anchored (the pipeline refuses before). One job per
-# reach and year for Sentinel-2, one per reach for Landsat, in parallel; each uploads its files as
-# an artifact, which the owner downloads and commits beside the examples. It needs no secret and
-# never pushes.
+# Read every pass from 2019 to 2025 for the four rivers. Run once, by hand.
+# In:  Sentinel-2 (one job per river and year) and Landsat water temperature (one job per river).
+# Out: one file per river and year, uploaded as a download; the owner commits them by hand.
+#
+# It needs no secret and never pushes. The pipeline refuses to read anything until
+# docs/water-quality/preregistration-archive.md is anchored, so the plan is fixed before the data.
+
 name: Earlier years
 
 on:

@@ -1,10 +1,14 @@
 /*
+ * Style "How it works": a full-height dialog with a chapter rail and one idea at a time.
+ * In:  the dialog's markup. Out: its layout, type and chart colours.
+ *
  * "How it works": a full-height native dialog over the globe. A rail lists the six chapters; the
  * stage holds one idea at a time, set for reading (a 62-character measure). One bold element: the
  * live fingerprint. Charts follow the dataviz rules: thin marks, hairline grid, legend plus words,
  * colour never alone. Series colours were validated on the dialog's surface (#08101f): satellite
  * #1d9fbb, guessing #9a72e8 (CVD dE 8.1, normal 18.8, both >= 3:1).
  */
+
 .how {
   --how-surface: #08101f;
   --how-sat: #1d9fbb;

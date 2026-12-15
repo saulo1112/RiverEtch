@@ -1,4 +1,6 @@
-// The map's buttons (zoom, compass, fit, 3D), the readout under the cursor and the scale bar.
+// Show the map's buttons (zoom, compass, fit, 3D), the readout under the cursor, the scale bar.
+// In:  the map handle and the hovered pixel. Out: the controls.
+
 import { Compass, Minus, Plus, Scan } from "lucide-react";
 
 import type { ReachData } from "../../reaches/types.ts";

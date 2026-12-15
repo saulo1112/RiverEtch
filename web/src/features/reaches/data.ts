@@ -1,7 +1,7 @@
-// Loads a reach's files once per reach, shared by the cases screen and the case view: from the
-// daily run's published copy (the repository's data branch, docs/release.md) when it can be read,
-// else from this build's snapshot under /data/reaches/<id>/ (the pipeline's committed examples,
-// see vite.config.ts). The data say which they came from.
+// Load a river's files once: from the daily run's live copy if it answers, else this build's.
+// In:  the reach's id.
+// Out: records, ledgers, maps, cards and status. The data say which copy they came from.
+
 import type { HeadSignature } from "../chain/mldsa.ts";
 import type { ProofEntry } from "../chain/witness.ts";
 import type { ArchiveMaps, ArchivePass, ArchiveTemperaturePass, ArchiveYear } from "./archive.ts";

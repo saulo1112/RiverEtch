@@ -1,4 +1,9 @@
-"""In-situ comparison: open water-quality samples and river levels against NDTI.
+"""Compare NDTI with water samples and river levels taken on the ground.
+
+Research: NDTI stays a relative index; nothing here converts it to NTU or mg/L.
+
+In:  open-data samples and levels (fetched once, hashed) and the reach's passes.
+Out: matched pairs, a rank correlation, and a reading: tracks, does not track, inconclusive.
 
 Samples and levels come from open-data endpoints (Socrata), fetched once and cached; every response
 is hashed. A sample is matched to the usable scene nearest in time within a fixed number of days;

@@ -1,4 +1,6 @@
-// A calendar of the satellite passes, one month at a time.
+// Show a calendar of the satellite passes, one month at a time.
+// In:  the passes and the chosen one. Out: the calendar.
+
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
 

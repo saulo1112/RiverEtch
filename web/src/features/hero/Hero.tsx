@@ -1,4 +1,6 @@
-// The first screen: the 3D Earth, the stars and the satellite, with the text on top.
+// Show the first screen: the 3D Earth, the stars and the satellite, with the text on top.
+// In:  the visitor's device (WebGL 2, reduced motion). Out: the scene and its UI layer.
+
 import "./hero.css";
 import "./drag.css";
 

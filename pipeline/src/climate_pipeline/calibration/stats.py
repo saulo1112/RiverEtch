@@ -1,4 +1,9 @@
-"""Statistics of the calibration validation (numpy only, deterministic with a seed).
+"""Compute the calibration study's statistics: correlations, errors, bootstraps and p-values.
+
+Research: not part of the five steps. Numpy only; the same seed gives the same result.
+
+In:  arrays of values, and the cluster each value belongs to.
+Out: numbers: Spearman's rho, MdSA, confidence intervals, p-values.
 
 Every interval here resamples the unit that is independent: acquisitions (clusters) for matchups,
 calendar months for daily series, hydrological years for climate phases. Resampling pairs would

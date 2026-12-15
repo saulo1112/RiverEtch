@@ -1,3 +1,9 @@
+"""Test quality/gauged.py: v5's interval rule and how the two demo rivers are chosen.
+
+In:  synthetic evaluations.
+Out: pass or fail.
+"""
+
 import math
 from pathlib import Path
 

@@ -1,6 +1,8 @@
-"""Turbidity along the river (preregistration-along-river.md): the plans frozen with it, the guard
-that nothing reads before its anchor, the seal and the check of an along-river record, and the
-phases of a station's earlier years."""
+"""Test reach/along.py: frozen plans, the anchor guard, and sealing an along-river record.
+
+In:  the committed plans and settings.
+Out: pass or fail. Nothing may be read before its preregistration's line is anchored.
+"""
 
 from __future__ import annotations
 

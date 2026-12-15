@@ -1,3 +1,7 @@
+# Run the published MDN model (route B3) on ACOLITE's reflectances and keep only its TSS output.
+# In:  the window medians that `acolite/run_windows.py --outputs` wrote, for DSF and RAdCor.
+# Out: predictions.csv and manifest.csv under docs/water-quality/inputs/mdn/.
+# The docstring below is also this script's --help text.
 """Route B3 of the water-quality validation v2: the MDN's MSI multi-product model, TSS output.
 
 Run it with the MDN environment's own Python, never the project's (README.md), from

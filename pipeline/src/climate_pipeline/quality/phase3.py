@@ -1,5 +1,9 @@
-# Research: tests whether Landsat images improve the Colombian models.
-"""Phase 3: the Landsat 8/9 candidates and sensitivities (preregistration, checkpoint 2).
+"""Test whether adding Landsat passes improves the Colombian turbidity models.
+
+Research: not part of the five steps.
+
+In:  Colombian Landsat and Sentinel-2 pairs, and the v2.1 Magdalena pairs.
+Out: the Landsat candidates' scores, and two pooled sensitivities with a sensor term.
 
 * **The Landsat set:** L1 (log-log OLS on NIR/red, Colombian Landsat pairs off the Magdalena) and
   L2 (A2's USGS model on Landsat NIR/red, then the Colombian adjustment). Selection is by LORO

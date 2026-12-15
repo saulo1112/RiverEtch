@@ -1,3 +1,7 @@
+// Test reaches/climate.ts on the committed climate files: floods, lows, ranks, extreme days.
+// In:  each demo river's climate.json.
+// Out: pass or fail.
+
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";

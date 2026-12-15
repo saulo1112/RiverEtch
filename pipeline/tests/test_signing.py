@@ -1,6 +1,8 @@
-"""Post-quantum signatures of ledger heads (``climate-pipeline sign``): the key stays outside the
-repository and is made once; the statement is canonical; a signature binds the head, the line
-count, the label, the time and RiverEtch's context string."""
+"""Test signing.py: the key stays outside the repo, and a signature binds every field.
+
+In:  a temporary key, NIST's test vectors, and a signature made in the browser's library.
+Out: pass or fail. Python and the website must accept the same signatures.
+"""
 
 import json
 from datetime import UTC, datetime

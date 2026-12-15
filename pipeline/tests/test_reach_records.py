@@ -1,3 +1,9 @@
+"""Test reach/records.py: estimates, abstentions, classes and the sealed record (steps 2 and 3).
+
+In:  synthetic measures, histories and cards.
+Out: pass or fail. A failure means a record could show a value it shouldn't.
+"""
+
 import json
 import math
 from datetime import date, timedelta

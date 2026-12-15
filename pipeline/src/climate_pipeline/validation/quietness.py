@@ -1,4 +1,10 @@
-"""How often the detector flags a reach, with Wilson intervals, and whether the reach is quiet."""
+"""Measure how often the detector flags a reach, and decide if the reach is quiet.
+
+Research: part of the validation.
+
+In:  the reach's flagged and unflagged passes.
+Out: shares with Wilson intervals, and the quiet or not verdict.
+"""
 
 from __future__ import annotations
 

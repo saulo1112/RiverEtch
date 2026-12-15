@@ -1,4 +1,6 @@
-// Shows STEP 5 of 5 (CHECK) live: change a real reading and watch its hash change.
+// Show step 5 (CHECK) live: change a real reading and watch its hash change.
+// In:  a real sealed record. Out: the record, its SHA-256, and a match or mismatch.
+
 import { Check, Minus, Plus, RotateCcw, X } from "lucide-react";
 import { useEffect, useId, useState } from "react";
 

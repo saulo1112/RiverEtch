@@ -1,5 +1,9 @@
-# Serves STEP 1 of 5 (READ): finds a river's satellite images in a public catalogue.
-"""Sentinel-2 L2A scenes from a STAC API, parsed into typed records.
+"""Find a river's Sentinel-2 images in a public catalogue (STAC), and read their metadata.
+
+Serves step 1 of 5 (READ).
+
+In:  a bounding box and a date range.
+Out: Scenes and Acquisitions, each with its own reflectance scale and offset, checked.
 
 Reflectance scaling is never hard-coded: each asset's ``raster:bands`` scale and offset are read
 from its own item and cross-checked against the processing baseline (baseline 04.00, from

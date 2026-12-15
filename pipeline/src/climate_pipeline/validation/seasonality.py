@@ -1,4 +1,10 @@
-"""Report-only tables: the same time of year in other years, and the January-February scenes."""
+"""Compare a pass with the same time of year in other years. Report-only.
+
+Research: part of the validation.
+
+In:  the reach's passes.
+Out: tables of seasonal neighbours, and the January-February passes.
+"""
 
 from __future__ import annotations
 

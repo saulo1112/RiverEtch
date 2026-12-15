@@ -1,6 +1,9 @@
-# Research: sends training data to a separate environment that trains the decision trees,
-# then reads the trained model back and checks it.
-"""The bridge to the lab environment (``pipeline/lab``), where A4's LightGBM is trained.
+"""Send training data to the lab environment that trains LightGBM, then check what comes back.
+
+Research: not part of the five steps.
+
+In:  the USGS training pairs with their features; later, the models the lab saved.
+Out: a CSV and a spec per target and window for the lab; the models, once checked.
 
 ``export`` writes, per target and window, the USGS pairs with the feature set F and a spec (feature
 names, the preregistered grid, the seed): the lab needs neither the pipeline nor its settings.

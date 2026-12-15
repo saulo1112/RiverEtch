@@ -1,3 +1,7 @@
+// Test LedgerAnchor from TypeScript, through the same client code the website uses.
+// In:  a local Hardhat chain, and a real reach ledger from docs/.
+// Out: pass or fail: only the owner anchors, batches work, and anchor, read back, check a record.
+
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 

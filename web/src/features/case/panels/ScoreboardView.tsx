@@ -1,4 +1,7 @@
-// The track record: how many gauge values fell inside the satellite's expected range.
+// Show the track record: how many gauge values fell inside the satellite's expected range.
+// In:  the river's outcomes ledger (reach score).
+// Out: counts and a table of claims, each with its anchor.
+
 import { Anchor, CircleCheck, CircleDashed, CircleSlash, CircleX, History } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 

@@ -1,8 +1,8 @@
-"""The daily flow record (preregistration-daily-record.md).
+"""Test reach/daily_record.py: a year is sealed once, and again only when its source changes it.
 
-The file frozen before anything runs, the guard that nothing runs before its anchor, a year sealed
-once and again only when its source changes it, the snapshot rebuilt from the seals when the
-source is down, and the river's usual flow for each calendar day."""
+In:  synthetic daily values and the committed settings.
+Out: pass or fail.
+"""
 
 from __future__ import annotations
 

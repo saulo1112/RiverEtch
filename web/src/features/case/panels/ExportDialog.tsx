@@ -1,4 +1,9 @@
-// Serves STEP 5 of 5 (CHECK): the window to download readings together with their proofs.
+// Let a visitor download readings together with their proofs.
+// Step 5 of 5 (CHECK): what's downloaded can be checked again anywhere, offline.
+//
+// In:  the river's records, ledger and cards.
+// Out: a file of readings with the proofs to verify them.
+
 import { Download, X } from "lucide-react";
 import { useEffect, useId, useRef, useState } from "react";
 

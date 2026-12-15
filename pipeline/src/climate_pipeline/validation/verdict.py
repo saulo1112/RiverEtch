@@ -1,4 +1,10 @@
-"""The mechanical verdict of the pre-registered criteria, and the binomial chance level."""
+"""Apply the validation's fixed criteria mechanically, and compute the chance level.
+
+Research: part of the validation.
+
+In:  the criteria's results.
+Out: the verdict (candidate, no signal or not computable) and a binomial tail probability.
+"""
 
 from __future__ import annotations
 

@@ -1,4 +1,6 @@
-// The year buttons above a calendar, which say if that year is sealed or recomputed.
+// Show the year buttons above a calendar, and whether each year is sealed or recomputed.
+// In:  the years and the chosen one. Out: the buttons.
+
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
 import { CASE_COPY } from "../content.ts";

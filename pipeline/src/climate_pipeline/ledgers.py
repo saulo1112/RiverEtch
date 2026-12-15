@@ -1,6 +1,9 @@
-# Serves STEPS 3 and 4 of 5: lists the files fixed in advance (model cards, rules) in a
-# hash-chained ledger of their own, which is then anchored like the others.
-"""``climate-pipeline ledger``: the frozen-artifacts ledger (prospective scoring, rule v1).
+"""List the files fixed before scoring began (model cards, rules) in a hash-chained ledger.
+
+Serves steps 3 and 4 of 5: that ledger is sealed and anchored like the rivers' ledgers.
+
+In:  the files to freeze: model cards, preregistration, results' MANIFEST, scoring rule.
+Out: new lines in docs/ledgers/frozen-artifacts.jsonl; verify() checks each file still matches.
 
 Before any prospective pass is scored, the files that decide its estimate and its score (the model
 cards, the preregistration, the results' MANIFEST and the scoring rule) are listed in an

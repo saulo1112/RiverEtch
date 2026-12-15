@@ -1,3 +1,9 @@
+"""Test quality/phase3.py: the sensor term between Sentinel-2 and Landsat.
+
+In:  synthetic pairs with a known offset between sensors.
+Out: pass or fail.
+"""
+
 import math
 from datetime import date
 

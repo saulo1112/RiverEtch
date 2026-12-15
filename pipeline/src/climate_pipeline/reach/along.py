@@ -1,5 +1,9 @@
-# Does STEPS 1 to 3 of 5 for turbidity at many points along the river, not only one.
-"""Turbidity classes along a whole reach (preregistration-along-river.md).
+"""Read turbidity classes at many points along the river, not only at one station.
+
+Steps 1 to 3 of 5 again, along the river: read the windows, classify, seal.
+
+In:  the reach's frozen plan of windows, and each pass that already has a record.
+Out: one sealed along-river record per pass, chained in the reach's `along` ledger.
 
 A record's estimate is read on one window: the station's, or a reach's reading spot. This module
 reads the same kind of window all along the reach. Its windows are placed on the reach's frozen

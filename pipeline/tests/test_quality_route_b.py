@@ -1,3 +1,9 @@
+"""Test quality/route_b.py: corrections compared on the same pairs, and the adjacency rule.
+
+In:  synthetic snapshots.
+Out: pass or fail.
+"""
+
 import math
 from datetime import date, timedelta
 from pathlib import Path

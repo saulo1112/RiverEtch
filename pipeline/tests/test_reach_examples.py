@@ -1,4 +1,8 @@
-"""The committed frontend examples stay valid, sealed records with a chained ledger."""
+"""Test the committed web examples: valid records, sealed, in a chained ledger, naming their card.
+
+In:  the files under docs/water-quality/reach/*/examples/.
+Out: pass or fail. A failure means the website would show a record that doesn't check.
+"""
 
 import hashlib
 import itertools

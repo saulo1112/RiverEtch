@@ -1,5 +1,5 @@
-// Pure helpers of the hero globe's mouse drag (no three, no DOM), so they can be unit-tested.
-// Angles in degrees unless a name says otherwise.
+// Turn mouse drags into globe rotation, with momentum. Pure, so it can be unit-tested.
+// In:  pointer moves and time. Out: latitude and longitude offsets. Angles in degrees.
 
 /**
  * Keeps a latitude offset such that `base + offset` stays within ±`limit`.

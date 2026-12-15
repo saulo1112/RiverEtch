@@ -1,6 +1,9 @@
-// Mounts the hero scene: globe.gl renders the Earth, but this module owns the frame loop, the
-// camera, the shading and every extra object, and tears everything down without leaking WebGL
-// contexts.
+// Mount the hero scene and run its frame loop: Earth, camera, shading and extra objects.
+// Website UI. globe.gl draws the Earth; this module owns everything else.
+//
+// In:  a container element and the hero's options.
+// Out: a HeroHandle to dive, rise and tear down without leaking WebGL contexts.
+
 import Globe, { type GlobeInstance } from "globe.gl";
 import {
   ACESFilmicToneMapping,

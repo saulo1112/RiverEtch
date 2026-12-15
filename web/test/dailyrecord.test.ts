@@ -1,3 +1,7 @@
+// Test the daily flow record: units, the usual range, and comparing a year with its source.
+// In:  synthetic records and fake USGS and GloFAS responses.
+// Out: pass or fail.
+
 import assert from "node:assert/strict";
 import { test } from "node:test";
 

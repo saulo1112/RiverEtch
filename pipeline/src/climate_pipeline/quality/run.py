@@ -1,4 +1,9 @@
-"""The offline analysis of the water-quality validation v2, from the committed snapshots.
+"""Recompute every water-quality result from the committed snapshots, with no network.
+
+Research: not part of the five steps. CI reruns it (quality.yml).
+
+In:  the snapshots under docs/water-quality/inputs/.
+Out: the results of route B, then route A, which quality/report.py writes.
 
 Stages run as their inputs exist: Route B first (ACOLITE DSF and RAdCor with published and
 pretrained models, and the adjacency rule, whose verdict picks Route A's primary window), then

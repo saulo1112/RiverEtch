@@ -1,3 +1,7 @@
+// Test wallet/state.ts: the short address and the control's status.
+// In:  addresses and wallet states.
+// Out: pass or fail.
+
 import assert from "node:assert/strict";
 import { test } from "node:test";
 

@@ -1,5 +1,9 @@
-# Research: tests the Magdalena models on years they had not seen.
-"""v4, section B: Magdalena round 3 (exploratory), a known station validated forward in time.
+"""Test the Magdalena models on years they had not seen (v4, section B).
+
+Research: not part of the five steps.
+
+In:  the Magdalena pairs, split into hydrological years.
+Out: each held-out year's error, with the model chosen only on the earlier years.
 
 The product runs at stations with history, so the error that matters is a known station's on dates
 it has not seen. The outer folds are hydrological years (December to November): in a fold every

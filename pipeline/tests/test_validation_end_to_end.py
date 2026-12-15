@@ -1,7 +1,7 @@
-"""The whole validation on three synthetic reaches: GeoTIFFs, a fake STAC source, mocked rain.
+"""Test the whole Urra validation on three synthetic reaches.
 
-Items before 2022-01-25 mix the two pre-2022 processing families met in the archive: baseline
-02.09 with offset 0, and reprocessed baseline 05.00 items flagged ``boa_offset_applied``.
+In:  synthetic GeoTIFFs, a fake catalogue and mocked rain.
+Out: pass or fail on geometry, injected episodes and anonymous, observational outputs.
 """
 
 import csv

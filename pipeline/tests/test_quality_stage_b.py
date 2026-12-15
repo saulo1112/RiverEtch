@@ -1,3 +1,9 @@
+"""Test quality/stage_b.py: datatakes, scene order and when stage B is scored.
+
+In:  hand-made acquisitions.
+Out: pass or fail.
+"""
+
 import hashlib
 from datetime import date
 from pathlib import Path

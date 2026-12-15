@@ -1,4 +1,9 @@
-"""``climate-pipeline reach check``: a gauged reach's estimates against its gauge (report-only).
+"""Compare a gauged river's estimates with what its gauge measured. Report-only.
+
+After step 4: it never changes a record or a level.
+
+In:  the card's raw estimates (checks/estimates.jsonl) and the gauge's turbidity at each pass.
+Out: checks/checks.csv and checks/summary.json.
 
 v4's prospective check (preregistration, A). ``reach run`` notes, beside the sealed records and
 never in them, the card's raw estimate of every recorded scene of a reach whose estimate station

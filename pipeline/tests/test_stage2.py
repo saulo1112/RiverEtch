@@ -1,3 +1,9 @@
+"""Test screening/stage2.py: reflectance, NDTI, its guards, and the robust z-score.
+
+In:  synthetic bands.
+Out: pass or fail. robust_z() makes the z-scores in every record.
+"""
+
 import math
 from datetime import date
 from pathlib import Path

@@ -1,3 +1,7 @@
+# Train the LightGBM turbidity model (A4) in the lab's own environment, never the pipeline's.
+# In:  the <target>-<window>.csv tables and specs that `climate-pipeline quality export-lab` wrote.
+# Out: docs/water-quality/inputs/lab/gbm-<target>-<window>.json: the trees, the choice, the scores.
+# The docstring below is also this script's --help text.
 """A4 of the water-quality validation v2: LightGBM on the feature set F, in its own environment.
 
 Run it with the lab's environment, never the pipeline's (README.md), from ``pipeline/lab``::

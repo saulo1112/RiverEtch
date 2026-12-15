@@ -1,4 +1,6 @@
-// A chart of one year of river flow, with the days the satellite had a clear view.
+// Chart one year of river flow, with the days the satellite had a clear view.
+// In:  a packed year from flow.ts. Out: an SVG chart.
+
 import { useId, useState, type KeyboardEvent, type PointerEvent } from "react";
 
 import { CASE_COPY } from "../../../case/content.ts";

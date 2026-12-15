@@ -1,5 +1,8 @@
-"""The daily run's status (``climate-pipeline status``): steps and exit codes, the last success,
-the newest sealed record, anchor and Bitcoin timestamp, and failures that carry over."""
+"""Test status.py: what status.json reports after a good run and after a failure.
+
+In:  a synthetic step log and files.
+Out: pass or fail.
+"""
 
 import json
 from datetime import UTC, datetime

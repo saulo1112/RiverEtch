@@ -1,6 +1,6 @@
-// The NDTI color ramp, shared by the river's pixels, the legend and the case cards. A semantic
-// "heat" ramp (blue, cyan, amber, red) that always ships with its scale legend; NDTI is a relative
-// index, never converted to a unit.
+// Define the NDTI colour ramp shared by the map, the legend and the case cards.
+// In:  an NDTI position from 0 to 1.
+// Out: an sRGB colour, or a CSS gradient. NDTI stays relative: the ramp has no unit.
 
 /** A stop of the ramp: position (0..1) and sRGB hex color. */
 export interface RampStop {

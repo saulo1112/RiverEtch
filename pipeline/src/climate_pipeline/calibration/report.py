@@ -1,4 +1,9 @@
-"""Outputs of the calibration validation, the MANIFEST and its verification.
+"""Write the calibration study's tables, figures and MANIFEST, and check a rerun against them.
+
+Research: not part of the five steps.
+
+In:  the results of calibration/run.py.
+Out: CSV, JSON and Markdown files with a MANIFEST of their hashes; verify() compares a rerun.
 
 Every CSV, JSON and Markdown output is deterministic (no times, sorted keys, rounded floats), so
 a recomputation from the committed snapshots must match the MANIFEST byte for byte, on any

@@ -1,5 +1,9 @@
-# Research: measures how much of a river's channel is covered by water on a pass.
-"""The water surface of a reach's active channel (preregistration v7, A).
+"""Measure how much of a river's active channel is water on one pass (v7, A).
+
+Research: not part of the five steps.
+
+In:  a pass's SCL classes and bands, over the channel fixed from the frozen geometry.
+Out: whether the pass is clear, and its water fraction (by SCL and by MNDWI).
 
 Its area of interest is fixed once, from the frozen geometry: the corridor's pixels whose SCL water
 frequency in the geometry period is at least 0.05, kept where they connect (8-connectivity) to the

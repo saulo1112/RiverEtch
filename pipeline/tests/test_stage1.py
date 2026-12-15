@@ -1,3 +1,9 @@
+"""Test screening/stage1.py: when a pass is clear, and when it's only observable.
+
+In:  synthetic scenes: clean, turbid water labelled soil, cloud, partial coverage.
+Out: pass or fail.
+"""
+
 from datetime import date
 from pathlib import Path
 

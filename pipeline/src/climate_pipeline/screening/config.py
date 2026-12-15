@@ -1,4 +1,9 @@
-"""Configuration of the site screening: global thresholds and one YAML file per candidate reach.
+"""Load the screening settings: global thresholds, and one YAML file per candidate reach.
+
+Nothing site-specific lives in code.
+
+In:  pipeline/screening.yaml and pipeline/sites/<id>.yaml.
+Out: frozen ScreeningConfig and SiteConfig objects, and a hash of the settings.
 
 Nothing site-specific lives in code. ``screening.yaml`` holds every threshold, weight and source
 setting (pre-registered in ``docs/site-screening/method.md``); ``sites/<id>.yaml`` describes one

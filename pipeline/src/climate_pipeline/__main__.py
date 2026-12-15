@@ -1,4 +1,8 @@
-"""Allow running the pipeline with ``python -m climate_pipeline``."""
+"""Run the pipeline as ``python -m climate_pipeline``, the same as the ``climate-pipeline`` command.
+
+In:  the command line.
+Out: whatever the command does (see cli.py).
+"""
 
 from climate_pipeline.cli import main
 

@@ -1,5 +1,7 @@
-// Reads a pass's packed NDTI map (maps.json's encoding) the way a viewer's tools do: the pixel under
-// the cursor, the profile along the river, and the pass's statistics. NDTI stays relative.
+// Read a pass's packed NDTI map like a viewer's tools: pixel, profile and statistics.
+// In:  the pass's PNG pixels and maps.json's encoding.
+// Out: the pixel under the cursor, the profile along the river, the pass's numbers.
+
 import type { LngLat, MapsIndex } from "./types.ts";
 
 /** One pixel of a packed map. */

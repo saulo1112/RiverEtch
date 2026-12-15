@@ -1,3 +1,9 @@
+"""Test quality/landsat.py: which items are kept, and how clouds and glint are handled.
+
+In:  synthetic Landsat items and pixels.
+Out: pass or fail.
+"""
+
 import math
 from datetime import UTC, datetime
 from pathlib import Path

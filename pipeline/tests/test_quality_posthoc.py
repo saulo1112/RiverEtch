@@ -1,3 +1,9 @@
+"""Test quality/posthoc.py: the held-out station never trains or selects.
+
+In:  synthetic Magdalena pairs.
+Out: pass or fail.
+"""
+
 import math
 from collections.abc import Sequence
 from datetime import date, timedelta

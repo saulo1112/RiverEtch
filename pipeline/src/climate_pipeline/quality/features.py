@@ -1,5 +1,9 @@
-# Serves STEP 1 of 5 (READ): turns a window's band values into the model's inputs.
-"""The feature set F of Route A (preregistered in ``pipeline/water-quality.yaml``).
+"""Turn a window's band values into the model's inputs (the feature set F).
+
+Serves step 1 of 5 (READ), and feeds step 2 (ESTIMATE).
+
+In:  the band medians of one scene's window, the sun angle and the channel width.
+Out: the named features; NaN where one can't be computed, and the model skips that row.
 
 From each scene's band medians: the log of eight bands and six ratios (floored), B8A - B11 and B11
 as they are, the sun zenith angle, the log of the station's channel width and the core share of

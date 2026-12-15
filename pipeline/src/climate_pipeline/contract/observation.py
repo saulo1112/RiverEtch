@@ -1,6 +1,9 @@
-# Serves STEP 3 of 5 (SEAL): the first version of the record. Version 2 still uses its
-# verdict, rain, climate and provenance parts.
-"""The observation record: one published scene of a reach, saying what was and was not calibrated.
+"""Define the first version of the observation record (v1). Version 2 still reuses parts of it.
+
+Serves step 3 of 5 (SEAL): the verdict, rain, climate and provenance blocks come from here.
+
+In:  a scene's indices, z-scores, rain flags and provenance.
+Out: an ObservationRecord, its rules enforced, with its SHA-256 seal.
 
 A record carries the scene, its relative index (NDTI, never NTU), the D0 z-scores and the
 rule-based verdict computed from them only, the rain flags, a calibration block and a climate

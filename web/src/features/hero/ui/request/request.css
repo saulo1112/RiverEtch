@@ -1,6 +1,6 @@
 /*
- * "Request a study reach" (hero overlay): the dashed card in the cases list and the form panel. The
- * panel itself is a .hero-panel (ui.css); colors and type come from styles/tokens.css.
+ * Style the request card and form. The panel is a .hero-panel; colours come from tokens.css.
+ * In:  the form's markup. Out: its layout.
  */
 
 /* Dashed card at the end of the cases list. */

@@ -1,4 +1,6 @@
-// The first screen's top bar: the name and the profile button.
+// Show the first screen's top bar: the name and the profile button.
+// In:  the profile menu's state. Out: the header.
+
 import { BRAND_PARTS, HEADER, WORDMARK_ACCENT } from "./content.ts";
 import { ProfileMenu } from "./ProfileMenu.tsx";
 

@@ -1,4 +1,7 @@
-// Typed access to the VITE_* variables documented in web/.env.example.
+// Type the VITE_* settings, so a typo in a variable name fails the type check.
+// In:  the variables documented in web/.env.example.
+// Out: types only; nothing runs.
+
 interface ImportMetaEnv {
   /** WalletConnect Cloud project id; optional for local development. */
   readonly VITE_WALLETCONNECT_PROJECT_ID?: string;

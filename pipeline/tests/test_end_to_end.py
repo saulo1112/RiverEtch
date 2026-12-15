@@ -1,4 +1,8 @@
-"""The whole screening on two synthetic sites: GeoTIFFs on disk, a fake STAC source, mocked rain."""
+"""Test the whole screening on two synthetic sites: GeoTIFFs on disk, a fake catalogue, mocked rain.
+
+In:  synthetic images, events and rain.
+Out: pass or fail on stage 1, the selection, stage 2, events and the written outputs.
+"""
 
 import csv
 import json

@@ -1,7 +1,7 @@
-// Every river the water-quality validation v5 evaluated (docs/water-quality/report.md): the lock
-// box's turbidity error beside guessing the river's usual value, its pairs, coverage and level,
-// read from the committed results (results/v5_levels.csv, the rows over the whole range, and
-// results/v5_scores.csv for a river with too few pairs to be rated). Never typed by hand.
+// List every river the v5 validation evaluated, from the committed results. Never typed by hand.
+// In:  results/v5_levels.csv and results/v5_scores.csv.
+// Out: per river, its error beside guessing the usual value, its pairs, coverage and level.
+
 import type { Level } from "../reaches/types.ts";
 
 /** One evaluated river. */

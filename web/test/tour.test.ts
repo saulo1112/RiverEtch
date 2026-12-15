@@ -1,3 +1,7 @@
+// Test case/tour.ts: where the tour's card goes, on desktop and phone.
+// In:  control boxes and screen sizes.
+// Out: pass or fail.
+
 import assert from "node:assert/strict";
 import { test } from "node:test";
 

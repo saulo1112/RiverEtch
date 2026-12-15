@@ -1,5 +1,9 @@
-# Serves STEP 1 of 5 (READ): decides which passes show the river clearly enough to read.
-"""Stage 1: how often each candidate reach can be observed, from SCL only.
+"""Decide which passes show the river clearly enough to read, from the SCL layer only.
+
+Serves step 1 of 5 (READ): the "observable" rule decides which passes are read further.
+
+In:  every acquisition's SCL, on the site's grid.
+Out: the water frequency, the river geometry, and per pass clear or observable.
 
 Pass 1 reads every acquisition's SCL onto the site grid and accumulates the water frequency;
 the river, centerline and sub-reaches are derived from it. Pass 2 re-reads the cached SCL and

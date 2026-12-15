@@ -1,5 +1,9 @@
-# Research: tests estimates of river flow, conductance, oxygen and water temperature.
-"""Water-quality v7 and v7.1's evaluation (preregistration v7 and v7.1).
+"""Test estimates of river flow, conductance, oxygen and water temperature (v7 and v7.1).
+
+Research: not part of the five steps.
+
+In:  v7's snapshots, v6's Landsat windows at the Platte and v6's temperature card.
+Out: each variable's error on the locked years, its level and its card.
 
 Read from v7's snapshots (``fetch_v7``), v6's Landsat windows at the Platte and v6's
 water-temperature card:

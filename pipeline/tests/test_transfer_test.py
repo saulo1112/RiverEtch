@@ -1,6 +1,8 @@
-"""The test on rivers the model never saw (preregistration-transfer.md), on synthetic pairs: the
-folds, what each fold may train on, the preregistered interval and classes, the pooled display
-rule, and the outputs. The real run reads the lock boxes once; these tests never do."""
+"""Test quality/transfer_test.py on synthetic pairs: folds, intervals, classes, outputs.
+
+In:  synthetic pairs. The real run reads the lock boxes once; these tests never do.
+Out: pass or fail.
+"""
 
 import json
 import math

@@ -1,3 +1,9 @@
+"""Test quality/route_a.py: stable flow, leave-one-out, conformal intervals and levels.
+
+In:  synthetic pairs and the committed settings.
+Out: pass or fail. Includes the check that the Magdalena never trains.
+"""
+
 import math
 from collections.abc import Sequence
 from datetime import date, timedelta

@@ -1,4 +1,9 @@
-"""Stage 5: does rain or hydrology explain the reach's signal, and does the satellite see them?
+"""Test whether rain, river flow or El Nino explain the turbidity signal (calibration stage 5).
+
+Research: not part of the five steps.
+
+In:  each station's signal series, daily rain, discharge or level, and the ONI index.
+Out: per signal, a model skill, and a label only when that signal's own model passed.
 
 5a fits, per signal, a season model (harmonics of the day of year) and a season + rain model,
 both validated leave-one-hydrological-year-out; the skill is computed on the out-of-fold

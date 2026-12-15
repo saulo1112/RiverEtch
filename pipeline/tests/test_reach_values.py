@@ -1,7 +1,8 @@
-"""The turbidity value beside its class (preregistration-values.md): the file frozen before anything
-runs, an ungauged class carrying the value it was made from (never an interval, never while
-abstaining), the schema allowing exactly that, and the along-river index showing each pass's
-latest record with its values."""
+"""Test the turbidity value beside its class (preregistration-values.md).
+
+In:  the committed settings and synthetic records.
+Out: pass or fail. A value may appear only beside a class, never with an interval.
+"""
 
 from __future__ import annotations
 

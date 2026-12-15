@@ -1,7 +1,6 @@
-// Coordinates typed by an analyst, for the reading spot: WGS 84 (EPSG:4326) latitude and longitude
-// in decimal degrees, as GPS and Google Maps give them (the map's own system, so nothing is
-// converted). A value may carry a degree sign and a hemisphere letter ("29.85° N", "89.99 W"), and a
-// pair may be pasted at once ("29.85, -89.99", latitude first, as Google Maps copies it).
+// Parse coordinates an analyst types for the reading spot (WGS 84, decimal degrees).
+// In:  text such as "29.85° N", "89.99 W", or a pasted pair "29.85, -89.99" (latitude first).
+// Out: a LatLon, or null when the text isn't a coordinate.
 
 /** A point in WGS 84, decimal degrees. */
 export interface LatLon {

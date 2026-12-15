@@ -1,3 +1,9 @@
+// Configure the website's build: React, the dev server, and the data baked in at build time.
+// In:  the pipeline's committed files under docs/: records, ledgers, results and model cards.
+// Out: the dev server (each reach's files at /data/reaches/<id>/) and the built site in web/dist.
+//
+// Why it reads docs/ here: the site ships the numbers committed in git, so anyone can check them.
+
 import { execSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { extname, join, normalize, relative, sep } from "node:path";

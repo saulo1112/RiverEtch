@@ -1,5 +1,9 @@
-// Serves STEP 5 of 5 (CHECK): the "Check this reading" link. Loads the record, its ledger and
-// its model card, runs verify.ts, then looks for the Ethereum and Bitcoin proofs.
+// Run "Check this reading": load the record, its ledger and its card, then look for the proofs.
+// Step 5 of 5 (CHECK). verify.ts does the hashing; this panel fetches and reports.
+//
+// In:  the selected record's URL.
+// Out: seal, ledger, card, Ethereum anchor and Bitcoin timestamp results, shown step by step.
+
 import { ShieldCheck } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 
