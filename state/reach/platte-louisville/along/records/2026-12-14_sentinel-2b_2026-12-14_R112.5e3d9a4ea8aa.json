@@ -1,0 +1,194 @@
+{
+  "schema": "riveretch.along-river.v2",
+  "reach": "platte-louisville",
+  "sceneId": "platte-louisville:sentinel-2b_2026-12-14_R112",
+  "date": "2026-12-14",
+  "observationRecordSha256": "4cb56e233868d247f9905b17271c2603a3461d3c63dab04d8c1ef928db3df48d",
+  "planSha256": "b8dd8664e8d651c8a5a0acaf7b491ed4d4970b1eeb327c80307e19f19cca70b3",
+  "card": "docs/water-quality/ungauged/mississippi-st-joseph/turbidity-4.json",
+  "modelCardSha256": "eb41e8919e4a766caf83bf5bc3a94ae6bf9d70963b2398b645e83c0e9699f30a",
+  "modelId": "A4:turbidity:core:transfer-all",
+  "basis": "transfer_test_ungauged",
+  "items": [
+    {
+      "id": "S2B_14TQL_20261214_0_L2A",
+      "processingBaseline": "05.13"
+    },
+    {
+      "id": "S2B_15TTF_20261214_0_L2A",
+      "processingBaseline": "05.13"
+    }
+  ],
+  "windows": [
+    {
+      "id": "w01",
+      "fnuClass": "under_30",
+      "fnuValue": 29.86
+    },
+    {
+      "id": "w02",
+      "fnuClass": "30_to_50",
+      "fnuValue": 38.27
+    },
+    {
+      "id": "w03",
+      "abstainReason": "log_width_m outside the training range"
+    },
+    {
+      "id": "w04",
+      "abstainReason": "core_share outside the training range"
+    },
+    {
+      "id": "w05",
+      "fnuClass": "under_30",
+      "fnuValue": 26.35
+    },
+    {
+      "id": "w06",
+      "fnuClass": "30_to_50",
+      "fnuValue": 32.67
+    },
+    {
+      "id": "w07",
+      "fnuClass": "30_to_50",
+      "fnuValue": 33.42
+    },
+    {
+      "id": "w08",
+      "fnuClass": "under_30",
+      "fnuValue": 28.95
+    },
+    {
+      "id": "w09",
+      "fnuClass": "30_to_50",
+      "fnuValue": 43.37
+    },
+    {
+      "id": "w10",
+      "fnuClass": "under_30",
+      "fnuValue": 21.79
+    },
+    {
+      "id": "w11",
+      "fnuClass": "30_to_50",
+      "fnuValue": 31.88
+    },
+    {
+      "id": "w12",
+      "fnuClass": "30_to_50",
+      "fnuValue": 32.0
+    },
+    {
+      "id": "w13",
+      "fnuClass": "30_to_50",
+      "fnuValue": 30.14
+    },
+    {
+      "id": "w14",
+      "fnuClass": "under_30",
+      "fnuValue": 28.7
+    },
+    {
+      "id": "w15",
+      "fnuClass": "30_to_50",
+      "fnuValue": 43.95
+    },
+    {
+      "id": "w16",
+      "fnuClass": "30_to_50",
+      "fnuValue": 30.78
+    },
+    {
+      "id": "w17",
+      "fnuClass": "30_to_50",
+      "fnuValue": 30.04
+    },
+    {
+      "id": "w18",
+      "abstainReason": "log_width_m outside the training range"
+    },
+    {
+      "id": "w19",
+      "abstainReason": "core_share outside the training range"
+    },
+    {
+      "id": "w20",
+      "abstainReason": "core_share outside the training range"
+    },
+    {
+      "id": "w21",
+      "fnuClass": "30_to_50",
+      "fnuValue": 37.62
+    },
+    {
+      "id": "w22",
+      "fnuClass": "30_to_50",
+      "fnuValue": 33.24
+    },
+    {
+      "id": "w23",
+      "fnuClass": "30_to_50",
+      "fnuValue": 34.13
+    },
+    {
+      "id": "w24",
+      "fnuClass": "30_to_50",
+      "fnuValue": 30.77
+    },
+    {
+      "id": "w25",
+      "fnuClass": "under_30",
+      "fnuValue": 26.35
+    },
+    {
+      "id": "w26",
+      "fnuClass": "under_30",
+      "fnuValue": 26.04
+    },
+    {
+      "id": "w27",
+      "fnuClass": "30_to_50",
+      "fnuValue": 39.02
+    },
+    {
+      "id": "w28",
+      "fnuClass": "under_30",
+      "fnuValue": 25.94
+    },
+    {
+      "id": "w29",
+      "fnuClass": "30_to_50",
+      "fnuValue": 37.63
+    },
+    {
+      "id": "w30",
+      "abstainReason": "log_width_m outside the training range"
+    },
+    {
+      "id": "w31",
+      "abstainReason": "core_share outside the training range"
+    },
+    {
+      "id": "w32",
+      "fnuClass": "under_30",
+      "fnuValue": 25.41
+    },
+    {
+      "id": "w33",
+      "fnuClass": "under_30",
+      "fnuValue": 28.76
+    },
+    {
+      "id": "w34",
+      "abstainReason": "core_share outside the training range"
+    },
+    {
+      "id": "w35",
+      "fnuClass": "30_to_50",
+      "fnuValue": 37.64
+    }
+  ],
+  "codeCommit": "648e0b317740f245b6af26fdcdc0c87a2dc92df4",
+  "replaces": null,
+  "recordSha256": "5e3d9a4ea8aaf3b0506c7d0651d1ef956dcde2cb42e68fd4f9e1118ce2a88a15"
+}

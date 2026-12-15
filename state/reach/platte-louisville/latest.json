@@ -1,35 +1,35 @@
 {
   "schemaVersion": 2,
   "reachId": "platte-louisville",
-  "date": "2026-12-11",
-  "sceneId": "platte-louisville:sentinel-2a_2026-12-11_R112",
+  "date": "2026-12-14",
+  "sceneId": "platte-louisville:sentinel-2b_2026-12-14_R112",
   "stacItemIds": [
-    "S2A_14TQL_20261211_0_L2A",
-    "S2A_15TTF_20261211_0_L2A"
+    "S2B_14TQL_20261214_0_L2A",
+    "S2B_15TTF_20261214_0_L2A"
   ],
   "indices": {
     "ndti": {
-      "upstream": 0.0341,
-      "downstream": 0.0292,
-      "reach": 0.0317,
-      "delta": -0.005,
+      "upstream": 0.0479,
+      "downstream": 0.0453,
+      "reach": 0.0466,
+      "delta": -0.0026,
       "zScore": {
         "rule": "D0",
-        "upstream": 0.37,
-        "downstream": 0.34,
-        "delta": -0.2
+        "upstream": 0.47,
+        "downstream": 0.47,
+        "delta": 0.01
       }
     },
     "nirRed": {
-      "upstream": 0.2162,
-      "downstream": 0.2347,
-      "reach": 0.2254,
-      "delta": 0.0184,
+      "upstream": 0.1575,
+      "downstream": 0.1595,
+      "reach": 0.1585,
+      "delta": 0.002,
       "zScore": {
         "rule": "D0",
-        "upstream": -1.24,
-        "downstream": -1.14,
-        "delta": 0.28
+        "upstream": -1.42,
+        "downstream": -1.36,
+        "delta": -0.09
       }
     }
   },
@@ -49,10 +49,10 @@
       "target": "turbidity",
       "unit": "FNU",
       "level": "validated",
-      "value": 35.88,
+      "value": 30.05,
       "interval": {
-        "low": 23.91,
-        "high": 53.84,
+        "low": 20.03,
+        "high": 45.09,
         "coverage": 0.9,
         "method": "mondrian_split_conformal_log"
       },
@@ -93,19 +93,19 @@
     "collection": "sentinel-2-l2a",
     "stacItems": [
       {
-        "id": "S2A_14TQL_20261211_0_L2A",
-        "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/14/T/QL/2026/12/S2A_14TQL_20261211_0_L2A/S2A_14TQL_20261211_0_L2A.json",
+        "id": "S2B_14TQL_20261214_0_L2A",
+        "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/14/T/QL/2026/12/S2B_14TQL_20261214_0_L2A/S2B_14TQL_20261214_0_L2A.json",
         "sha256": null,
         "retrievedUtc": null
       },
       {
-        "id": "S2A_15TTF_20261211_0_L2A",
-        "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/TF/2026/12/S2A_15TTF_20261211_0_L2A/S2A_15TTF_20261211_0_L2A.json",
+        "id": "S2B_15TTF_20261214_0_L2A",
+        "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/TF/2026/12/S2B_15TTF_20261214_0_L2A/S2B_15TTF_20261214_0_L2A.json",
         "sha256": null,
         "retrievedUtc": null
       }
     ],
-    "codeCommit": "0c3c48bc7d2fee71588e0c62060a0d94bd383f8c",
+    "codeCommit": "648e0b317740f245b6af26fdcdc0c87a2dc92df4",
     "processingParamsSha256": "8a812db0b0802046ad289e44862d746f8b4e6f9e9c7752f7bf8bbc25ed0062f3",
     "boaOffsetApplied": [
       true,
@@ -116,5 +116,5 @@
       "05.13"
     ]
   },
-  "recordSha256": "f72c7842901f366b24fdaa314596ae08082de21a82f782653353cc59d6de48b6"
+  "recordSha256": "4cb56e233868d247f9905b17271c2603a3461d3c63dab04d8c1ef928db3df48d"
 }

@@ -1,6 +1,6 @@
 {
   "since": "2026-01-01T00:00:00+00:00",
-  "rows": 18,
+  "rows": 19,
   "paired": 11,
   "mdsa": 40.54302566146881,
   "sspb": 3.5628426395938995,
@@ -12,5 +12,5 @@
   "station": "USGS-06805500",
   "unit": "FNU",
   "note": "report-only; never a level (values may be provisional); --since: scenes before the card's commit too (their approved values were in the lock box)",
-  "checksSha256": "9af18e9d65d3d7c943d6a60c7c94a26848fe2a789add9a6fac21f98e489a6ecd"
+  "checksSha256": "84cd2c93f4e938b660fbe1cb1d8d78fa6e238a160436f0510b7667559fa73da0"
 }
