@@ -1,3 +1,7 @@
+// Test ML-DSA-65 in the browser: NIST's vectors, and a head the pipeline signed.
+// In:  NIST ACVP vectors and a signature made by pipeline/src/climate_pipeline/signing.py.
+// Out: pass or fail. Python and the browser must accept the same signatures, and nothing else.
+
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";

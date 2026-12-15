@@ -1,5 +1,10 @@
 """Fetch public documents with a provenance record, and extract their text for quoting.
 
+Research: used to check a study reach's regulations.
+
+In:  a list of document URLs.
+Out: the files, a manifest of each fetch (status, URL, type, bytes, SHA-256, time), the text.
+
 Used for the regulatory verification of a study reach (``docs/urra-validation/regulatory.md``).
 Every request names this project in its User-Agent, waits between requests, keeps TLS
 verification on and stops at a size cap. Each fetch is recorded: status, final URL, content type,

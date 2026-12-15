@@ -1,4 +1,6 @@
-// The "How it works" window: six short chapters, from the problem to the limits.
+// Show "How it works": six short chapters, from the problem to the limits.
+// In:  numbers computed from the committed results (how/numbers.ts). Out: the dialog.
+
 import { focusForVisitor } from "../../ui/modality.ts";
 import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from "react";

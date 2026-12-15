@@ -1,5 +1,8 @@
-"""A reach's gauge record, year by year (``reach climate``): complete years, ranks and the to-date
-year, from synthetic daily values."""
+"""Test reach/climate.py: peaks, lows, warmest days and ranks over complete years only.
+
+In:  synthetic daily values.
+Out: pass or fail.
+"""
 
 from datetime import date, timedelta
 from pathlib import Path

@@ -1,4 +1,6 @@
-// Remembers which panels the visitor left open.
+// Remember which panels the visitor left open, between visits.
+// In:  a panel's name. Out: open or closed, and a setter (kept in localStorage).
+
 import { useState } from "react";
 
 /** The case view's panels that fold to a summary. */

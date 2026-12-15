@@ -1,4 +1,9 @@
-"""Station selection from metadata only: candidates, main channel, snap and width.
+"""Choose the calibration stations from metadata only: where they are and how wide the river is.
+
+Research: not part of the five steps.
+
+In:  catalogues and file listings: names, codes, coordinates, dates. No measured value.
+Out: candidate stations, snapped to a main channel at least the minimum width wide.
 
 Candidates are water-quality points (datos.gov.co ``62gv-3857``) on the Magdalena with a sample
 since the start date, plus IDEAM catalogue stations on the Magdalena that have a daily discharge,

@@ -1,3 +1,7 @@
+// Test reaches/analysis.ts: the pixel under the cursor, the profile and a pass's numbers.
+// In:  a tiny packed NDTI map.
+// Out: pass or fail.
+
 import assert from "node:assert/strict";
 import { test } from "node:test";
 

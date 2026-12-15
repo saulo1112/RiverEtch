@@ -1,4 +1,8 @@
-"""The active channel and the water fraction (preregistration v7, A)."""
+"""Test quality/surface.py: the active channel and the water fraction (v7, A).
+
+In:  tiny synthetic masks.
+Out: pass or fail.
+"""
 
 import math
 

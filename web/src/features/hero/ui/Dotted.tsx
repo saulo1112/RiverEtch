@@ -1,4 +1,6 @@
-// A line of short items with dots between them.
+// Show a line of short items with dots between them.
+// In:  the items. Out: the line.
+
 import { Fragment } from "react";
 
 /** Props of {@link Dotted}. */

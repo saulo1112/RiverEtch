@@ -1,5 +1,9 @@
-# Research: reads Landsat 8/9 images at the wide Colombian stations, as a second satellite.
-"""Phase 3: Landsat 8/9 Collection 2 Level-2 at the wide Colombian stations (preregistration).
+"""Measure Landsat 8/9 passes at the wide Colombian stations, as a second satellite.
+
+Research: not part of the five steps.
+
+In:  Landsat Collection 2 Level-2 images, and the stations whose channel is at least 240 m wide.
+Out: window rows in Sentinel-2's columns, with Landsat's bands in the matching slots.
 
 ``select_stations`` writes the stations whose main channel is at least 240 m wide (their D15
 width), before any Landsat value. ``fetch_values`` reads, at each of them, the Tier 1 Landsat 8/9

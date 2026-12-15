@@ -1,4 +1,9 @@
-"""Whether a recomputed output agrees with the committed one when their bytes differ.
+"""Decide whether a recomputed result agrees with the committed one when their bytes differ.
+
+Research tooling: the checks in quality.yml use it.
+
+In:  the committed file's text and the recomputed file's text.
+Out: the disagreements found; none means they agree.
 
 Floating-point results are not bit-identical across CPUs and operating systems: BLAS kernels and
 vectorised ``log``/``exp`` round their last bits differently, so a coefficient printed to ten

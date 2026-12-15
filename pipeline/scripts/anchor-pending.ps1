@@ -1,3 +1,9 @@
+# Sign and anchor what the daily run added to the data branch. The owner runs it by hand.
+# The two jobs the daily workflow can't do, because they need keys: sign the new ledger heads
+# (ML-DSA-65) and anchor the ledgers that grew on Ethereum (step 4).
+# In:  origin/data, the signing key in ~/.riveretch, the Ethereum key in Hardhat's keystore.
+# Out: new signatures and docs/ledgers/anchors.jsonl, committed and pushed to the data branch.
+
 <#
 .SYNOPSIS
     Sign and anchor the heads the daily run grew on the data branch (the owner's step).

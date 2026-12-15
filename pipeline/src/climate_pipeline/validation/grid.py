@@ -1,4 +1,9 @@
-"""The catchment rain grid: HydroBASINS outlet, the basins upstream of it and a lattice of points.
+"""Build the catchment's rain grid from HydroBASINS, with the standard library only.
+
+Research: part of the validation.
+
+In:  HydroBASINS shapefiles and the reach's outlet.
+Out: the basins upstream of the outlet, and a lattice of points inside them.
 
 HydroBASINS (Lehner and Grill 2013) ships as shapefiles; this module reads the three files it
 needs (``.shp`` polygons, ``.shx`` offsets, ``.dbf`` attributes) with the standard library only,

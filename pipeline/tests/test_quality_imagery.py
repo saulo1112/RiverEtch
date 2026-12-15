@@ -1,3 +1,9 @@
+"""Test quality/imagery.py: two catalogues, ESA scaling, sun angle and the station window.
+
+In:  hand-made items and grids.
+Out: pass or fail.
+"""
+
 import math
 from datetime import date
 from pathlib import Path

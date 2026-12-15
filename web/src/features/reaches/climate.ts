@@ -1,6 +1,7 @@
-// The climate context of a reach (`climate.json`, written by `climate-pipeline reach climate`): the
-// gauge's own daily record, year by year. Pure: which measures a reach has, each year's value of
-// one, and each measure's record year. Nothing here is a satellite estimate.
+// Read a river's climate context: the gauge's own record, year by year. Never an estimate.
+// In:  climate.json.
+// Out: the measures a reach has, each year's value, the record year, and extreme days.
+
 import type { ClimateRecord } from "./types.ts";
 
 /** What the climate chart shows: the annual peak flow, the 7-day low flow or the warmest day. */

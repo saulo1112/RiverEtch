@@ -1,5 +1,8 @@
 // @ts-check
-// Single ESLint flat config for every JS/TS file in the monorepo.
+// Lint every JS and TS file of the repo with one config: contracts, web, scripts and tests.
+// In:  the files ESLint is pointed at (`npm run lint:ts`, or lint-staged on commit).
+// Out: errors that stop CI and commits, a missing TSDoc on an exported function among them.
+
 import js from "@eslint/js";
 import { defineConfig, globalIgnores } from "eslint/config";
 import prettier from "eslint-config-prettier/flat";

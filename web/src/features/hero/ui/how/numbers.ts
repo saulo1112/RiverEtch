@@ -1,7 +1,7 @@
-// The "Does it work?" chapter's numbers, computed from the committed results (never typed): the
-// middle station of the v5 locked test, how many stations beat guessing the usual value (one rule
-// throughout: reading.ts gainOver), and the test on rivers the model never saw. Pure, so the
-// tests run it on the same files.
+// Compute the "Does it work?" chapter's numbers from the committed results. Never typed.
+// In:  the v5 results and the transfer test's scores.
+// Out: the middle station, how many stations beat guessing, and the unseen-rivers result.
+
 import { gainOver } from "../../../case/reading.ts";
 import { riverResults, transferResults, type RiverResult } from "../../../case/rivers.ts";
 

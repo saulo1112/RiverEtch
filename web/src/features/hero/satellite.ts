@@ -1,5 +1,6 @@
-// Procedural Earth-observation satellite (variant A: gold bus, two solar wings, a dish) on a
-// low-inclination orbit, plus its fading trail and orbit ring. Units: globe radius 100.
+// Build the Earth-observation satellite in code, with its orbit, trail and ring.
+// In:  the hero's settings and time. Out: a three.js rig, updated every frame. Globe radius 100.
+
 import {
   AdditiveBlending,
   AmbientLight,

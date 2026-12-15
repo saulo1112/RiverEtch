@@ -1,5 +1,9 @@
-# Serves STEP 2 of 5 (ESTIMATE): writes the model card for a river with no gauge.
-"""The ungauged reach's turbidity card (``docs/water-quality/preregistration-transfer.md``, §5).
+"""Write the model card for a river with no gauge: a turbidity class, never a value.
+
+Serves step 2 of 5 (ESTIMATE).
+
+In:  the transfer test's "all" model and its pooled result on similar rivers.
+Out: turbidity.json (and the four- and five-class cards), recomputed from committed files.
 
 The model is the transfer test's ``all`` fold: A4 trained the same way on the training-year pairs
 of all nine river groups, with no site adjustment. The card holds what a record needs to use it

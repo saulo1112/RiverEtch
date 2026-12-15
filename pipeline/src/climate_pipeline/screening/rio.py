@@ -1,5 +1,9 @@
-# Serves STEP 1 of 5 (READ): reads an image's pixels onto one fixed grid.
-"""Thin typed adapter around rasterio, the only module that imports it.
+"""Read an image's pixels onto one fixed grid per site. The only module that imports rasterio.
+
+Serves step 1 of 5 (READ).
+
+In:  a cloud-optimised GeoTIFF URL and the site's grid.
+Out: numpy arrays aligned pixel for pixel, whatever tile or UTM zone they came from.
 
 Every scene is read onto one fixed grid per site (the site's UTM zone, 20 m for SCL and B11,
 10 m for red and green), so tiles from different MGRS squares or UTM zones line up pixel for

@@ -1,6 +1,8 @@
-"""The earlier years' images (preregistration-archive-maps.md): the file frozen before any image is
-drawn, the guard that nothing draws before its anchor, and that exactly the passes a year's file
-lists are drawn, once, on the reach's own frame, without changing that file."""
+"""Test reach/archive_maps.py: exactly the listed passes are drawn, once, on the reach's frame.
+
+In:  a synthetic year file.
+Out: pass or fail. The year's file must not change.
+"""
 
 from __future__ import annotations
 

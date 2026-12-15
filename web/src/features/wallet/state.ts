@@ -1,4 +1,5 @@
-// Pure helpers of the wallet control (no React, no wagmi), so they can be unit-tested.
+// Work out what the wallet control shows. Pure, so it can be unit-tested.
+// In:  connected or not, the chain id. Out: the status and a shortened address.
 
 /** What the wallet control shows. */
 export type WalletStatus = "loading" | "disconnected" | "wrongNetwork" | "connected";

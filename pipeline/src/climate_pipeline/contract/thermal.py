@@ -1,5 +1,9 @@
-# Serves STEP 3 of 5 (SEAL): what a water-temperature record holds, and its hash.
-"""The water-temperature record (v1): one Landsat 8/9 pass of a reach (preregistration v6, C).
+"""Define the water-temperature record: one Landsat 8/9 pass of a river, sealed like the others.
+
+Serves step 3 of 5 (SEAL).
+
+In:  a Landsat pass's temperature estimate and its 90 % interval, from the temperature card.
+Out: a ThermalRecordV1 with its recordSha256, chained in the river's temperature ledger.
 
 Landsat passes are not Sentinel-2 passes, so water temperature gets its own records beside the
 observation records v2, with the same seal: ``recordSha256`` is the SHA-256 of the record's

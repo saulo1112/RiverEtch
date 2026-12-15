@@ -1,3 +1,9 @@
+"""Test sources/fetch.py: saving documents with their provenance, and extracting their text.
+
+In:  fake HTTP responses, HTML and PDF pages.
+Out: pass or fail on hashes, redirects, size caps, archive fallbacks and OCR.
+"""
+
 import csv
 import hashlib
 import shutil

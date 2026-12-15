@@ -1,5 +1,9 @@
-# Research: trains a model for one river with a gauge, then tests it once on years kept aside.
-"""Gauged rivers validated on a temporal lock box: v4's Hermann (section A) and v5's rivers.
+"""Train a model for one river with a gauge, then test it once on the years kept aside.
+
+Research (v4, v5): the cards it writes are the ones the gauged rivers use in step 2.
+
+In:  the river's clear passes with the gauge's value at each overpass.
+Out: the winning model's card, scored once on its lock box (Dec 2023 to Sep 2026).
 
 A gauged reach has a continuous, approved series at a USGS site. Its pairs are every clear Earth
 Search scene with the gauge's value at the overpass (or, for discrete suspended-sediment samples,

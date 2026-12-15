@@ -1,8 +1,10 @@
-# The earlier years' images, 2019 to 2025 (docs/water-quality/preregistration-archive-maps.md):
-# drawn once, by hand, after that preregistration's line is anchored (the pipeline refuses before).
-# One job per reach and year draws the NDTI map and the true-colour image of every pass the year's
-# file lists; the last job publishes them all to the `data` branch, the only place they live (never
-# `main`, never the web build). It needs no secret: it never signs or anchors.
+# Draw a turbidity map and a true-colour image of every pass from 2019 to 2025. Run once, by hand.
+# In:  the year files that archive.yml produced; one job per river and year (28 jobs, 14 at a time).
+# Out: the images, pushed to the `data` branch only, never to main or the website build.
+#
+# It needs no secret: it never signs or anchors. The pipeline refuses to draw anything until
+# docs/water-quality/preregistration-archive-maps.md is anchored, so the plan is fixed first.
+
 name: Earlier years' images
 
 on:

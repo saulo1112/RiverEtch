@@ -1,5 +1,9 @@
-# Serves STEP 1 of 5 (READ): measures the small window of water around a station.
-"""Imagery for the calibration validation: station geometry, window statistics, water extent.
+"""Measure the small window of water around a station in a Sentinel-2 image.
+
+Serves step 1 of 5 (READ).
+
+In:  Sentinel-2 L2A images (cloud-optimised GeoTIFFs) and the station's position.
+Out: per scene, each band's median over the window's water pixels, and the water extent.
 
 Reads Sentinel-2 L2A COGs through the screening's reader, scaling each item with its own
 metadata (``boa_offset_applied`` handled as in the screening). Bands beyond red, green, B11 and

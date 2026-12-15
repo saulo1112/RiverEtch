@@ -1,5 +1,5 @@
-// Focus the app moves itself (a screen that opens, a dialog or a tour handing it back) never shows a
-// focus ring: there is none anywhere in the app (index.css), and this tells the browser so too.
+// Move the focus for the visitor without showing a focus ring.
+// In:  the element to focus. Out: nothing; the focus moves.
 
 /**
  * Moves the focus for the visitor, without a focus ring.

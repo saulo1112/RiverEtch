@@ -1,6 +1,7 @@
-// Turns a packed NDTI map (maps.json, written by `climate-pipeline reach render`) into the pixels
-// the case map draws: each usable water pixel on the NDTI ramp, unusable ones hatched, and the
-// river revealed from its upstream anchor down to `reveal` with a soft leading edge.
+// Paint a pass's NDTI map: each water pixel on the ramp, unusable ones hatched.
+// In:  the packed PNG's pixels and how much of the river to reveal.
+// Out: the RGBA pixels the case map draws, revealed from upstream with a soft edge.
+
 import { rampRgb } from "../case/ramp.ts";
 
 /** How a map is drawn. */

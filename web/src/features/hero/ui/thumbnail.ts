@@ -1,4 +1,6 @@
-// SVG outline of a river reach for the case cards, drawn from the same geometry the case map uses.
+// Draw a river's outline as an SVG path, from the same geometry the case map uses.
+// In:  the reach's coordinates and a box. Out: the SVG path.
+
 import type { LngLat } from "../../reaches/types.ts";
 
 /** Size of the thumbnail's view box, in SVG units. */

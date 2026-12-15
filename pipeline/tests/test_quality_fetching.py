@@ -1,3 +1,9 @@
+"""Test quality/fetching.py: distances, flow links, the disk guard and accented names.
+
+In:  hand-made stations.
+Out: pass or fail.
+"""
+
 import math
 from pathlib import Path
 

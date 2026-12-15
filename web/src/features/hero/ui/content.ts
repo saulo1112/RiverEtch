@@ -1,6 +1,8 @@
-// Every string in the hero's UI layer, in one place. A value in FNU is claimed with its tested range
-// where a gauge validated it, and with its class's range where there is none; NDTI stays relative;
-// nothing claims causes or proof of compliance.
+// Hold every string of the hero's UI in one place.
+// In:  nothing. Out: text.
+//
+// A value in FNU is claimed with its tested range where a gauge validated it, and with its class's
+// range where there is none; NDTI stays relative; nothing claims causes or proof of compliance.
 
 /**
  * Product name, in the two parts the header's wordmark colors: changing them renames the product

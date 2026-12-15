@@ -1,4 +1,5 @@
-// Pure validation of the request form (no React), so it can be unit-tested.
+// Validate the request form. Pure, so it can be unit-tested.
+// In:  the form's values. Out: an error message per field, or none.
 
 /** The form's fields. */
 export type RequestField =

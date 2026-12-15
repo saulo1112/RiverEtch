@@ -1,6 +1,9 @@
-// Serves STEPS 4 and 5 of 5 (ANCHOR and CHECK).
-// The ledger anchor from a reach's case view: whether one of its records is anchored on Sepolia,
-// and, for the contract's owner, anchoring the reach's ledgers in one transaction.
+// Tell whether a river's record is anchored on Sepolia; let the owner anchor its ledgers.
+// Steps 4 and 5 of 5.
+//
+// In:  the reach's ledgers and, for the owner, the connected wallet.
+// Out: the anchor check, and an anchor() action that sends one transaction.
+
 import { useCallback, useEffect, useState } from "react";
 import { useAccount } from "wagmi";
 

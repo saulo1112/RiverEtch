@@ -1,4 +1,6 @@
-// Two bars: the satellite's error beside the error of simply guessing the usual value.
+// Draw two bars: the satellite's error beside the error of just guessing the usual value.
+// In:  the model card's locked-test numbers. Out: the bars.
+
 import { History, Satellite } from "lucide-react";
 
 import { CASE_COPY } from "../content.ts";

@@ -1,4 +1,6 @@
-// The guided tour: highlights one control at a time and explains it.
+// Walk a first-time visitor through the controls, one at a time.
+// In:  the controls on screen. Out: the highlight and its explanation.
+
 import { focusForVisitor } from "../../ui/modality.ts";
 import {
   useCallback,

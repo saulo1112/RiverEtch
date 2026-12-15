@@ -1,3 +1,7 @@
+// Pack a station's daily flow for the "How it works" chart, at build time.
+// In:  climate/daily.csv, climate.json's thresholds and the v5 inputs' usable passes.
+// Out: a compact year per station; the tests recount every year against climate.json.
+//
 // The "How it works" flow chart's data: a station's daily flow through each satellite year, its
 // low-flow and high-flow lines, and the days the satellite had a usable pass. Read from the
 // committed files the pipeline counts the same days from (pipeline/src/climate_pipeline/reach/

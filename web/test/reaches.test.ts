@@ -1,3 +1,7 @@
+// Test the seal in the browser: canonical JSON reproduces every committed record's hash.
+// In:  every demo case's committed records and model cards.
+// Out: pass or fail. A single changed digit must break the seal.
+
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";

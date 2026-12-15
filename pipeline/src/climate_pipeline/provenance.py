@@ -1,5 +1,10 @@
-# Serves STEP 3 of 5 (SEAL): finds the code commit that each record names.
-"""Provenance of generated outputs: git blobs and commits, and library versions."""
+"""Find the git commit and library versions behind an output, so each record can name its code.
+
+Serves step 3 of 5 (SEAL).
+
+In:  a file path, and the local git repository.
+Out: git blob hashes, commit ids and installed library versions.
+"""
 
 from __future__ import annotations
 

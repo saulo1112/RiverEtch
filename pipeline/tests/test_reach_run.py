@@ -1,3 +1,9 @@
+"""Test reach/run.py, the daily run: records, the ledger chain, retries, caps and resuming.
+
+In:  a synthetic reach and fake satellite passes.
+Out: pass or fail. Includes the check that a tampered ledger breaks the chain.
+"""
+
 import json
 import math
 import shutil

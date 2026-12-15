@@ -1,3 +1,9 @@
+"""Test validation/variants.py: each variant's baseline rule, persistence and episodes.
+
+In:  synthetic scene records and the committed settings.
+Out: pass or fail. D0 must equal the screening's robust z.
+"""
+
 import math
 import random
 from datetime import date, timedelta

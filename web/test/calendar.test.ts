@@ -1,3 +1,7 @@
+// Test case/calendar.ts: weeks from Monday, passes on their day, keyboard moves.
+// In:  hand-made pass dates.
+// Out: pass or fail.
+
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";

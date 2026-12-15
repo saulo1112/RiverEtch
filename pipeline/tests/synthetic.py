@@ -1,4 +1,8 @@
-"""Synthetic rivers and SCL scenes shared by the tests (no network, no real imagery)."""
+"""Build synthetic rivers and SCL scenes for the tests: no network, no real imagery.
+
+In:  a grid size and where the river runs.
+Out: numpy arrays shaped like real scenes, shared by many test files.
+"""
 
 import itertools
 import math

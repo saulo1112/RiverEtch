@@ -1,4 +1,6 @@
-// Gives a chart the current size of its box, so it can redraw when that changes.
+// Give a chart the current size of its box, so it redraws when that changes.
+// In:  nothing. Out: a ref to attach, and the box's width and height.
+
 import { useEffect, useRef, useState, type RefObject } from "react";
 
 /**

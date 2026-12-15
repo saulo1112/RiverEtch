@@ -1,3 +1,7 @@
+// Test the case view's text and data joins: formatters, wording, pass keys and the ramp.
+// In:  the committed example files and the case view's strings.
+// Out: pass or fail. No string may claim a cause or name an actor.
+
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";

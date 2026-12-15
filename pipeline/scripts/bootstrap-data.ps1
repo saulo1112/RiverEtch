@@ -1,3 +1,7 @@
+# Create the `data` branch once, so the daily workflow has a state to start from.
+# In:  main's committed examples and ledgers, and this machine's pipeline/out/reach/.
+# Out: an orphan branch `data` holding generated files only, pushed to origin (not with -DryRun).
+
 <#
 .SYNOPSIS
     Start the data branch once: the daily workflow's working state and published files.

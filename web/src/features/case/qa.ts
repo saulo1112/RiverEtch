@@ -1,5 +1,5 @@
-// Development-only timing marks for the flythrough (`window.__flightQA`), read by headless QA.
-// Production builds drop the body: `import.meta.env.DEV` is a compile-time constant.
+// Mark the flythrough's timing for headless QA, in development only.
+// In:  a step's name. Out: window.__flightQA. Production builds drop the body.
 
 interface FlightQAWindow extends Window {
   __flightQA?: { marks: [string, number][] };

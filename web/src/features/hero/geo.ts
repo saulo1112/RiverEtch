@@ -1,4 +1,6 @@
-// Geographic helpers of the hero scene (three-globe's frame: +Y north, longitude 0 on +Z, 90°E on +X).
+// Convert latitude and longitude to points on the hero globe.
+// In:  degrees. Out: three.js vectors (+Y north, longitude 0 on +Z, 90°E on +X).
+
 import { Vector3 } from "three";
 
 import { GLOBE_RADIUS, ORBIT } from "./config.ts";

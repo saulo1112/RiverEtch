@@ -1,6 +1,6 @@
-// Pre-commit checks, run by Husky on staged files only (fast: no tests, no full-repo scans).
-// Formatting problems are fixed and re-staged automatically; anything that cannot be fixed
-// (missing TSDoc/NatSpec/docstrings, unsafe types, Solhint findings) blocks the commit.
+// Check only the staged files before each commit: fast, so no tests and no whole-repo scans.
+// In:  the files you staged, sorted by type: TS/JS, Solidity, Python, and config, docs and styles.
+// Out: formatting fixed and staged again by itself; anything it can't fix stops the commit.
 
 /** @type {import("lint-staged").Configuration} */
 export default {

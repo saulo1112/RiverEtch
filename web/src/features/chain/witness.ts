@@ -1,9 +1,15 @@
-// Serves STEP 5 of 5 (CHECK): checks a record's Bitcoin proof and its signature.
+// Check a record's Bitcoin timestamp and its ledger head's signature, in the browser.
+// Step 5 of 5 (CHECK). Neither needs a wallet or a key.
+//
+// In:  the daily run's published proofs and signatures, and two public block explorers.
+// Out: a BitcoinWitness and a SignatureWitness, each checked. The fetchers are passed in.
+//
 // The two witnesses beside the Sepolia anchor, read in the browser from the daily run's published
 // files (the repository's data branch): an OpenTimestamps proof that a ledger head covering the
 // record existed by a Bitcoin block (checked against public block explorers, which must agree),
 // and the head's ML-DSA-65 signature (checked with the published key, docs/keys/ml-dsa-65.json).
 // Neither needs a wallet or a key. The checks are pure; the fetchers are passed in.
+
 import { bytesToHex } from "@noble/hashes/utils.js";
 
 import { verifyHead, type HeadSignature } from "./mldsa.ts";

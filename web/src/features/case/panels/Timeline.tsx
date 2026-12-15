@@ -1,4 +1,6 @@
-// The bottom panel: its tabs (such as passes, climate and track record) and the time-lapse.
+// Show the bottom panel: its tabs (passes, climate, track record) and the year's time-lapse.
+// In:  the river's passes and the chosen tab. Out: the panel and its play controls.
+
 import { Pause, Play, SkipBack, SkipForward } from "lucide-react";
 import { useState, type ReactNode } from "react";
 

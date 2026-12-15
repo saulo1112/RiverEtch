@@ -1,3 +1,9 @@
+"""Test quality/trees.py: the numpy evaluator gives exactly LightGBM's predictions.
+
+In:  a small LightGBM dump and the lab's own predictions.
+Out: pass or fail. A failure means step 2 would disagree with the trained model.
+"""
+
 import json
 import math
 from pathlib import Path

@@ -1,3 +1,9 @@
+"""Test screening/rio.py: grids, UTM zones, reading tiles and the read cache.
+
+In:  GeoTIFFs written by the test.
+Out: pass or fail. A failing tile must be skipped and recorded, never cached.
+"""
+
 from datetime import UTC, datetime
 from pathlib import Path
 

@@ -1,3 +1,9 @@
+"""Test quality/usgs.py: site choice, the seeded draw, checkpoints and the response cache.
+
+In:  fake API responses.
+Out: pass or fail.
+"""
+
 import json
 import math
 from dataclasses import dataclass

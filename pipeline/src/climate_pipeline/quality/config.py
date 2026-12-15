@@ -1,4 +1,10 @@
-"""Settings of the water-quality validation v2 (``pipeline/water-quality.yaml``), checked."""
+"""Load pipeline/water-quality.yaml, and refuse it if any setting is missing or wrong.
+
+Research settings, though the daily run reads some of them too (its disk and network budgets).
+
+In:  pipeline/water-quality.yaml.
+Out: a frozen QualityConfig.
+"""
 
 from __future__ import annotations
 

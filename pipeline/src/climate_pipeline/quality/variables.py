@@ -1,5 +1,9 @@
-# Research: downloads the samples, gauge readings and images that v6.py tests.
-"""Water-quality v6: more variables at the demo reaches (preregistration v6) — the fetch.
+"""Download the samples, gauge readings and images that the v6 tests read.
+
+Research: not part of the five steps.
+
+In:  USGS samples and gauge readings, and Landsat passes at the Platte.
+Out: snapshots under inputs/v6/. Nothing here pairs or scores.
 
 ``fetch`` snapshots, under ``inputs/v6/``, everything v6's evaluation reads, raw:
 

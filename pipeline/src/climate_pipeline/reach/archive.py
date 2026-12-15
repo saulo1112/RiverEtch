@@ -1,4 +1,9 @@
-"""The earlier years, 2019 to 2025, along the river and at the station (preregistration-archive.md).
+"""Read the years before the sealed records (2019 to 2025) once, with the same frozen models.
+
+Not sealed: a pass read after the fact is not a record. Run by archive.yml.
+
+In:  every usable Sentinel-2 and Landsat pass of those years, and the frozen plan and cards.
+Out: one file per reach and year, naming the code commit, the plan and the cards.
 
 The sealed records start in 2026. This module reads the years before them once, with the same
 frozen models and the same code paths as the records: every observable Sentinel-2 pass of a reach,

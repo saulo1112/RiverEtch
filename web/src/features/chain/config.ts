@@ -1,6 +1,7 @@
-// Serves STEPS 4 and 5 of 5 (ANCHOR and CHECK).
-// Where the ledger anchor lives: its Sepolia address (from Hardhat Ignition's deployment, read by
-// vite.config.ts, or VITE_LEDGER_ANCHOR_ADDRESS) and the explorer's links.
+// Say where the LedgerAnchor contract lives, and build its explorer links.
+// Steps 4 and 5 of 5.
+// In:  Ignition's deployment (read by vite.config.ts) or VITE_LEDGER_ANCHOR_ADDRESS.
+// Out: the Sepolia address and Etherscan URLs.
 
 /** Sepolia's chain id. */
 export const SEPOLIA_CHAIN_ID = 11155111;

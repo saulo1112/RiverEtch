@@ -1,9 +1,16 @@
+// Build the case map: satellite imagery, terrain, the river's corridor and the selected pass.
+// Website UI. Loaded on demand, so MapLibre stays out of the first page load.
+//
+// In:  the reach's geometry.geojson, the pass's maps/<key>.png (NDTI) or .rgb.webp (true colour).
+// Out: a CaseMapHandle to fly, switch layers, inspect a pixel and compare two passes.
+//
 // The case map: MapLibre over Sentinel-2 cloudless imagery and Terrarium terrain, with the reach's
 // real corridor (geometry.geojson) filled and outlined, and the selected pass drawn over it: its
 // NDTI pixel by pixel (maps/<key>.png, colored in the browser) or the pass in true color
 // (maps/<key>.rgb.webp). The gauge sits on its window. Once landed the map can be explored, its
 // layers switched, a pixel inspected and two passes compared side by side. Loaded on demand
 // (loadMap.ts), so MapLibre and its CSS live in their own chunk.
+
 import "maplibre-gl/dist/maplibre-gl.css";
 
 import {

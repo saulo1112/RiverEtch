@@ -1,4 +1,6 @@
-// Loads the Earth's images and draws the satellite's surfaces (foil, solar cells, mirrors) in code.
+// Load the Earth's images, and draw the satellite's surfaces (foil, solar cells, mirrors) in code.
+// In:  texture URLs and sizes. Out: three.js textures, with a fallback Earth if loading fails.
+
 import {
   CanvasTexture,
   DataTexture,

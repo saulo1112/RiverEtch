@@ -1,3 +1,9 @@
+"""Test quality/temporal.py: station offsets and the year-out scheme.
+
+In:  synthetic pairs from known stations.
+Out: pass or fail.
+"""
+
 import math
 from datetime import date, timedelta
 from pathlib import Path

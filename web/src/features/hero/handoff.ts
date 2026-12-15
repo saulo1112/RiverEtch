@@ -1,6 +1,7 @@
-// Where the hero's dive hands over to the case map: the camera distance at which a top-down view
-// of the globe matches a Web Mercator zoom. Plain math with no three import, so the app shell can
-// use it (the map's zoom for the way back) without pulling three into the entry chunk.
+// Find the camera distance where the globe's top-down view matches the map's zoom.
+// That's where the dive hands over to the map. No three.js import, so the first load stays small.
+// In:  the target's latitude. Out: the distance and the matching Web Mercator zoom.
+
 import { DIVE, GLOBE_RADIUS } from "./config.ts";
 
 const degToRad = (degrees: number) => (degrees * Math.PI) / 180;

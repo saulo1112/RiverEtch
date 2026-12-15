@@ -1,6 +1,9 @@
-# Research: lists the images to process with ACOLITE, another way to remove the
-# atmosphere's effect from an image.
-"""Stage 2c: the Level-1C scenes ACOLITE needs, and the L2A pixels it is measured over.
+"""List the scenes ACOLITE must process, and the exact water pixels to measure them over.
+
+Research: not part of the five steps.
+
+In:  the matched sample-scene pairs, and the Level-1C catalogue.
+Out: the scene list in priority order, and the L2A water pixels of each scene.
 
 ACOLITE runs outside this package, in its own environment (``pipeline/acolite/``), on Level-1C
 files the project owner downloads. This module lists the matchup scenes of the primary pairs in

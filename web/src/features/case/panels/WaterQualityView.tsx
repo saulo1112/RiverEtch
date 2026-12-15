@@ -1,4 +1,6 @@
-// The selected pass: what the satellite estimates, and what the gauge measured.
+// Show the selected pass: what the satellite estimates, and what the gauge measured.
+// In:  the pass's record and the gauge's readings. Out: tiles, one per variable.
+
 import type { CSSProperties } from "react";
 
 import { ALONG_CLASSES, TEMPERATURE_CLASSES } from "../../reaches/along.ts";

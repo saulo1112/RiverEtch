@@ -1,3 +1,9 @@
+"""Test validation/catchment.py: the point, catchment and union rain rules.
+
+In:  synthetic hourly rain at a few grid points.
+Out: pass or fail on window sums, thresholds, flags and caching.
+"""
+
 import math
 from datetime import UTC, date, datetime, timedelta
 

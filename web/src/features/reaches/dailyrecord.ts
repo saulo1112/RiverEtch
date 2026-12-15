@@ -1,7 +1,12 @@
+// Read a sealed year of daily flow, and compare it with what its source publishes now.
+// In:  the daily record, the usual-flow band, and the source's current values.
+// Out: flow in m³/s per day, its place in the usual band, and the days that changed.
+//
 // The daily flow record (preregistration-daily-record.md): a year of the river's daily flow as its
 // source published it, sealed. Here: its flow in m³/s, each day against the river's usual flow for
 // that calendar day, and the year compared with what its source publishes now (fetched in the
 // browser, from the source's own address, never one a record names).
+
 import type { DailyRecord, UsualFlow } from "./types.ts";
 
 /** USGS's ft³/s to m³/s ((0.3048 m)³, as the pipeline converts it). */

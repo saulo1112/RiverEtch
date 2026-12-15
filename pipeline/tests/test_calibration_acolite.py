@@ -1,3 +1,9 @@
+"""Test calibration/acolite.py: which Level-1C product covers a station window.
+
+In:  small hand-made footprints and items.
+Out: pass or fail. A failure means ACOLITE would be sent the wrong product.
+"""
+
 from typing import Any
 
 from climate_pipeline.calibration.acolite import covers, datatake, l1c_item

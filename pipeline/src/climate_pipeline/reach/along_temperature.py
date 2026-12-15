@@ -1,5 +1,9 @@
-# Does STEPS 1 to 3 of 5 for water temperature at many points along the river.
-"""Water temperature classes along a whole reach (preregistration-along-temperature.md).
+"""Read water-temperature classes at many points along the river.
+
+Steps 1 to 3 of 5 for temperature, along the river: read, classify, seal.
+
+In:  the reach's frozen plan of windows, and each Landsat pass that has a temperature record.
+Out: one sealed along-river temperature record per pass, chained in its own ledger.
 
 A water-temperature record reads one window: the station's core, on Landsat's 30 m pixels. This
 module reads the same kind of window all along the reach: the windows of the reach's frozen plan

@@ -1,4 +1,6 @@
-// The map's top bar: which layer to show, comparing two passes, and downloads.
+// Show the map's top bar: which layer to show, comparing two passes, and downloads.
+// In:  the layers and passes available. Out: the toolbar and its pop-overs.
+
 import { Columns2, Download, Layers, X } from "lucide-react";
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 

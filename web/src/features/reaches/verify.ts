@@ -1,12 +1,12 @@
-// STEP 5 of 5: CHECK (1 of 2). Anyone can check a record in their own browser.
-// In: the record, its ledger and its model card, as text.
-// Out: whether the hash still matches, the ledger is unbroken and the model card is the same.
-
-// Checks a record in the browser, as `climate-pipeline reach verify` does: its seal (SHA-256 of its
-// canonical JSON), its place in the hash-chained ledger and its model card's hash. "Change one
-// number first" sets the record's estimate to a value the reader picks, in memory, to show that a
-// tampered record no longer matches its seal (and that the sealed value matches again).
-// Observation records (v2) and water-temperature records (v1) are sealed the same way.
+// Check a sealed record in the browser: recompute its hash, walk its ledger, match its model card.
+// Step 5 of 5 (CHECK). The same checks as `climate-pipeline reach verify`, with no server.
+//
+// In:  the record, its river's ledger.jsonl and its model card, all as plain text.
+// Out: a Verification: hash matches? record in the ledger? chain unbroken? card unchanged?
+//
+// "Change one number" edits the record in memory before hashing, so the reader can watch the seal
+// break, and match again when they type the sealed value back.
+// Turbidity records (v2) and water-temperature records (v1) are sealed the same way.
 import { canonical, NumberText, parseJson, sha256Hex, type JsonValue } from "./canonical.ts";
 
 /** What a check found. */
@@ -212,8 +212,9 @@ export async function verifyRecord(
   if (!isObject(record)) {
     throw new Error("the record is not a JSON object");
   }
+  // 1. The seal. The hash was made without its own field, so that field is removed before
+  //    hashing again.
   const stated = typeof record.recordSha256 === "string" ? record.recordSha256 : "";
-  // The hash was made without its own field, so that field is removed before hashing again.
   const content: JsonObject = { ...record };
   delete content.recordSha256;
   const altered = alter === undefined ? null : change(content, alter, windowId);
@@ -225,7 +226,8 @@ export async function verifyRecord(
   let previous: string | null = null;
   let position = -1;
   const links: LedgerLink[] = [];
-  // Walk the ledger from its first line: each line must name the hash of the one before it.
+  // 2. The ledger. Walk it from the first line: each line must name the hash of the one before
+  //    it, so editing or deleting any old line breaks every line after it.
   for (const line of lines) {
     const entry = JSON.parse(line) as {
       previousLineSha256: string | null;
@@ -248,6 +250,7 @@ export async function verifyRecord(
   }
   const inLedger = position >= 0;
 
+  // 3. The model card. The record names the hash of the card that made its estimate.
   let cardMatches: boolean | null = null;
   const named = firstEstimate(record)?.value.modelCardSha256 ?? record.modelCardSha256;
   if (cardText !== null && typeof named === "string") {

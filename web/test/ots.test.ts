@@ -1,3 +1,7 @@
+// Test chain/ots.ts: a Bitcoin proof replays to its block's Merkle root.
+// In:  a committed .ots proof and its block header.
+// Out: pass or fail. Anything else must be refused.
+
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";

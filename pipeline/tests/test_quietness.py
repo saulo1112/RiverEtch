@@ -1,3 +1,9 @@
+"""Test validation/quietness.py: Wilson intervals and the quiet-reach rule.
+
+In:  published values and synthetic shares.
+Out: pass or fail.
+"""
+
 from pathlib import Path
 
 import pytest

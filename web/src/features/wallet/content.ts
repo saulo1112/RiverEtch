@@ -1,5 +1,5 @@
-// Every string of the wallet control. Connecting is optional and read-only: no signing, no
-// transactions, no contract calls, and it grants no role or permission.
+// Hold every string of the wallet control. Connecting is optional and grants nothing.
+// In:  nothing. Out: text.
 
 /** Labels of the wallet control (profile menu and case-view corner). */
 export const WALLET_COPY = {

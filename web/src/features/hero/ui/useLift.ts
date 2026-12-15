@@ -1,6 +1,6 @@
-// Pointer "lift" for the hero's calls to action (iPadOS-style): the hook only tracks the pointer;
-// every visual (scale, bloom, specular highlight) lives in ui.css under `.hero-btn--lift`, gated on
-// a fine hovering pointer and on motion being allowed.
+// Track the pointer for the call-to-action "lift"; ui.css draws the effect.
+// In:  pointer moves. Out: CSS variables on the button.
+
 import { useCallback, type RefCallback } from "react";
 
 /** Largest shift towards the pointer, in CSS pixels. */

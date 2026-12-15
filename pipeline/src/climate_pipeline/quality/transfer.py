@@ -1,6 +1,9 @@
-# Serves STEP 2 of 5 (ESTIMATE): the models trained on US rivers, and the correction that
-# fits them to Colombian data.
-"""Route A's transfer models: pretrained on the USGS pilot, adjusted to Colombian units.
+"""Build the models trained on US rivers, and the correction that fits them to Colombian data.
+
+Serves step 2 of 5 (ESTIMATE): models A2 and A3, and the Colombian adjustment.
+
+In:  USGS satellite-gauge pairs, then the Colombian training pairs.
+Out: pretrained models and the adjustment log y = a + b log yhat.
 
 * **A2** is a log-log OLS on B8A/B04 fitted on USGS pairs.
 * **A3** is a ridge in log space on the feature set F (standardized; the intercept is never

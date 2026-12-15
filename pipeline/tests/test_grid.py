@@ -1,3 +1,9 @@
+"""Test validation/grid.py: reading HydroBASINS and building the rain lattice.
+
+In:  tiny shapefiles written by the test.
+Out: pass or fail on holes, the outlet, the lattice and the round trip.
+"""
+
 import hashlib
 import struct
 import zipfile

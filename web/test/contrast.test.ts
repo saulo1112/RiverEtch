@@ -1,3 +1,7 @@
+// Test that every text colour reaches WCAG contrast over the panels (4.5:1, bars 3:1).
+// In:  tokens.css and case.css, read as text.
+// Out: pass or fail.
+
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";

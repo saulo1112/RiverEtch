@@ -1,3 +1,7 @@
+// Turn the years before 2026 into reaches the case view can show, marked as never sealed.
+// In:  archive/<year>.json, archive-temperature/<year>.json, and archive-maps/ when present.
+// Out: a year shaped like a sealed one, with what each pass was to the model.
+//
 // The earlier years, 2019 to 2025 (`archive/<year>.json` and `archive-temperature/<year>.json`,
 // written once by `climate-pipeline reach archive`, preregistration-archive.md): recomputed from
 // the public images with the frozen models, never sealed. An earlier year becomes a reach the case
@@ -6,6 +10,7 @@
 // each pass was to the model, and no record, check or station reading of its own. Its passes' images
 // (`archive-maps/<year>.json`, preregistration-archive-maps.md) live on the data branch only: a pass
 // without one is painted as its classes on a 2026 pass's water outline.
+
 import type {
   AlongTemperaturePass,
   ArchivePhase,

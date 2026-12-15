@@ -1,5 +1,9 @@
-// The main card of a case: the reading, its range, whether it is sealed and anchored, and how
-// far off it tends to be.
+// Show the main card of a river: the reading, its range, its seal and anchor, its known error.
+// Website UI. "Check this reading" here starts step 5 (CHECK).
+//
+// In:  the selected pass's record and the river's model card.
+// Out: the card: value or class, 90 % range, level, and how far off it tends to be.
+
 import {
   Anchor,
   ArrowLeft,

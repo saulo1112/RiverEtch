@@ -1,9 +1,15 @@
-// Serves STEP 5 of 5 (CHECK): follows a Bitcoin proof file (.ots) to its block.
+// Follow a Bitcoin proof (.ots) from a ledger's head to the block that attests it.
+// Step 5 of 5 (CHECK). Pure and synchronous.
+//
+// In:  the .ots file's bytes and the head it should prove.
+// Out: the hash path's result, checked against a Bitcoin block header.
+//
 // OpenTimestamps proofs (rule v2, docs/water-quality/prospective-v2.md), read in the browser: parse a
 // detached `.ots` file, replay its hash path from the file digest to each attestation, and check a
 // Bitcoin attestation against a block header. Pure and synchronous; the format is
 // python-opentimestamps' (opentimestamps/core/timestamp.py, op.py, notary.py), and the pipeline
 // verifies the same proofs with that library (pipeline/src/climate_pipeline/timestamps.py).
+
 import { ripemd160, sha1 } from "@noble/hashes/legacy.js";
 import { sha256 } from "@noble/hashes/sha2.js";
 import { keccak_256 } from "@noble/hashes/sha3.js";

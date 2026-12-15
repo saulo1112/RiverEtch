@@ -1,3 +1,9 @@
+"""Test screening/rain.py: hourly rain requests, window sums and rainy months.
+
+In:  a fake Open-Meteo client.
+Out: pass or fail.
+"""
+
 import json
 from datetime import UTC, date, datetime, timedelta
 from pathlib import Path

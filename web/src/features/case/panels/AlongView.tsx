@@ -1,4 +1,7 @@
-// A grid of the whole river over the year: one column per pass, one row per stretch of river.
+// Draw the whole river over the year: one column per pass, one row per stretch of river.
+// In:  the along-river records of the year.
+// Out: a grid of classes, with keyboard and pointer selection.
+
 import { useState, type KeyboardEvent, type PointerEvent } from "react";
 
 import {

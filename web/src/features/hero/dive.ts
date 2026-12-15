@@ -1,5 +1,6 @@
-// Geometry of the hero's dive to a site (and of the rise back): the camera pose part-way through.
-// The handoff distance itself lives in handoff.ts, which has no three dependency.
+// Compute the camera pose part-way through the dive to a river (and the rise back).
+// In:  the start pose, the target and progress from 0 to 1. Out: the camera's position and aim.
+
 import { MathUtils, Vector3 } from "three";
 
 import { DIVE, GLOBE_RADIUS } from "./config.ts";

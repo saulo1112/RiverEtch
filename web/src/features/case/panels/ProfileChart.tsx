@@ -1,4 +1,6 @@
-// A chart of one pass along the river, from upstream to downstream.
+// Chart one pass along the river, from upstream to downstream.
+// In:  the pass's NDTI by distance along the river. Out: an SVG chart.
+
 import { useState } from "react";
 
 import type { ProfilePoint } from "../../reaches/analysis.ts";

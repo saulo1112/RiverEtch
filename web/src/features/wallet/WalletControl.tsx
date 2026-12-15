@@ -1,6 +1,7 @@
-// The one wallet control, in two looks: inside the profile menu, and in the case view's corner.
-// Both read RainbowKit's state, so they always agree. Read-only: it connects, switches to Sepolia
-// or disconnects, and never asks to sign anything or sends a transaction.
+// Show the wallet control, in the profile menu and in the case view's corner.
+// Read-only: it connects, switches to Sepolia or disconnects. It never signs or sends anything.
+// In:  RainbowKit's state. Out: the control.
+
 import "./wallet.css";
 
 import { ConnectButton } from "@rainbow-me/rainbowkit";

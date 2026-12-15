@@ -1,5 +1,6 @@
-// Where the guided tour puts its ring and its card (panels/GuidedTour.tsx): pure geometry, so the
-// tests check it without a browser.
+// Place the guided tour's ring and card on screen. Pure geometry, tested without a browser.
+// In:  the highlighted control's box and the screen size.
+// Out: where the ring and the card go, and on which side.
 
 const GUTTER = 16; // the card never comes closer to the screen's edge
 const OFFSET = 14; // from the ring to the card (the arrow sits in it)

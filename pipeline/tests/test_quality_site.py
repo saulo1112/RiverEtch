@@ -1,3 +1,9 @@
+"""Test quality/site.py: the lock-box split, leaving the river out, and the site's card.
+
+In:  synthetic pairs.
+Out: pass or fail.
+"""
+
 import math
 from datetime import date, timedelta
 from pathlib import Path

@@ -1,10 +1,16 @@
-// Serves STEP 5 of 5 (CHECK) for one record or table that someone was sent.
+// Check one record or table someone was sent against the river's sealed records and ledger.
+// Step 5 of 5 (CHECK). Nothing is uploaded.
+//
+// In:  the file's text (a record JSON or a series CSV), the sealed records and the ledger.
+// Out: identical, or which check failed and which numbers changed.
+//
 // "Check a file": a RiverEtch record (JSON) or series (CSV) that reached someone outside the site
 // is compared, in their browser, with the reach's sealed records and its ledger. A record is
 // identical when its content matches its fingerprint, the fingerprint is a line of the ledger
 // and nothing differs from the sealed record of its pass; otherwise the check says which of
 // those failed and which numbers changed. A file edited and given a recomputed fingerprint
 // matches itself but not the ledger. Nothing is uploaded.
+
 import { canonical, NumberText, parseJson, sha256Hex, type JsonValue } from "./canonical.ts";
 import { sceneKey } from "./scene.ts";
 import type { SeriesRow } from "./types.ts";

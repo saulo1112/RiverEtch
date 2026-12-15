@@ -1,8 +1,9 @@
-// Serves STEP 5 of 5 (CHECK).
-// What "Export with proof" and "Check a file" read in the browser: a reach's published files, its
-// record lists' posts on Ethereum (through the visitor's own wallet on the test network, else a
-// public node; null when neither answers, so nothing is shown as checked), the Bitcoin timestamps
-// and signatures the daily run publishes, two public block explorers, and the published key.
+// Collect everything "Export with proof" and "Check a file" need to read, in one object.
+// Step 5 of 5 (CHECK).
+//
+// In:  the reach's files, the visitor's wallet or a public node, the block explorers.
+// Out: fetch functions. Null where nothing answers, so nothing shows as checked.
+
 import { useMemo } from "react";
 
 import {

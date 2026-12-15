@@ -1,5 +1,9 @@
-# Research: tests estimates of suspended sediment and of water temperature.
-"""Water-quality v6's evaluation (preregistration v6): the SSC chain and water temperature.
+"""Test estimates of suspended sediment and water temperature (v6).
+
+Research: the temperature card it writes is the one step 2 uses for Landsat passes.
+
+In:  v6's snapshots and v5's turbidity evaluations.
+Out: the sediment chain's and the temperature model's errors, levels and cards.
 
 Read from v6's snapshots (``variables.fetch``) and v5's turbidity evaluations:
 

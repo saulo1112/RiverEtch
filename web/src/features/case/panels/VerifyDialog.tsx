@@ -1,4 +1,9 @@
-// Serves STEP 5 of 5 (CHECK): shows the result of a check, one step at a time.
+// Show the result of a check one step at a time: hash, chain, Ethereum, Bitcoin, signature.
+// Step 5 of 5 (CHECK).
+//
+// In:  a Verification from verify.ts, and the anchor, timestamp and signature results.
+// Out: the dialog, each line green, pending or broken.
+
 import { Check, Clock, Download, Link2, Unlink, X } from "lucide-react";
 import { useEffect, useId, useRef, type ReactNode } from "react";
 

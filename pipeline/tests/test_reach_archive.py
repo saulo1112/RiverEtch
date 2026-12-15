@@ -1,6 +1,8 @@
-"""The earlier years, 2019 to 2025 (preregistration-archive.md): the file frozen before any pass is
-read, the guard that nothing reads before its anchor, what each pass was to the model, and the
-index of the years written."""
+"""Test reach/archive.py: the frozen file, the anchor guard, and the index of years written.
+
+In:  the committed settings.
+Out: pass or fail.
+"""
 
 from __future__ import annotations
 

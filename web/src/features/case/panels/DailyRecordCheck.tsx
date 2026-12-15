@@ -1,5 +1,9 @@
-// Serves STEP 5 of 5 (CHECK) for river flow: checks a year's sealed record, and compares it
-// with what its source publishes now.
+// Check a year's sealed flow record, and compare it with what its source publishes today.
+// Step 5 of 5 (CHECK), for river flow.
+//
+// In:  the sealed daily record and the source's current values.
+// Out: sealed or not, and the days whose values changed since.
+
 import { GitCompareArrows, ShieldCheck } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 

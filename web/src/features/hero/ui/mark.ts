@@ -1,7 +1,5 @@
-// The RiverEtch mark: a capital E whose three arms are the same river wave, built from strokes so
-// every corner and thickness match. Units are those of a 64 × 64 icon. The static icons in
-// web/public (logo-mark.svg, logo-mark-light.svg, favicon.svg) draw it from these values;
-// test/logo.test.ts checks that they stay the same. The page header shows the wordmark only.
+// Define the RiverEtch mark: a capital E whose three arms are the same river wave.
+// In:  nothing. Out: stroke values for a 64 x 64 icon; test/logo.test.ts keeps the SVGs in step.
 
 /** Stroke width of the stem and the arms. */
 export const MARK_STROKE = 7;

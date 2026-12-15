@@ -1,3 +1,7 @@
+# Run `climate-pipeline reach run` on this Windows machine, for one river or for all of them.
+# In:  public data only (Earth Search, Open-Meteo). No credentials.
+# Out: new records under pipeline/out/reach/<site>/, a line in runs.log, and the run's exit code.
+
 <#
 .SYNOPSIS
     Periodic reach run (water-quality plan P3, D16): observation records v2 of a reach.

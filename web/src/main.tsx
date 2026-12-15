@@ -1,4 +1,6 @@
-// Starts the web app: puts App on the page, inside the wallet and data-loading providers.
+// Start the website: put App on the page, inside the wallet and data-loading providers.
+// In:  the #root element in index.html. Out: the running React app.
+
 import "@rainbow-me/rainbowkit/styles.css";
 import "./index.css";
 

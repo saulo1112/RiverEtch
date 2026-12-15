@@ -1,5 +1,5 @@
-// Loads the case map module (MapLibre and its CSS, in their own chunk) once. Calling it early, e.g.
-// when the pointer reaches "Explore the case", prefetches the chunk.
+// Load the map module (MapLibre and its CSS) once, in its own chunk.
+// In:  nothing. Out: the module. Calling it early, on hover, prefetches it.
 
 type CaseMapModule = typeof import("./map.ts");
 

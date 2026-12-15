@@ -1,3 +1,9 @@
+"""Test calibration/stats.py against known values and slower reference versions.
+
+In:  small arrays with known answers.
+Out: pass or fail on MdSA, Spearman, bootstraps, chi-squared and permutation tests.
+"""
+
 import math
 
 import numpy as np

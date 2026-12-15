@@ -1,4 +1,10 @@
-"""End-to-end screening run: stage 1 on every site, score, stage 2 on the selected sites, report."""
+"""Run the whole screening: stage 1 on every site, score them, stage 2 on the best, report.
+
+Research: this is how the reaches were chosen.
+
+In:  the screening settings and the candidate sites.
+Out: the screening's tables, figures and summary.
+"""
 
 from __future__ import annotations
 

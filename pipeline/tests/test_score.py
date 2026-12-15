@@ -1,3 +1,9 @@
+"""Test screening/score.py: absolute-unit terms, gates and the stage 2 selection.
+
+In:  hand-made site inputs.
+Out: pass or fail.
+"""
+
 from dataclasses import replace
 from pathlib import Path
 

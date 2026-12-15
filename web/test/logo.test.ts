@@ -1,3 +1,7 @@
+// Test that every static icon draws the same mark, and index.html links icons that exist.
+// In:  the SVGs in web/public and hero/ui/mark.ts.
+// Out: pass or fail.
+
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { test } from "node:test";

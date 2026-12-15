@@ -1,4 +1,6 @@
-// The last card of the cases screen: opens the form to ask for a new river.
+// Show the last card of the cases screen, which opens the form to ask for a new river.
+// In:  what to do on click. Out: the card.
+
 import { Plus } from "lucide-react";
 import type { Ref } from "react";
 

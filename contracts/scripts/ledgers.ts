@@ -1,12 +1,15 @@
-// Serves STEP 4 of 5 (ANCHOR).
-// The ledgers RiverEtch anchors on Sepolia, and the anchoring log rebuilt from the contract.
-// Shared by `anchor.ts` (sends the anchors) and `anchor-log.ts` (read-only).
+// List the ledgers RiverEtch anchors, and rebuild the anchoring log from the contract.
+// Step 4 of 5 (ANCHOR). Shared by anchor.ts (sends the anchors) and anchor-log.ts (read-only).
+//
+// In:  the ledger files under docs/, and the contract's state (`count`, `anchorAt`).
+// Out: each ledger's head and line count, and docs/ledgers/anchors.jsonl.
 //
 // The log, `docs/ledgers/anchors.jsonl`, is a mirror of the chain, not a source of truth: one line
 // per anchor (subject, index, head, lines, block, time and transaction). It is regenerated from
 // the contract's own state (`count`, `anchorAt`) every time, and each anchor's transaction is the
 // one in its block that called the contract with its subject, so anyone can rebuild the log from a
 // public RPC and compare. (Public RPCs prune their event index, so events are not used.)
+
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";

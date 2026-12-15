@@ -1,3 +1,9 @@
+"""Test that `climate-pipeline contract` writes the observation record's JSON Schema.
+
+In:  a temporary output folder.
+Out: pass or fail.
+"""
+
 from pathlib import Path
 
 from climate_pipeline.cli import main

@@ -1,6 +1,6 @@
-// The day chooser's calendar (the case file's date, and Compare): the months that hold passes, each
-// as weeks from Monday, the passes of each day, and where a key moves among the days with a pass.
-// Days are ISO dates ("2026-06-15"), read in UTC so no time zone shifts them.
+// Lay out the day chooser's calendar: months with passes, weeks from Monday, keyboard moves.
+// In:  the pass dates (ISO, read in UTC so no time zone shifts them).
+// Out: months, weeks and the day a key press moves to. Pure functions, no React.
 
 /** A key the calendar moves by. */
 export type CalendarKey = "ArrowLeft" | "ArrowRight" | "ArrowUp" | "ArrowDown" | "Home" | "End";

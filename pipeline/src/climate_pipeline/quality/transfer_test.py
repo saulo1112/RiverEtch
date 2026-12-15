@@ -1,4 +1,9 @@
-"""``climate-pipeline quality transfer``: turbidity on rivers the model never saw.
+"""Test the turbidity model on rivers it never saw (the transfer test).
+
+Research, run once. Its "all" fold is the model the rivers without a gauge use in step 2.
+
+In:  each river group's training-year pairs; the lock boxes, read only at the end.
+Out: per fold, the error against two baselines, the pooled result and its MANIFEST.
 
 The test is fixed by ``docs/water-quality/preregistration-transfer.md`` (anchored before it ran).
 It runs in three stages, so that the lock boxes are read once, at the end:

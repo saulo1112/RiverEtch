@@ -1,5 +1,9 @@
-# Research: downloads the images and gauge readings that v7.py tests.
-"""Water-quality v7 and v7.1 (preregistration): the fetch.
+"""Download the images and gauge readings that the v7 tests read.
+
+Research: not part of the five steps.
+
+In:  Sentinel-2, Landsat and USGS gauge data for the Platte, Baton Rouge and Belle Chasse.
+Out: snapshots under inputs/v7/, listed below. Nothing here pairs or scores.
 
 ``fetch`` snapshots, under ``inputs/v7/``, everything v7's evaluation reads:
 

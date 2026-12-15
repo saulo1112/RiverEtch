@@ -1,4 +1,8 @@
-"""Settings of the reach runs (``pipeline/reach.yaml``), checked."""
+"""Load pipeline/reach.yaml, and refuse it if any setting is missing or wrong.
+
+In:  pipeline/reach.yaml: each reach's anchors, station, cards and budgets.
+Out: a frozen ReachConfig.
+"""
 
 from __future__ import annotations
 

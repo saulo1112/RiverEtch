@@ -1,6 +1,6 @@
-// The series as CSV, as the map toolbar's Export writes it: one row per pass, the sealed values of
-// its turbidity estimate and indices, the station's value for context, and the record's
-// fingerprint, so "Check a file" can match each row to its sealed record.
+// Write the series as CSV, one row per pass, each with its record's fingerprint.
+// In:  the series rows. Out: CSV text that "Check a file" can match row by row.
+
 import { sceneKey } from "./scene.ts";
 import type { ReachData, SeriesRow } from "./types.ts";
 

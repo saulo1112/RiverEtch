@@ -1,5 +1,9 @@
-// Serves STEP 5 of 5 (CHECK): the panel with "Export with proof" and "Check a file".
-// The contract's owner can also anchor from here (STEP 4).
+// Offer "Export with proof" and "Check a file"; the contract's owner can also anchor from here.
+// Step 5 of 5 (CHECK), and step 4 (ANCHOR) for the owner's wallet.
+//
+// In:  the river's records and ledgers, and a file the visitor drops in.
+// Out: the check's verdict, issue by issue, or an anchoring transaction.
+
 import {
   Anchor,
   Check,

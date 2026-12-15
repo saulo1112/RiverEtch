@@ -1,4 +1,9 @@
-"""Quick-look figures (PNG, < 300 KB each): NDTI series, NDTI maps and water masks.
+"""Draw the screening's quick-look figures: NDTI series, NDTI maps and water masks.
+
+Research: part of the screening.
+
+In:  a site's NDTI series, rain, events and river geometry.
+Out: PNG files under 300 KB each.
 
 The series show rain and events; the mask figure shows the water frequency each site's reach was
 derived from, with its anchors, centerline and sub-reaches. NDTI uses one colormap, labeled

@@ -1,9 +1,7 @@
-"""The offline analysis on synthetic snapshots: pairs, stages, records, MANIFEST and verify.
+"""Test the whole calibration study offline, on synthetic snapshots.
 
-Station A sits on the reach and has samples whose TSS follows a power law of B04; station B has
-IDEAM's daily concentration and discharge; station C has samples, discharge and monthly sediment
-transport. The reach's real scenes and case file are copied in, so the observation records are
-built from real D0 flags. Bootstrap and permutation counts are reduced to keep the test fast.
+In:  synthetic samples, scenes and stations written to a temporary folder.
+Out: pass or fail on pairs, every stage, sealed records, and the MANIFEST verifying byte for byte.
 """
 
 import csv

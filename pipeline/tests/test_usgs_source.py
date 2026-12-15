@@ -1,3 +1,9 @@
+"""Test sources/usgs.py: overpass values, paging, rate limits and batched requests.
+
+In:  fake API responses.
+Out: pass or fail. An API key must travel in a header, never in the URL.
+"""
+
 import math
 from datetime import UTC, datetime, timedelta
 from typing import Any

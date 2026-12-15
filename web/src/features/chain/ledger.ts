@@ -1,9 +1,14 @@
-// Serves STEPS 4 and 5 of 5: works out a ledger's head, and whether an anchor covers a record.
-// What a ledger's anchor on Sepolia proves about one of its records (pure; no wallet, no network).
+// Work out a ledger's head, and whether an anchor on Sepolia covers one of its records.
+// Steps 4 and 5 of 5. Pure: no wallet, no network.
+//
+// In:  the ledger's text, the record's line, and the anchors read from the contract.
+// Out: the head (SHA-256 of a line) and the record's anchor status.
+//
 // A ledger line names the SHA-256 of the line before it, so the SHA-256 of a line (a head) commits
 // to every line above it. An anchor stores a head and the ledger's line count at a block's time:
 // a record listed on line p is covered by the first anchor with more than p lines, and that anchor
 // holds only if its head equals the local ledger's hash of the same line.
+
 import { sha256Hex } from "../reaches/canonical.ts";
 
 /** The ledgers a reach keeps. */

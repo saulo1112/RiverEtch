@@ -1,5 +1,7 @@
-// The turbidity a place shows (preregistration-values.md): its value in FNU where the model's value
-// is sealed, beside its class's range; a record sealed before that shows its class alone.
+// Decide what turbidity a place shows: a sealed value in FNU with its class, or the class alone.
+// In:  a record (or an along-river record) and where the reading spot is.
+// Out: the text to show, and whether it's a value, a class, or unclear at the station.
+
 import { isUngauged, turbidity } from "../reaches/scene.ts";
 import type { Estimate, FnuClass, ReachData, SeriesRow } from "../reaches/types.ts";
 import { CASE_COPY, formatValue } from "./content.ts";

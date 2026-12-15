@@ -1,7 +1,12 @@
+// Count the track record: how often the gauge fell inside the range the satellite sealed first.
+// In:  the outcomes ledger, the sealed series and the model cards.
+// Out: "k of n" counts, prospective and retrospective. Never percentages.
+//
 // The scoreboard's counts (docs/water-quality/prospective.md, rule v1): the prospective outcomes of
 // anchored claims, and two retrospective counts (the 2026 passes sealed after their gauge value
 // was public, and the locked test) from the sealed series and the cards. Counts only, never
 // percentages: the view shows "k of n".
+
 import { sceneKey, turbidity } from "../reaches/scene.ts";
 import type { Outcome, ReachData } from "../reaches/types.ts";
 import { insideCount } from "./reading.ts";

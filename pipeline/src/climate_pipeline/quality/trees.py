@@ -1,5 +1,9 @@
-# Serves STEP 2 of 5 (ESTIMATE): runs the trained decision trees with numpy alone.
-"""A4's gradient-boosted trees, evaluated with numpy from LightGBM's JSON dump.
+"""Run the trained decision trees (model A4) with numpy alone, from LightGBM's JSON dump.
+
+Serves step 2 of 5 (ESTIMATE).
+
+In:  the JSON model the lab exported, and one row of features.
+Out: the prediction: the sum of the leaves each tree lands on.
 
 LightGBM runs only in the separate lab environment (``pipeline/lab``); the pipeline reads the model
 it exports (``Booster.dump_model()``) and sums the leaves itself, so ``uv.lock`` never needs

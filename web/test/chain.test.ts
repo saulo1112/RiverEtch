@@ -1,3 +1,7 @@
+// Test chain/ledger.ts: the head is the last line's SHA-256, and what an anchor covers.
+// In:  a committed ledger.
+// Out: pass or fail. The browser must chain lines exactly as the pipeline does.
+
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";

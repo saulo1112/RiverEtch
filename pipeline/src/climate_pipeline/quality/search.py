@@ -1,5 +1,9 @@
-# Research: searches many model variants for a smaller turbidity error on the Magdalena.
-"""v3, round 1: the open search to halve the Magdalena turbidity error (preregistration).
+"""Search many model variants for a smaller turbidity error on the Magdalena (v3, round 1).
+
+Research: not part of the five steps.
+
+In:  Magdalena pairs at three matchup lengths, with flow data.
+Out: the best candidate per fold, and its nested leave-one-station-out error.
 
 The candidate space crosses three training pair sets (±3 days with stable flow, ±7 and ±15 days),
 two per-sample aggregations (the nearest scene, the median over the window's scenes) and thirteen

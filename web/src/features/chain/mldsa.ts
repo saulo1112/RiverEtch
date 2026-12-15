@@ -1,10 +1,16 @@
-// Serves STEP 5 of 5 (CHECK): checks who signed a ledger's head.
+// Check who signed a ledger's head: verify its ML-DSA-65 signature in the browser.
+// Step 5 of 5 (CHECK). A different library from the pipeline's signer, on purpose.
+//
+// In:  the head, its signature and the published public key.
+// Out: valid or not.
+//
 // Post-quantum signatures of ledger heads (ML-DSA-65, FIPS 204), verified in the browser with
 // @noble/post-quantum, an implementation independent of the pipeline's signer (pqcrypto,
 // pipeline/src/climate_pipeline/signing.py). The statement and the context string are the
 // pipeline's: compact, key-sorted JSON of {head, label, lines, signedAt}, context
 // `riveretch/ledger-head/v1`. A signature says who published a head; the head commits to every
 // record above it.
+
 import { ml_dsa65 } from "@noble/post-quantum/ml-dsa.js";
 import { hexToBytes } from "@noble/hashes/utils.js";
 

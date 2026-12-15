@@ -1,4 +1,8 @@
-"""A recomputed output agrees with the committed one to its last printed digit, and no further."""
+"""Test quality/agreement.py: a rerun agrees to its last printed digit, and no further.
+
+In:  pairs of short texts.
+Out: pass or fail.
+"""
 
 from climate_pipeline.quality import agreement
 

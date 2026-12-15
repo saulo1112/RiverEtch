@@ -1,3 +1,7 @@
+// Count the rivers and sealed passes the first screen shows. Never typed by hand.
+// In:  the committed ledgers (counted at build time), then the daily run's live ledgers.
+// Out: the evidence strip's numbers.
+//
 // The entry screen's evidence strip: how many rivers the demo covers and how many passes it has
 // sealed, counted from the reaches' committed files (vite.config.ts reads them at build time into
 // `__REACH_FACTS__`), never typed by hand. Once the page is up, the strip counts the daily run's

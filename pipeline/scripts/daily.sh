@@ -1,12 +1,14 @@
 #!/usr/bin/env bash
-# Daily run of the reaches (the port of daily.ps1 for GitHub Actions, .github/workflows/daily.yml):
-# score the committed claims, seal the new passes, publish the web's copies, and timestamp every
-# ledger head on Bitcoin (OpenTimestamps, no key). It never signs, anchors or pushes: the workflow
-# commits the result to the data branch, and the owner anchors and signs from there.
+# Run one day of work: score, seal, publish and timestamp. Called by .github/workflows/daily.yml.
+# Steps 1 to 4 on GitHub's machine; the Ethereum anchor and the signatures stay with the owner.
+#
+# In:  the state the workflow restored from the `data` branch, and the new satellite passes.
+# Out: sealed records and ledgers, Bitcoin (OpenTimestamps) proofs, out/reach/daily-steps.jsonl.
 #
 # Each step's arguments, exit code and last output line go to pipeline/out/reach/daily-steps.jsonl,
 # which `climate-pipeline status` turns into status.json. Exit code: 0 when reach run finished or
 # ran partly (2: some scenes not published yet), else reach run's code (3: a cap stopped it).
+
 set -u
 
 root="$(cd "$(dirname "$0")/../.." && pwd)"

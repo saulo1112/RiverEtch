@@ -1,5 +1,7 @@
-# Every `climate-pipeline` command starts here.
-# `reach run` does STEPS 1 to 3 of 5; `ledger stamp` does the Bitcoin half of STEP 4.
+# Turn every `climate-pipeline <command>` into a function call. Every command starts here.
+# `reach run` does steps 1 to 3 of 5; `ledger stamp` does the Bitcoin half of step 4.
+# In:  the command line. Out: whatever the command writes, and its exit code.
+# The docstring below is also the --help text.
 """Command-line entry point of the pipeline.
 
 ``climate-pipeline screening`` runs the data-driven site screening (see

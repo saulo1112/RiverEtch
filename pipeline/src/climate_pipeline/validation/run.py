@@ -1,4 +1,9 @@
-"""A reach validation run: everything the validation's ``method.md`` pre-registered.
+"""Run a reach validation: everything its method.md fixed in advance, and nothing more.
+
+Research: not part of the five steps. No threshold is tuned here.
+
+In:  the validation's settings and screening.yaml.
+Out: the validation's results, which validation/report.py writes.
 
 Stage 1 runs on the target, the control and the reference (if any) with the geometry frozen to the
 screening's period; stage 2 measures NDTI at the pixel glint limits the variants need; the

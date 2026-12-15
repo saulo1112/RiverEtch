@@ -1,4 +1,9 @@
-"""Settings of a reach validation, pre-registered in that validation's ``method.md``.
+"""Load a validation's settings, and refuse them if any is missing or wrong.
+
+Research: part of the validation.
+
+In:  pipeline/<reach>-validation.yaml, and the thresholds already fixed in screening.yaml.
+Out: a frozen ValidationConfig.
 
 Each validation has its own file (``pipeline/urra-validation.yaml``,
 ``pipeline/magdalena-validation.yaml``); the thresholds the screening already fixed (pixel guards,

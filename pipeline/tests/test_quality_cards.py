@@ -1,3 +1,9 @@
+"""Test quality/cards.py: a card's estimate, its abstention, its levels and its hashes.
+
+In:  small cards fitted on synthetic pairs.
+Out: pass or fail. Step 2 estimates with exactly this code.
+"""
+
 import copy
 import hashlib
 import json

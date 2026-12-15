@@ -1,6 +1,9 @@
-# Serves STEPS 1 and 3 of 5: measures NDTI (how turbid the water looks, with no unit) and
-# its z-scores (how unusual that is for this river), which go into the record.
-"""Stage 2: NDTI series, robust baselines and anomalies on the selected sites.
+"""Measure NDTI (how turbid the water looks, with no unit) and how unusual it is for this river.
+
+Serves steps 1 and 3 of 5: robust_z() makes the z-scores that go into every record.
+
+In:  the observable passes' red, green and B11 reflectance over each sub-reach.
+Out: NDTI per sub-reach, its robust z-scores, and the passes excluded with their reason.
 
 NDTI = (red - green) / (red + green) on surface reflectance. It is a relative index: its level
 is not comparable between sites, only changes within one sub-reach mean anything, and it is never

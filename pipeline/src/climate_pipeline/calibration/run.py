@@ -1,4 +1,9 @@
-"""The offline analysis: every result from the committed snapshots, without the network.
+"""Recompute every calibration result from the committed snapshots, with no network.
+
+Research: not part of the five steps. CI reruns it on every relevant change (calibration.yml).
+
+In:  the snapshots under docs/magdalena-validation/calibration/.
+Out: the result tables of stages 1 to 5, which calibration/report.py writes.
 
 Stages run in the preregistered order: pairs and splits, Stage 1 (band diagnostic, training
 only), Stage 2 (processing homogeneity), Stage 3 (calibration, only where Stage 1 passed),

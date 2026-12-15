@@ -1,3 +1,9 @@
+"""Test that pipeline/water-quality.yaml loads, and that bad settings are refused.
+
+In:  the committed settings, and broken copies of them.
+Out: pass or fail.
+"""
+
 from datetime import date
 from pathlib import Path
 from typing import Any

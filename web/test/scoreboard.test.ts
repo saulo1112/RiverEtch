@@ -1,3 +1,7 @@
+// Test the track record's counts against the report and the cards.
+// In:  the committed records, checks and cards.
+// Out: pass or fail.
+
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";

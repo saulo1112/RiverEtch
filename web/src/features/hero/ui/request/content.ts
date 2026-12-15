@@ -1,4 +1,5 @@
-// Every string of the "Request a study reach" form. A preview: nothing entered leaves the page.
+// Hold every string of the "Request a study reach" form. Nothing entered leaves the page.
+// In:  nothing. Out: text.
 
 /** Purposes a request can name, in display order. */
 export const PURPOSES = [

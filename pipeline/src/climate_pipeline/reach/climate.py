@@ -1,4 +1,9 @@
-"""A reach's gauge record, year by year: the climate context of its passes (never an estimate).
+"""Summarise a river's gauge record year by year: peaks, lows and warmest days.
+
+Context for the Climate tab, never an estimate: these are the gauge's own measurements.
+
+In:  the station's daily discharge (and water temperature) from the USGS API, or GloFAS.
+Out: climate/daily.csv (the snapshot) and climate.json for the web.
 
 ``reach climate`` fetches the estimate station's daily mean discharge, and its daily mean water
 temperature where the gauge measures it, for the whole period of record from the USGS OGC API. It

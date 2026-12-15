@@ -1,5 +1,9 @@
-# Research: picks US rivers with a turbidity gauge, and downloads what the models train on.
-"""The USGS pilot of the water-quality validation v2: site selection, then the value snapshots.
+"""Choose US rivers with a turbidity gauge, and download the pairs the models train on.
+
+Research: not part of the five steps.
+
+In:  USGS metadata, then each site's gauge readings and Earth Search images.
+Out: sites.csv (committed before any value), then the value snapshots.
 
 ``fetch_sites`` reads metadata only: the continuous turbidity series (parameter 63680,
 computation ``Points``) that overlap the period, the large monitoring locations (drainage area

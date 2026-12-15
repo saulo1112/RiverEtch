@@ -1,6 +1,9 @@
-# Serves STEP 1 of 5 (READ) with measure(), which reads a station's windows.
-# The rest downloads the data that trained the models.
-"""The value snapshots of the water-quality validation v2, for the frozen Colombian station list.
+"""Download the values the water-quality study needs, for the frozen Colombian stations.
+
+Serves step 1 of 5 (READ) with measure(), which reads a station's windows. The rest is research.
+
+In:  the frozen station list, sample data and the two image catalogues.
+Out: value snapshots: samples, flow series and window statistics.
 
 * the turbidity and TSS samples of the selected points (``62gv-3857``, since the start date);
 * the discharge or level series that judge flow stability (the period's lines, verbatim);

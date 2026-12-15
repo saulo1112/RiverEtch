@@ -1,7 +1,9 @@
-// Serves STEP 5 of 5 (CHECK).
-// Whether one record is covered by an anchor on Sepolia, for the case file's trust strip. The
-// ledger and its anchors are read once per reach and kept for the session, so stepping through the
-// passes (the time-lapse) does not query the RPC again.
+// Tell whether one record is covered by an anchor on Sepolia, for the case file's trust strip.
+// Step 5 of 5 (CHECK).
+//
+// In:  the reach and the record.
+// Out: anchored, pending or not anchored. Read once per reach, so the time-lapse doesn't refetch.
+
 import { useEffect, useState } from "react";
 
 import { loadText } from "../reaches/data.ts";

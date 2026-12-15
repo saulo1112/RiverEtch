@@ -1,6 +1,6 @@
-// Serves STEPS 4 and 5 of 5 (ANCHOR and CHECK).
-// The parts of the ledger anchor the web app calls; no build-time globals, so a Node test can use
-// it against the compiled contract (contracts/test/contracts/LedgerAnchor.test.ts).
+// List the LedgerAnchor functions the website calls.
+// Steps 4 and 5 of 5. No build-time globals, so the contract's Node tests import it too.
+// In:  nothing. Out: the ABI, matching contracts/src/LedgerAnchor.sol.
 
 /** The parts of `LedgerAnchor` the web app calls (contracts/src/LedgerAnchor.sol). */
 export const LEDGER_ANCHOR_ABI = [

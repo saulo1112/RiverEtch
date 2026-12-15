@@ -1,3 +1,7 @@
+// Test "Check a file" on single records and CSVs: unchanged, edited, or re-fingerprinted.
+// In:  the committed records, and copies edited by the test.
+// Out: pass or fail. An edit must be found even when its fingerprint was recomputed.
+
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";

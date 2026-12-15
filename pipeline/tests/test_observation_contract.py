@@ -1,3 +1,9 @@
+"""Test contract/observation.py (record v1): schema, rules, verdict and hash.
+
+In:  the committed schema and fixture.
+Out: pass or fail. A failure means the committed schema and the models have drifted apart.
+"""
+
 import copy
 import json
 import math

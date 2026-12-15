@@ -1,3 +1,9 @@
+"""Test the committed site files: unique ids, sourced positions, observational wording.
+
+In:  pipeline/sites/*.yaml.
+Out: pass or fail.
+"""
+
 from collections import Counter
 from pathlib import Path
 

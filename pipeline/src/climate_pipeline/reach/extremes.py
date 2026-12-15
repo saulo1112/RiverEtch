@@ -1,4 +1,9 @@
-"""Extreme days of a demo reach's gauge record (rule v1: docs/water-quality/prospective.md, 5).
+"""Count each year's extreme days on a demo river: low flow, high flow, warm water (rule v1).
+
+Context, never an estimate: counted from the gauge's own daily record.
+
+In:  the gauge's daily record (the `reach climate` snapshot) and the satellite's usable passes.
+Out: per year, each kind's count, its rank, and how many of those days the satellite saw.
 
 They are counted from the gauge's own daily record (the ``reach climate`` snapshot), never from
 satellite values:

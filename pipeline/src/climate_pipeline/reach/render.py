@@ -1,4 +1,7 @@
-"""``climate-pipeline reach render``: a reach's shape and each scene's NDTI map, for the web.
+"""Draw a reach's shape and each pass's NDTI map, for the website. Never part of a record.
+
+In:  the frozen corridor geometry, and each recorded pass's bands.
+Out: geometry.geojson, maps/<key>.png (NDTI packed in RGBA), maps/<key>.rgb.webp, maps.json.
 
 Written beside the examples, never into a record. ``geometry.geojson`` holds the river corridor
 between the anchors, its centreline (with chainage), the two sub-reaches a record measures, the

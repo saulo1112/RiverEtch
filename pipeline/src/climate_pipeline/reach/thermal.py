@@ -1,5 +1,9 @@
-# Does STEPS 1 to 3 of 5 for water temperature, from Landsat images.
-"""Water temperature records and the gauge's context at a reach (preregistration v6, C and D).
+"""Publish each Landsat pass of a river as a sealed water-temperature record.
+
+Steps 1 to 3 of 5 for water temperature: read the pass, estimate, seal.
+
+In:  Landsat 8/9 passes, the reach's temperature card, and the gauge's readings.
+Out: sealed records chained in the thermal/ ledger; the gauge's own values beside them.
 
 ``thermal`` records each Landsat 8/9 pass of a reach that has a water-temperature card
 (``docs/water-quality/results/models/<site>/water_temperature.json``): the gauge's core window on

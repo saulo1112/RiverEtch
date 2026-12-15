@@ -1,3 +1,7 @@
+# Recompute the calibration results offline and check that they match the published ones.
+# In:  the committed satellite snapshots and pipeline/calibration.yaml. No network.
+# Out: pass when every output hashes as listed in the committed MANIFEST, fail otherwise.
+
 name: Calibration
 
 # Recomputes the calibration validation offline from the committed snapshots and compares every

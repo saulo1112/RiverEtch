@@ -1,4 +1,6 @@
-// The "Go to coordinates" box: moves the reading spot to the nearest stretch of river.
+// Show the "Go to coordinates" box, which moves the reading spot to the nearest stretch of river.
+// In:  typed coordinates. Out: the chosen stretch, or a message.
+
 import { X } from "lucide-react";
 import { useEffect, useId, useRef, useState, type ClipboardEvent } from "react";
 

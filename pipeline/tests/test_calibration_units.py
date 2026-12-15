@@ -1,3 +1,9 @@
+"""Test the calibration study's pieces one by one: stations, matching, models, abstention.
+
+In:  hand-made stations, samples and pairs.
+Out: pass or fail. Each test pins one preregistered rule.
+"""
+
 import math
 from datetime import date, timedelta
 from pathlib import Path

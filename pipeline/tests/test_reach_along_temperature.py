@@ -1,6 +1,8 @@
-"""Water temperature along the river (preregistration-along-temperature.md): the file frozen before
-any window is read, the guard that nothing reads before its anchor, the six classes, a pass's
-classes on every window, and the seal and check of an along-river temperature record."""
+"""Test reach/along_temperature.py: the frozen file, the anchor guard, the six classes, the seal.
+
+In:  the committed settings and synthetic windows.
+Out: pass or fail. Changing a sealed class must break its check.
+"""
 
 from __future__ import annotations
 

@@ -1,9 +1,6 @@
-// Renders each case's card thumbnail from the real case view: starts the Vite dev server, opens
-// every case of the catalog in its development-only capture mode (`?view=case&reach=<id>&
-// capture=thumb`: the landed view as it is, panels included, without the flight), waits for an
-// idle map with every tile loaded and the pass's NDTI drawn, screenshots it at 1920x960 and writes
-// two WebP files per case (1920 and 960 px wide, each under 260 KB) to public/cases/<id>.webp and
-// public/cases/<id>-960.webp.
+// Screenshot each river case's thumbnail from the real case view, for the case catalog.
+// In:  the Vite dev server, opened in a browser at ?view=case&reach=<id>&capture=thumb.
+// Out: public/cases/<id>.webp (1920 px wide) and <id>-960.webp, each under 260 KB.
 //
 // It needs the network: the imagery comes from EOX's Sentinel-2 cloudless tiles. Without them it
 // writes nothing for that case (never a black, partial or substitute image). It never uses
@@ -14,6 +11,7 @@
 // used, else `playwright-core` driving an installed browser: set CAPTURE_PLAYWRIGHT to the
 // package's folder and CAPTURE_CHANNEL to the browser (e.g. `msedge`). CAPTURE_ONLY=<id>,<id>
 // captures only those cases.
+
 /* global document, window, Image, HTMLElement */
 import { execSync } from "node:child_process";
 import { mkdirSync, writeFileSync } from "node:fs";

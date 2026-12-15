@@ -1,3 +1,7 @@
+// Test "Export with proof" and its check: the zip, unchanged rows, and every kind of edit.
+// In:  the committed records, exported, then changed by the test.
+// Out: pass or fail. One changed cell must be reported with its row, column and sealed value.
+
 import assert from "node:assert/strict";
 import { test } from "node:test";
 

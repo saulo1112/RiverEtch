@@ -1,4 +1,8 @@
-"""The class tests' counting, on synthetic pairs (the real run reads the committed models once)."""
+"""Test quality/class_tests.py: counting classes, the baselines and McNemar's test.
+
+In:  synthetic pairs. The real run reads the committed models once; these tests never do.
+Out: pass or fail on each class test's counts and pass rule.
+"""
 
 from __future__ import annotations
 

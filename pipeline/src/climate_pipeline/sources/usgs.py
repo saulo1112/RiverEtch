@@ -1,4 +1,9 @@
-"""The USGS Water Data APIs (``api.waterdata.usgs.gov``): sites, continuous values, samples.
+"""Read the USGS Water Data APIs: sites, continuous readings and samples.
+
+Used by the gauged rivers' training, by `reach score` and by the climate context.
+
+In:  a site id, a parameter code and a time range.
+Out: readings with their approval status; overpass_value() picks the one at a pass.
 
 The legacy WaterServices are retired in 2027, so only the modernized OGC APIs are used. Requests
 retry with backoff on rate limits and server errors; every response body can be hashed into a

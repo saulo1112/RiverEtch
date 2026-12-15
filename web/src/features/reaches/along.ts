@@ -1,8 +1,7 @@
-// Turbidity classes along a whole reach (`along/windows.json` and `along/series.json`, written by
-// `climate-pipeline reach along`, preregistration-along-river.md), and water-temperature classes
-// on the same windows (`along-temperature/series.json`, preregistration-along-temperature.md):
-// which pass and window a cell is, where a window sits on the river, where the reading spot can
-// go, and each class's colour.
+// Read the along-river files: which pass and window a cell is, and each class's colour.
+// In:  along/windows.json, along/series.json and along-temperature/series.json.
+// Out: passes, windows, places on the river and colours, for AlongView and the reading spot.
+
 import type {
   AlongData,
   AlongPass,

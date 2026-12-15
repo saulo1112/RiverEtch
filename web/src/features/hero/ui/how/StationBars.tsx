@@ -1,4 +1,6 @@
-// Bars for each station: the satellite's error beside the error of guessing the usual value.
+// Draw one pair of bars per station: the satellite's error beside guessing the usual value.
+// In:  the stations' locked-test results. Out: the bars and a one-line verdict each.
+
 import { useState } from "react";
 
 import { CASE_COPY, LEVEL_LABELS } from "../../../case/content.ts";

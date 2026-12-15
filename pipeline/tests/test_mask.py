@@ -1,3 +1,9 @@
+"""Test screening/mask.py: river mask, centreline, corridor and sub-reaches from water frequency.
+
+In:  synthetic rivers: straight, meandering, braided, with lakes.
+Out: pass or fail. Step 1 measures exactly these sub-reaches.
+"""
+
 import itertools
 import math
 from pathlib import Path

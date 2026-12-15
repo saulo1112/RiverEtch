@@ -1,3 +1,7 @@
+// Test case/turbidity.ts: a value with its class's range, unclear passes, older records.
+// In:  hand-made records.
+// Out: pass or fail.
+
 import assert from "node:assert/strict";
 import { test } from "node:test";
 

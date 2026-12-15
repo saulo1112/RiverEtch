@@ -1,6 +1,10 @@
-# Serves STEP 1 of 5 (READ) with SceneRow and candidate_values(), the numbers of one window.
-# The rest pairs water samples with images, to train models.
-"""Samples, scene windows and their pairing (offline, from the committed snapshots).
+"""Pair each water sample with the nearest usable satellite pass of its station.
+
+Serves step 1 of 5 (READ) with SceneRow and candidate_values(): the numbers of one window.
+The rest pairs samples with images to train and test models (research).
+
+In:  the committed sample and scene-window snapshots. No network.
+Out: Pairs (one sample, one scene), split into training and a hold-out of the latest pairs.
 
 A sample meets the usable scene of its station nearest in local date within the window; a tie
 goes to the earlier scene. Same-station, same-day samples are reduced to their median first.

@@ -1,5 +1,9 @@
-# Research: adds a fake signal of known size to a copy of the data, to see if it is found.
-"""Injection-recovery: what the unchanged detector finds when a known step is added to a copy.
+"""Add a fake signal of known size to a copy of the data, and see if the detector finds it.
+
+Research: measures the detector, not any real event. The real series is never changed.
+
+In:  a reach's NDTI series and a grid of step sizes.
+Out: per step size, the share of passes where the unchanged detector flags it.
 
 A step of a given size is added to the downstream sub-reach's NDTI of one real scene at a time
 (the difference signal moves with it); the D0 detector then scores that copy. Every eligible

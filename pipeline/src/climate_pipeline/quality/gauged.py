@@ -1,5 +1,9 @@
-# Research: tests the model on each river with a gauge, and picks the two demo rivers.
-"""v5: the gauged rivers where the pipeline can show values (preregistration v5).
+"""Validate the model on every river with a gauge, and pick the two demo rivers.
+
+Research (v5): not part of the five steps.
+
+In:  each gauged river's satellite-gauge pairs.
+Out: each river's level (validated, estimated, indicative or none) and the two demo rivers.
 
 Every river that met v5's fixed data criteria is validated with Hermann's locked-test protocol
 (:mod:`climate_pipeline.quality.site`) under v5's level rules: turbidity everywhere, and suspended

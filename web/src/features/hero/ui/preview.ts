@@ -1,5 +1,6 @@
-// A case card's preview: the captured view of the landed case once it exists and has loaded, the
-// reach's outline otherwise, so the card never shows a broken image icon.
+// Choose a case card's preview: the captured view once it loads, else the river's outline.
+// In:  the case and whether its thumbnail exists and loaded.
+// Out: the layers to show and their srcset. A card never shows a broken image.
 
 /** One size of a thumbnail. */
 export interface ThumbnailFile {

@@ -1,3 +1,7 @@
+// Test case/rivers.ts against the report's table: errors, pairs, baselines and levels.
+// In:  the committed v5 and transfer results.
+// Out: pass or fail.
+
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";

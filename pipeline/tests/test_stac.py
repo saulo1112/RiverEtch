@@ -1,3 +1,9 @@
+"""Test screening/stac.py: parsing items, and never guessing a reflectance scale or offset.
+
+In:  hand-made STAC items.
+Out: pass or fail. A wrong offset must be flagged, not silently fixed.
+"""
+
 import copy
 import json
 from datetime import UTC, date, datetime

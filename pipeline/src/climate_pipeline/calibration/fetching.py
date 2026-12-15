@@ -1,4 +1,9 @@
-"""The network side of the calibration validation: station selection, then the value snapshots.
+"""Download what the calibration study needs: first the stations, then their values.
+
+Research: not part of the five steps. The only part of the study that uses the network.
+
+In:  public catalogues (datos.gov.co, IDEAM) and satellite imagery.
+Out: stations.csv, committed before any value is read, then a snapshot of every value.
 
 ``fetch_stations`` reads metadata only (no sample value) and the imagery that decides each
 station's main channel and width; its ``stations.csv`` is committed before any value is fetched.

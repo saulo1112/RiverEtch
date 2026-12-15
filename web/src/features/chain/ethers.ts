@@ -1,7 +1,7 @@
-// Serves STEPS 4 and 5 of 5 (ANCHOR and CHECK).
-// ethers v6 on top of wagmi's viem clients (D11), as wagmi's Ethers.js adapters guide documents
-// (https://wagmi.sh/react/guides/ethers): a read-only provider from the configured transport and a
-// signer from the connected wallet.
+// Turn the wallet's viem clients into ethers v6 objects (wagmi's documented adapter).
+// Steps 4 and 5 of 5.
+// In:  wagmi's client. Out: a read-only provider, or a signer from the connected wallet.
+
 import { BrowserProvider, FallbackProvider, JsonRpcProvider, JsonRpcSigner } from "ethers";
 import { useMemo } from "react";
 import type { Account, Chain, Client, Transport } from "viem";

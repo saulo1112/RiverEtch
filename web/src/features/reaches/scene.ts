@@ -1,5 +1,7 @@
-// Joins one pass of a reach across its files: the series row, its NDTI map, the gauge's value at
-// the overpass and its turbidity estimate.
+// Join one pass across a river's files: series row, NDTI map, gauge value and estimate.
+// In:  the reach's data and a pass key.
+// Out: what the panels show for that pass.
+
 import type { Estimate, FnuClass, GaugeCheck, ReachData, SeriesRow, ThermalRow } from "./types.ts";
 
 /**

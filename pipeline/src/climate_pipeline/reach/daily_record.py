@@ -1,5 +1,9 @@
-# Serves STEP 3 of 5 (SEAL) for river flow: seals each year as its source published it.
-"""The daily flow record, sealed year by year (preregistration-daily-record.md).
+"""Seal each year of a river's daily flow, exactly as its source published it.
+
+Serves step 3 of 5 (SEAL) for river flow. It runs every day.
+
+In:  the USGS daily record, or GloFAS on the Firat.
+Out: one sealed record per year in examples/daily-record/; a changed year gets a new record.
 
 ``reach daily-record`` fetches a reach's whole daily record as ``reach climate`` does (the USGS
 daily mean discharge, and water temperature where the station publishes it, or the GloFAS model's

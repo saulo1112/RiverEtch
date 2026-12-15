@@ -1,4 +1,8 @@
-/* Page-wide defaults: dark background, system font, no margins, no focus ring. */
+/*
+ * Set page-wide defaults: dark background, system font, no margins, no focus ring.
+ * In:  the page. Out: base styles.
+ */
+
 :root {
   color-scheme: dark;
   font-family:

@@ -1,4 +1,6 @@
-// One river's card on the cases screen: preview, place, error and last pass.
+// Show one river's card on the cases screen: preview, place, error and last pass.
+// In:  the reach and its summary. Out: the card.
+
 import { ArrowRight } from "lucide-react";
 import { useEffect, useId, useState, type Ref } from "react";
 

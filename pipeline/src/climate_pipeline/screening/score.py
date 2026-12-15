@@ -1,4 +1,9 @@
-"""The pre-registered site score, its hard gates, the stage-2 selection and a sensitivity check.
+"""Score each candidate site, apply the hard gates, and pick the sites for stage 2.
+
+Research: part of the screening.
+
+In:  each site's stage 1 results.
+Out: scores, gate results, the stage 2 selection and a sensitivity check.
 
 Every term is anchored in absolute units (never rescaled across the candidate sites), so a site's
 score does not depend on which other sites were screened. See docs/site-screening/method.md.

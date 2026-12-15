@@ -1,14 +1,20 @@
-// Goes with STEP 4 of 5 (ANCHOR): proves that the contract on the chain is the one in this repo.
-// Read-only check that the committed source reproduces the deployed LedgerAnchor, before (or
-// instead of) trusting an explorer's "verified" badge. Sends no transaction and needs no key.
+// Prove that the contract deployed on Sepolia was built from src/LedgerAnchor.sol in this repo.
+// Goes with step 4 of 5 (ANCHOR). Read-only: no transaction, no key.
+//
+// In:  the deployed bytecode (public RPC), Ignition's build files and a fresh compile.
+// Out: pass or fail on four comparisons:
+//   1. the source the deployment was compiled from   vs  src/LedgerAnchor.sol
+//   2. the bytecode on the chain                     vs  Ignition's artifact (outside `owner`)
+//   3. that immutable `owner`                        vs  the account that deployed it
+//   4. a fresh production-profile compile            vs  the deployed artifact
+//
+// Why: an explorer's "verified" badge is someone else's word. This check anyone can run again.
 //
 //   npx hardhat build --build-profile production --force --no-tests
 //   npx tsx scripts/bytecode-check.ts
 //
-// It compares (1) the source the deployment was compiled from (Ignition's build info) with
-// src/LedgerAnchor.sol, (2) the deployed runtime bytecode with Ignition's artifact outside the
-// immutable `owner`, (3) that immutable with the deployer, and (4) a fresh production-profile
-// compile with the deployed artifact. SEPOLIA_PUBLIC_RPC overrides the public RPC.
+// SEPOLIA_PUBLIC_RPC overrides the public RPC.
+
 import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 

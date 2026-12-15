@@ -1,3 +1,9 @@
+"""Test screening/events.py: event windows, hits and misses, and the chance rate.
+
+In:  small hand-made catalogues and passes.
+Out: pass or fail.
+"""
+
 from datetime import date
 from pathlib import Path
 
