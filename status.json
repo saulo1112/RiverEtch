@@ -1,7 +1,7 @@
 {
-  "updatedUtc": "2026-12-15T19:18:13+00:00",
+  "updatedUtc": "2026-12-16T07:19:55+00:00",
   "run": {
-    "url": "https://github.com/saulo1112/RiverEtch/actions/runs/49608328898",
+    "url": "https://github.com/saulo1112/RiverEtch/actions/runs/49732997120",
     "ok": true,
     "steps": [
       {
@@ -142,11 +142,11 @@
       }
     ]
   },
-  "lastSuccessUtc": "2026-12-15T19:18:13+00:00",
+  "lastSuccessUtc": "2026-12-16T07:19:55+00:00",
   "lastSealed": {
-    "reach": "platte-louisville",
-    "sceneId": "platte-louisville:sentinel-2b_2026-12-14_R112",
-    "date": "2026-12-14"
+    "reach": "mississippi-belle-chasse",
+    "sceneId": "mississippi-belle-chasse:sentinel-2b_2026-12-15_R126",
+    "date": "2026-12-15"
   },
   "lastAnchor": {
     "label": "terrachain:riveretch:frozen-artifacts",
@@ -156,11 +156,11 @@
     "tx": "0x72636783d953428cbb63f689ea4d2f1b536b304f463cd0f79a60e31b9c194b16"
   },
   "lastBitcoin": {
-    "file": "docs/ledgers/ots/terrachain_firat-birecik_daily-record.83.ots",
-    "height": 980275,
-    "blockTime": "2026-12-15T12:31:15+00:00"
+    "file": "docs/ledgers/ots/terrachain_platte-louisville_outcomes.15.ots",
+    "height": 980314,
+    "blockTime": "2026-12-15T19:31:09+00:00"
   },
-  "pendingBitcoin": 1,
+  "pendingBitcoin": 5,
   "proofs": [
     {
       "label": "terrachain:firat-birecik:along",
@@ -529,6 +529,12 @@
       "height": 980275
     },
     {
+      "label": "terrachain:firat-birecik:daily-record",
+      "lines": 84,
+      "file": "docs/ledgers/ots/terrachain_firat-birecik_daily-record.84.ots",
+      "height": null
+    },
+    {
       "label": "terrachain:firat-birecik:observations",
       "lines": 70,
       "file": "docs/ledgers/ots/terrachain_firat-birecik_observations.70.ots",
@@ -629,6 +635,12 @@
       "lines": 83,
       "file": "docs/ledgers/ots/terrachain_mississippi-belle-chasse_along.83.ots",
       "height": 979237
+    },
+    {
+      "label": "terrachain:mississippi-belle-chasse:along",
+      "lines": 84,
+      "file": "docs/ledgers/ots/terrachain_mississippi-belle-chasse_along.84.ots",
+      "height": null
     },
     {
       "label": "terrachain:mississippi-belle-chasse:along-temperature",
@@ -1039,6 +1051,12 @@
       "height": 979237
     },
     {
+      "label": "terrachain:mississippi-belle-chasse:observations",
+      "lines": 46,
+      "file": "docs/ledgers/ots/terrachain_mississippi-belle-chasse_observations.46.ots",
+      "height": null
+    },
+    {
       "label": "terrachain:mississippi-belle-chasse:outcomes",
       "lines": 1,
       "file": "docs/ledgers/ots/terrachain_mississippi-belle-chasse_outcomes.1.ots",
@@ -1163,6 +1181,12 @@
       "lines": 49,
       "file": "docs/ledgers/ots/terrachain_mississippi-st-joseph_along.49.ots",
       "height": 979661
+    },
+    {
+      "label": "terrachain:mississippi-st-joseph:along",
+      "lines": 50,
+      "file": "docs/ledgers/ots/terrachain_mississippi-st-joseph_along.50.ots",
+      "height": null
     },
     {
       "label": "terrachain:mississippi-st-joseph:daily-record",
@@ -1535,6 +1559,12 @@
       "lines": 69,
       "file": "docs/ledgers/ots/terrachain_mississippi-st-joseph_observations.69.ots",
       "height": 979661
+    },
+    {
+      "label": "terrachain:mississippi-st-joseph:observations",
+      "lines": 70,
+      "file": "docs/ledgers/ots/terrachain_mississippi-st-joseph_observations.70.ots",
+      "height": null
     },
     {
       "label": "terrachain:platte-louisville:along",
@@ -2068,7 +2098,7 @@
       "label": "terrachain:platte-louisville:outcomes",
       "lines": 15,
       "file": "docs/ledgers/ots/terrachain_platte-louisville_outcomes.15.ots",
-      "height": null
+      "height": 980314
     },
     {
       "label": "terrachain:platte-louisville:water-temperature",
