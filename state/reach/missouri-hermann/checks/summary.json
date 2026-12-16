@@ -2,8 +2,8 @@
   "since": "2026-01-01T00:00:00+00:00",
   "rows": 8,
   "paired": 8,
-  "mdsa": 61.76024873000492,
-  "sspb": -61.76024873000492,
+  "mdsa": 58.36314763675821,
+  "sspb": -58.36314763675821,
   "approvals": {
     "Approved": 2,
     "Provisional": 6
@@ -12,5 +12,5 @@
   "station": "USGS-06934500",
   "unit": "FNU",
   "note": "report-only; never a level (values may be provisional); --since: scenes before the card's commit too (their approved values were in the lock box)",
-  "checksSha256": "c6f1bb3db7799a3589014368b64cd5bbdab5c92f94ff723aa672f2db119ee815"
+  "checksSha256": "8b0b910a55c659cda114cf567b0922b6dcd7557019da7bd11854f9dc0adf757d"
 }
