@@ -1,7 +1,7 @@
 {
-  "updatedUtc": "2026-12-16T22:15:45+00:00",
+  "updatedUtc": "2026-12-17T05:18:24+00:00",
   "run": {
-    "url": "https://github.com/saulo1112/RiverEtch/actions/runs/49909201865",
+    "url": "https://github.com/saulo1112/RiverEtch/actions/runs/49974022429",
     "ok": true,
     "steps": [
       {
@@ -142,7 +142,7 @@
       }
     ]
   },
-  "lastSuccessUtc": "2026-12-16T22:15:45+00:00",
+  "lastSuccessUtc": "2026-12-17T05:18:24+00:00",
   "lastSealed": {
     "reach": "mississippi-belle-chasse",
     "sceneId": "mississippi-belle-chasse:sentinel-2b_2026-12-15_R126",
@@ -160,7 +160,7 @@
     "height": 980410,
     "blockTime": "2026-12-16T12:44:03+00:00"
   },
-  "pendingBitcoin": 0,
+  "pendingBitcoin": 1,
   "proofs": [
     {
       "label": "terrachain:firat-birecik:along",
@@ -533,6 +533,12 @@
       "lines": 84,
       "file": "docs/ledgers/ots/terrachain_firat-birecik_daily-record.84.ots",
       "height": 980384
+    },
+    {
+      "label": "terrachain:firat-birecik:daily-record",
+      "lines": 85,
+      "file": "docs/ledgers/ots/terrachain_firat-birecik_daily-record.85.ots",
+      "height": null
     },
     {
       "label": "terrachain:firat-birecik:observations",
