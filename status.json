@@ -1,7 +1,7 @@
 {
-  "updatedUtc": "2026-12-17T05:18:24+00:00",
+  "updatedUtc": "2026-12-17T19:19:53+00:00",
   "run": {
-    "url": "https://github.com/saulo1112/RiverEtch/actions/runs/49974022429",
+    "url": "https://github.com/saulo1112/RiverEtch/actions/runs/50122425803",
     "ok": true,
     "steps": [
       {
@@ -142,7 +142,7 @@
       }
     ]
   },
-  "lastSuccessUtc": "2026-12-17T05:18:24+00:00",
+  "lastSuccessUtc": "2026-12-17T19:19:53+00:00",
   "lastSealed": {
     "reach": "mississippi-belle-chasse",
     "sceneId": "mississippi-belle-chasse:sentinel-2b_2026-12-15_R126",
@@ -156,11 +156,11 @@
     "tx": "0x72636783d953428cbb63f689ea4d2f1b536b304f463cd0f79a60e31b9c194b16"
   },
   "lastBitcoin": {
-    "file": "docs/ledgers/ots/terrachain_mississippi-belle-chasse_daily-record.72.ots",
-    "height": 980410,
-    "blockTime": "2026-12-16T12:44:03+00:00"
+    "file": "docs/ledgers/ots/terrachain_firat-birecik_daily-record.85.ots",
+    "height": 980521,
+    "blockTime": "2026-12-17T05:52:53+00:00"
   },
-  "pendingBitcoin": 1,
+  "pendingBitcoin": 3,
   "proofs": [
     {
       "label": "terrachain:firat-birecik:along",
@@ -538,7 +538,7 @@
       "label": "terrachain:firat-birecik:daily-record",
       "lines": 85,
       "file": "docs/ledgers/ots/terrachain_firat-birecik_daily-record.85.ots",
-      "height": null
+      "height": 980521
     },
     {
       "label": "terrachain:firat-birecik:observations",
@@ -995,6 +995,12 @@
       "lines": 72,
       "file": "docs/ledgers/ots/terrachain_mississippi-belle-chasse_daily-record.72.ots",
       "height": 980410
+    },
+    {
+      "label": "terrachain:mississippi-belle-chasse:daily-record",
+      "lines": 73,
+      "file": "docs/ledgers/ots/terrachain_mississippi-belle-chasse_daily-record.73.ots",
+      "height": null
     },
     {
       "label": "terrachain:mississippi-belle-chasse:observations",
@@ -1543,6 +1549,12 @@
       "height": 980410
     },
     {
+      "label": "terrachain:mississippi-st-joseph:daily-record",
+      "lines": 75,
+      "file": "docs/ledgers/ots/terrachain_mississippi-st-joseph_daily-record.75.ots",
+      "height": null
+    },
+    {
       "label": "terrachain:mississippi-st-joseph:observations",
       "lines": 22,
       "file": "docs/ledgers/ots/terrachain_mississippi-st-joseph_observations.22.ots",
@@ -2003,6 +2015,12 @@
       "lines": 149,
       "file": "docs/ledgers/ots/terrachain_platte-louisville_daily-record.149.ots",
       "height": 980410
+    },
+    {
+      "label": "terrachain:platte-louisville:daily-record",
+      "lines": 150,
+      "file": "docs/ledgers/ots/terrachain_platte-louisville_daily-record.150.ots",
+      "height": null
     },
     {
       "label": "terrachain:platte-louisville:observations",
