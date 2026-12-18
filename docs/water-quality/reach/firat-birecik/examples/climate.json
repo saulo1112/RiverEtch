@@ -8,7 +8,7 @@
     "modelled": true
   },
   "source": "GloFAS v4 river discharge (Global Flood Awareness System, Copernicus Emergency Management Service), through the Open-Meteo flood API: modelled, not measured",
-  "through": "2026-12-16",
+  "through": "2026-12-17",
   "rules": {
     "coverage": 0.9,
     "lowWindowDays": 7,
@@ -403,14 +403,14 @@
       },
       {
         "year": 2026,
-        "days": 350,
+        "days": 351,
         "complete": false,
         "toDate": true,
         "provisional": false,
         "peak": 2431.2,
         "peakDay": "2026-05-05",
-        "low7": 269.9,
-        "low7Day": "2026-12-16",
+        "low7": 259.3,
+        "low7Day": "2026-12-17",
         "peakRank": null,
         "low7Rank": null
       }
@@ -1528,8 +1528,8 @@
       ]
     },
     "latest": {
-      "day": "2026-12-16",
-      "value": 246.7,
+      "day": "2026-12-17",
+      "value": 228.6,
       "provisional": false,
       "higherShare": 1.0,
       "values": 203
