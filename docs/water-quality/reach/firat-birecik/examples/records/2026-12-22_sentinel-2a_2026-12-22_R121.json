@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 2,
+  "reachId": "firat-birecik",
+  "date": "2026-12-22",
+  "sceneId": "firat-birecik:sentinel-2a_2026-12-22_R121",
+  "stacItemIds": [
+    "S2A_37SCA_20261222_1_L2A",
+    "S2A_37SCB_20261222_1_L2A",
+    "S2A_37SDA_20261222_1_L2A",
+    "S2A_37SDB_20261222_1_L2A"
+  ],
+  "indices": {
+    "ndti": {
+      "upstream": -0.5031,
+      "downstream": -0.4498,
+      "reach": -0.4764,
+      "delta": 0.0533,
+      "zScore": {
+        "rule": "D0",
+        "upstream": -0.31,
+        "downstream": 0.16,
+        "delta": 0.73
+      }
+    },
+    "nirRed": {
+      "upstream": 0.4355,
+      "downstream": 0.32,
+      "reach": 0.3777,
+      "delta": -0.1155,
+      "zScore": {
+        "rule": "D0",
+        "upstream": -1.07,
+        "downstream": -0.44,
+        "delta": 0.15
+      }
+    }
+  },
+  "verdict": {
+    "rule": "D0",
+    "threshold": 3.0,
+    "anomalous": false,
+    "signals": []
+  },
+  "rain": {
+    "point": false,
+    "catchment": null,
+    "union": "unknown"
+  },
+  "estimates": [
+    {
+      "target": "turbidity",
+      "unit": "FNU",
+      "level": "unvalidated",
+      "value": 2.33,
+      "interval": null,
+      "relativeClass": null,
+      "fnuClass": "under_30",
+      "modelId": "A4:turbidity:core:transfer-all",
+      "modelVersion": "1",
+      "modelCardSha256": "bfd24b6b5205785daad77cea9cd8f899c0d97f706ad90cc31949382a6762e197",
+      "validRange": null,
+      "rangeMdsa": null,
+      "abstainReason": null,
+      "basis": "outside_tested_region",
+      "atmosphericCorrection": {
+        "processor": "sen2cor",
+        "collection": "sentinel-2-l2a",
+        "processingBaseline": [
+          "05.13",
+          "05.13",
+          "05.13",
+          "05.13"
+        ]
+      }
+    }
+  ],
+  "climateContext": {
+    "status": "not_run",
+    "signal": null,
+    "modelId": null,
+    "expected": null,
+    "residual": null,
+    "residualZ": null,
+    "label": "not_evaluated",
+    "rule": "climate context not run",
+    "dischargePercentile": null,
+    "ensoPhase": null
+  },
+  "provenance": {
+    "collection": "sentinel-2-l2a",
+    "stacItems": [
+      {
+        "id": "S2A_37SCA_20261222_1_L2A",
+        "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/S/CA/2026/12/S2A_37SCA_20261222_1_L2A/S2A_37SCA_20261222_1_L2A.json",
+        "sha256": null,
+        "retrievedUtc": null
+      },
+      {
+        "id": "S2A_37SCB_20261222_1_L2A",
+        "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/S/CB/2026/12/S2A_37SCB_20261222_1_L2A/S2A_37SCB_20261222_1_L2A.json",
+        "sha256": null,
+        "retrievedUtc": null
+      },
+      {
+        "id": "S2A_37SDA_20261222_1_L2A",
+        "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/S/DA/2026/12/S2A_37SDA_20261222_1_L2A/S2A_37SDA_20261222_1_L2A.json",
+        "sha256": null,
+        "retrievedUtc": null
+      },
+      {
+        "id": "S2A_37SDB_20261222_1_L2A",
+        "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/S/DB/2026/12/S2A_37SDB_20261222_1_L2A/S2A_37SDB_20261222_1_L2A.json",
+        "sha256": null,
+        "retrievedUtc": null
+      }
+    ],
+    "codeCommit": "7985cb2613a0ba265b26721c2a50ae884a9f4c84",
+    "processingParamsSha256": "8a812db0b0802046ad289e44862d746f8b4e6f9e9c7752f7bf8bbc25ed0062f3",
+    "boaOffsetApplied": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "processingBaseline": [
+      "05.13",
+      "05.13",
+      "05.13",
+      "05.13"
+    ]
+  },
+  "recordSha256": "a00a3f2d904ec90000ea4b855f01f3e39479f718c61b6a5a4fe649597a1790b9"
+}
