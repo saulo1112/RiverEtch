@@ -1,7 +1,7 @@
 {
-  "updatedUtc": "2026-12-23T05:16:39+00:00",
+  "updatedUtc": "2026-12-23T23:24:45+00:00",
   "run": {
-    "url": "https://github.com/saulo1112/RiverEtch/actions/runs/51246458241",
+    "url": "https://github.com/saulo1112/RiverEtch/actions/runs/51418260968",
     "ok": true,
     "steps": [
       {
@@ -107,42 +107,10 @@
       {
         "args": "reach daily-record --site mississippi-belle-chasse",
         "exit": 0
-      },
-      {
-        "args": "reach daily-record --site platte-louisville",
-        "exit": 0
-      },
-      {
-        "args": "reach daily-record --site mississippi-st-joseph",
-        "exit": 0
-      },
-      {
-        "args": "reach daily-record --site firat-birecik",
-        "exit": 0
-      },
-      {
-        "args": "reach climate --site mississippi-belle-chasse --snapshot",
-        "exit": 0
-      },
-      {
-        "args": "reach climate --site platte-louisville --snapshot",
-        "exit": 0
-      },
-      {
-        "args": "reach climate --site mississippi-st-joseph --snapshot",
-        "exit": 0
-      },
-      {
-        "args": "reach climate --site firat-birecik --snapshot",
-        "exit": 0
-      },
-      {
-        "args": "ledger stamp",
-        "exit": 0
       }
     ]
   },
-  "lastSuccessUtc": "2026-12-23T05:16:39+00:00",
+  "lastSuccessUtc": "2026-12-23T23:24:45+00:00",
   "lastSealed": {
     "reach": "firat-birecik",
     "sceneId": "firat-birecik:sentinel-2b_2026-12-22_R078",
@@ -156,11 +124,11 @@
     "tx": "0x72636783d953428cbb63f689ea4d2f1b536b304f463cd0f79a60e31b9c194b16"
   },
   "lastBitcoin": {
-    "file": "docs/ledgers/ots/terrachain_firat-birecik_along.196.ots",
-    "height": 981229,
-    "blockTime": "2026-12-22T21:34:03+00:00"
+    "file": "docs/ledgers/ots/terrachain_firat-birecik_daily-record.91.ots",
+    "height": 981282,
+    "blockTime": "2026-12-23T07:00:14+00:00"
   },
-  "pendingBitcoin": 1,
+  "pendingBitcoin": 0,
   "proofs": [
     {
       "label": "terrachain:firat-birecik:along",
@@ -586,7 +554,7 @@
       "label": "terrachain:firat-birecik:daily-record",
       "lines": 91,
       "file": "docs/ledgers/ots/terrachain_firat-birecik_daily-record.91.ots",
-      "height": null
+      "height": 981282
     },
     {
       "label": "terrachain:firat-birecik:observations",

@@ -23,12 +23,4 @@
 {"args":"reach examples --site mississippi-st-joseph --all-records","exit":0,"last":"mississippi-st-joseph: /home/runner/work/RiverEtch/RiverEtch/docs/water-quality/reach/mississippi-st-joseph/examples"}
 {"args":"reach examples --site firat-birecik --all-records","exit":0,"last":"firat-birecik: /home/runner/work/RiverEtch/RiverEtch/docs/water-quality/reach/firat-birecik/examples"}
 {"args":"reach examples --site missouri-hermann","exit":0,"last":"missouri-hermann: /home/runner/work/RiverEtch/RiverEtch/docs/water-quality/reach/missouri-hermann/examples"}
-{"args":"reach daily-record --site mississippi-belle-chasse","exit":0,"last":"mississippi-belle-chasse: 0 years sealed, 19 unchanged, through 2026-12-21"}
-{"args":"reach daily-record --site platte-louisville","exit":0,"last":"platte-louisville: 0 years sealed, 74 unchanged, through 2026-12-21"}
-{"args":"reach daily-record --site mississippi-st-joseph","exit":0,"last":"mississippi-st-joseph: 0 years sealed, 19 unchanged, through 2026-12-21"}
-{"args":"reach daily-record --site firat-birecik","exit":0,"last":"firat-birecik: 1 years sealed, 29 unchanged, through 2026-12-22"}
-{"args":"reach climate --site mississippi-belle-chasse --snapshot","exit":0,"last":"mississippi-belle-chasse: {'days': {'00060': 6300}, 'through': '2026-12-21', 'rankedYears': 16}"}
-{"args":"reach climate --site platte-louisville --snapshot","exit":0,"last":"platte-louisville: {'days': {'00010': 200, '00060': 26867}, 'through': '2026-12-21', 'rankedYears': 72}"}
-{"args":"reach climate --site mississippi-st-joseph --snapshot","exit":0,"last":"mississippi-st-joseph: {'days': {'00060': 6927}, 'through': '2026-12-21', 'rankedYears': 18}"}
-{"args":"reach climate --site firat-birecik --snapshot","exit":0,"last":"firat-birecik: {'days': {'river_discharge': 10948}, 'through': '2026-12-22', 'rankedYears': 29}"}
-{"args":"ledger stamp","exit":0,"last":"stamped   docs/ledgers/ots/terrachain_firat-birecik_daily-record.91.ots"}
+{"args":"reach daily-record --site mississippi-belle-chasse","exit":0,"last":"mississippi-belle-chasse: 1 years sealed, 18 unchanged, through 2026-12-22"}
