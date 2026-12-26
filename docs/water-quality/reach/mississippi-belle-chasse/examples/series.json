@@ -2705,5 +2705,66 @@
         "abstainReason": null
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "sceneId": "mississippi-belle-chasse:sentinel-2b_2026-12-25_R126",
+    "file": "records/2026-12-25_sentinel-2b_2026-12-25_R126.json",
+    "recordSha256": "4cd8e9144aab19ce1f97db8e37000c2bd87741be4657b6089fee9901e7c77aac",
+    "indices": {
+      "ndti": {
+        "upstream": 0.0568,
+        "downstream": 0.0049,
+        "reach": 0.0308,
+        "delta": -0.0518,
+        "zScore": {
+          "rule": "D0",
+          "upstream": 0.47,
+          "downstream": -0.06,
+          "delta": -4.33
+        }
+      },
+      "nirRed": {
+        "upstream": 0.2025,
+        "downstream": 0.1248,
+        "reach": 0.1637,
+        "delta": -0.0776,
+        "zScore": {
+          "rule": "D0",
+          "upstream": -0.42,
+          "downstream": -0.77,
+          "delta": -1.57
+        }
+      }
+    },
+    "verdict": {
+      "rule": "D0",
+      "threshold": 3.0,
+      "anomalous": true,
+      "signals": [
+        "delta"
+      ]
+    },
+    "rain": {
+      "point": true,
+      "catchment": null,
+      "union": "yes"
+    },
+    "estimates": [
+      {
+        "target": "turbidity",
+        "unit": "FNU",
+        "level": "validated",
+        "value": 51.38,
+        "interval": {
+          "low": 34.66,
+          "high": 76.16,
+          "coverage": 0.9,
+          "method": "mondrian_split_conformal_log"
+        },
+        "relativeClass": null,
+        "abstainReason": null
+      }
+    ]
   }
 ]

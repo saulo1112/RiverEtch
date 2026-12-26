@@ -1350,5 +1350,59 @@
         "abstainReason": null
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "sceneId": "missouri-hermann:sentinel-2a_2026-12-25_R026",
+    "file": "records/2026-12-25_sentinel-2a_2026-12-25_R026.json",
+    "recordSha256": "e332423aadb6e2f608febac210f20252550df5ba494eda02b5f158c3e095d681",
+    "indices": {
+      "ndti": {
+        "upstream": -0.0253,
+        "downstream": -0.0252,
+        "reach": -0.0253,
+        "delta": 0.0001,
+        "zScore": {
+          "rule": "D0",
+          "upstream": 0.69,
+          "downstream": 0.72,
+          "delta": 0.08
+        }
+      },
+      "nirRed": {
+        "upstream": 0.1407,
+        "downstream": 0.1688,
+        "reach": 0.1547,
+        "delta": 0.028,
+        "zScore": {
+          "rule": "D0",
+          "upstream": -1.16,
+          "downstream": -1.17,
+          "delta": 0.3
+        }
+      }
+    },
+    "verdict": {
+      "rule": "D0",
+      "threshold": 3.0,
+      "anomalous": false,
+      "signals": []
+    },
+    "rain": {
+      "point": false,
+      "catchment": null,
+      "union": "unknown"
+    },
+    "estimates": [
+      {
+        "target": "turbidity",
+        "unit": "FNU",
+        "level": "none",
+        "value": null,
+        "interval": null,
+        "relativeClass": null,
+        "abstainReason": null
+      }
+    ]
   }
 ]
