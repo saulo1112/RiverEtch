@@ -182,11 +182,11 @@
  {
   "year": 2026,
   "recordId": "mississippi-belle-chasse:daily-record:2026",
-  "file": "records/2026_20261226T182424Z.json",
-  "recordSha256": "0bf4d90ff641349682fdb7080807386e7b460d82546f8d0ee4a0dd4db7444f0f",
-  "date": "2026-12-25",
-  "fetchedUtc": "2026-12-26T18:24:24+00:00",
-  "records": 64,
-  "days": 290
+  "file": "records/2026_20261227T184953Z.json",
+  "recordSha256": "2b3289d3641529145eaafca4a8665d6884506bb9deee6932c79404b45ee6b7b1",
+  "date": "2026-12-26",
+  "fetchedUtc": "2026-12-27T18:49:53+00:00",
+  "records": 65,
+  "days": 291
  }
 ]
