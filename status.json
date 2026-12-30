@@ -1,16 +1,148 @@
 {
-  "updatedUtc": "2026-12-30T00:33:53+00:00",
+  "updatedUtc": "2026-12-30T05:52:57+00:00",
   "run": {
-    "url": "https://github.com/saulo1112/RiverEtch/actions/runs/52608129955",
+    "url": "https://github.com/saulo1112/RiverEtch/actions/runs/52679737879",
     "ok": true,
     "steps": [
       {
         "args": "ledger upgrade",
         "exit": 0
+      },
+      {
+        "args": "reach score --site all",
+        "exit": 0
+      },
+      {
+        "args": "reach run --site all",
+        "exit": 0
+      },
+      {
+        "args": "reach thermal --site mississippi-belle-chasse",
+        "exit": 0
+      },
+      {
+        "args": "reach context --site mississippi-belle-chasse",
+        "exit": 0
+      },
+      {
+        "args": "reach render --site mississippi-belle-chasse",
+        "exit": 0
+      },
+      {
+        "args": "reach thermal --site platte-louisville",
+        "exit": 0
+      },
+      {
+        "args": "reach context --site platte-louisville",
+        "exit": 0
+      },
+      {
+        "args": "reach render --site platte-louisville",
+        "exit": 0
+      },
+      {
+        "args": "reach reread --site mississippi-st-joseph",
+        "exit": 0
+      },
+      {
+        "args": "reach render --site mississippi-st-joseph",
+        "exit": 0
+      },
+      {
+        "args": "reach reread --site firat-birecik",
+        "exit": 0
+      },
+      {
+        "args": "reach render --site firat-birecik",
+        "exit": 0
+      },
+      {
+        "args": "reach along --site mississippi-belle-chasse",
+        "exit": 0
+      },
+      {
+        "args": "reach along --site platte-louisville",
+        "exit": 0
+      },
+      {
+        "args": "reach along --site mississippi-st-joseph",
+        "exit": 0
+      },
+      {
+        "args": "reach along --site firat-birecik",
+        "exit": 0
+      },
+      {
+        "args": "reach along-temperature --site mississippi-belle-chasse",
+        "exit": 0
+      },
+      {
+        "args": "reach along-temperature --site platte-louisville",
+        "exit": 0
+      },
+      {
+        "args": "reach check --site all --since 2026-01-01",
+        "exit": 0
+      },
+      {
+        "args": "reach examples --site mississippi-belle-chasse --all-records",
+        "exit": 0
+      },
+      {
+        "args": "reach examples --site platte-louisville --all-records",
+        "exit": 0
+      },
+      {
+        "args": "reach examples --site mississippi-st-joseph --all-records",
+        "exit": 0
+      },
+      {
+        "args": "reach examples --site firat-birecik --all-records",
+        "exit": 0
+      },
+      {
+        "args": "reach examples --site missouri-hermann",
+        "exit": 0
+      },
+      {
+        "args": "reach daily-record --site mississippi-belle-chasse",
+        "exit": 0
+      },
+      {
+        "args": "reach daily-record --site platte-louisville",
+        "exit": 0
+      },
+      {
+        "args": "reach daily-record --site mississippi-st-joseph",
+        "exit": 0
+      },
+      {
+        "args": "reach daily-record --site firat-birecik",
+        "exit": 0
+      },
+      {
+        "args": "reach climate --site mississippi-belle-chasse --snapshot",
+        "exit": 0
+      },
+      {
+        "args": "reach climate --site platte-louisville --snapshot",
+        "exit": 0
+      },
+      {
+        "args": "reach climate --site mississippi-st-joseph --snapshot",
+        "exit": 0
+      },
+      {
+        "args": "reach climate --site firat-birecik --snapshot",
+        "exit": 0
+      },
+      {
+        "args": "ledger stamp",
+        "exit": 0
       }
     ]
   },
-  "lastSuccessUtc": "2026-12-30T00:33:53+00:00",
+  "lastSuccessUtc": "2026-12-30T05:52:57+00:00",
   "lastSealed": {
     "reach": "mississippi-belle-chasse",
     "sceneId": "mississippi-belle-chasse:sentinel-2c_2026-12-27_R083",
@@ -28,7 +160,7 @@
     "height": 982082,
     "blockTime": "2026-12-29T00:33:55+00:00"
   },
-  "pendingBitcoin": 0,
+  "pendingBitcoin": 4,
   "proofs": [
     {
       "label": "terrachain:firat-birecik:along",
@@ -491,6 +623,12 @@
       "lines": 97,
       "file": "docs/ledgers/ots/terrachain_firat-birecik_daily-record.97.ots",
       "height": 982082
+    },
+    {
+      "label": "terrachain:firat-birecik:daily-record",
+      "lines": 98,
+      "file": "docs/ledgers/ots/terrachain_firat-birecik_daily-record.98.ots",
+      "height": null
     },
     {
       "label": "terrachain:firat-birecik:observations",
@@ -1043,6 +1181,12 @@
       "lines": 84,
       "file": "docs/ledgers/ots/terrachain_mississippi-belle-chasse_daily-record.84.ots",
       "height": 982082
+    },
+    {
+      "label": "terrachain:mississippi-belle-chasse:daily-record",
+      "lines": 85,
+      "file": "docs/ledgers/ots/terrachain_mississippi-belle-chasse_daily-record.85.ots",
+      "height": null
     },
     {
       "label": "terrachain:mississippi-belle-chasse:observations",
@@ -1693,6 +1837,12 @@
       "height": 982082
     },
     {
+      "label": "terrachain:mississippi-st-joseph:daily-record",
+      "lines": 87,
+      "file": "docs/ledgers/ots/terrachain_mississippi-st-joseph_daily-record.87.ots",
+      "height": null
+    },
+    {
       "label": "terrachain:mississippi-st-joseph:observations",
       "lines": 22,
       "file": "docs/ledgers/ots/terrachain_mississippi-st-joseph_observations.22.ots",
@@ -2237,6 +2387,12 @@
       "lines": 161,
       "file": "docs/ledgers/ots/terrachain_platte-louisville_daily-record.161.ots",
       "height": 982082
+    },
+    {
+      "label": "terrachain:platte-louisville:daily-record",
+      "lines": 162,
+      "file": "docs/ledgers/ots/terrachain_platte-louisville_daily-record.162.ots",
+      "height": null
     },
     {
       "label": "terrachain:platte-louisville:observations",
