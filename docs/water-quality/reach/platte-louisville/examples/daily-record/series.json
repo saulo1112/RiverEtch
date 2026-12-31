@@ -732,11 +732,11 @@
  {
   "year": 2026,
   "recordId": "platte-louisville:daily-record:2026",
-  "file": "records/2026_20261230T050448Z.json",
-  "recordSha256": "5ffbf1bcb53e6ef8fa1799fc5df7d66164261ab007f742e47bc66a39973f5326",
-  "date": "2026-12-28",
-  "fetchedUtc": "2026-12-30T05:04:48+00:00",
-  "records": 70,
-  "days": 362
+  "file": "records/2026_20261231T000821Z.json",
+  "recordSha256": "4d3e65a2bfd6f5e2007ad2a8eec3e4cdd5fa562e2bf1b94650dd87281d40f2c9",
+  "date": "2026-12-29",
+  "fetchedUtc": "2026-12-31T00:08:21+00:00",
+  "records": 71,
+  "days": 363
  }
 ]

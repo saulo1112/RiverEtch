@@ -182,11 +182,11 @@
  {
   "year": 2026,
   "recordId": "mississippi-st-joseph:daily-record:2026",
-  "file": "records/2026_20261230T052511Z.json",
-  "recordSha256": "08ceb8951f5c41191ef71962f1c6083569e2670e01c46b2d918f2ee9e96a6096",
-  "date": "2026-12-28",
-  "fetchedUtc": "2026-12-30T05:25:11+00:00",
-  "records": 69,
-  "days": 359
+  "file": "records/2026_20261231T003719Z.json",
+  "recordSha256": "dac53a05dfc8e3209c71eecbaacf84875b993eda02b60806bdf5fa6d33b01f0c",
+  "date": "2026-12-29",
+  "fetchedUtc": "2026-12-31T00:37:19+00:00",
+  "records": 70,
+  "days": 360
  }
 ]
