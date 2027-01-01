@@ -5736,5 +5736,62 @@
         "fnuClass": "under_30"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "sceneId": "firat-birecik:sentinel-2b_2027-01-01_R078",
+    "file": "records/2027-01-01_sentinel-2b_2027-01-01_R078.json",
+    "recordSha256": "cf5fd67e2c56ea6130e0c4b5c61d26961740c1390c93f9fbcbc946ee3942bb4d",
+    "indices": {
+      "ndti": {
+        "upstream": -0.9545,
+        "downstream": -0.4612,
+        "reach": -0.7079,
+        "delta": 0.4933,
+        "zScore": {
+          "rule": "D0",
+          "upstream": -2.08,
+          "downstream": 0.1,
+          "delta": 5.55
+        }
+      },
+      "nirRed": {
+        "upstream": 1.3333,
+        "downstream": 1.5122,
+        "reach": 1.4228,
+        "delta": 0.1789,
+        "zScore": {
+          "rule": "D0",
+          "upstream": 1.71,
+          "downstream": 1.7,
+          "delta": 1.49
+        }
+      }
+    },
+    "verdict": {
+      "rule": "D0",
+      "threshold": 3.0,
+      "anomalous": true,
+      "signals": [
+        "delta"
+      ]
+    },
+    "rain": {
+      "point": false,
+      "catchment": null,
+      "union": "unknown"
+    },
+    "estimates": [
+      {
+        "target": "turbidity",
+        "unit": "FNU",
+        "level": "unvalidated",
+        "value": 1.27,
+        "interval": null,
+        "relativeClass": null,
+        "abstainReason": null,
+        "fnuClass": "under_30"
+      }
+    ]
   }
 ]
