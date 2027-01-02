@@ -8,7 +8,7 @@
     "modelled": true
   },
   "source": "GloFAS v4 river discharge (Global Flood Awareness System, Copernicus Emergency Management Service), through the Open-Meteo flood API: modelled, not measured",
-  "through": "2026-12-31",
+  "through": "2027-01-01",
   "rules": {
     "coverage": 0.9,
     "lowWindowDays": 7,
@@ -22,7 +22,7 @@
   "discharge": {
     "unit": "m³/s",
     "first": "1997-01-01",
-    "rankedYears": 29,
+    "rankedYears": 30,
     "years": [
       {
         "year": 1997,
@@ -34,7 +34,7 @@
         "peakDay": "1997-04-08",
         "low7": 406.4,
         "low7Day": "1997-07-24",
-        "peakRank": 15,
+        "peakRank": 16,
         "low7Rank": null
       },
       {
@@ -47,7 +47,7 @@
         "peakDay": "1998-03-28",
         "low7": 406.4,
         "low7Day": "1998-08-09",
-        "peakRank": 14,
+        "peakRank": 15,
         "low7Rank": null
       },
       {
@@ -73,7 +73,7 @@
         "peakDay": "2000-04-06",
         "low7": 403.6,
         "low7Day": "2000-07-08",
-        "peakRank": 29,
+        "peakRank": 30,
         "low7Rank": null
       },
       {
@@ -86,7 +86,7 @@
         "peakDay": "2001-12-03",
         "low7": 404.2,
         "low7Day": "2001-07-12",
-        "peakRank": 24,
+        "peakRank": 25,
         "low7Rank": null
       },
       {
@@ -99,7 +99,7 @@
         "peakDay": "2002-01-02",
         "low7": 402.7,
         "low7Day": "2002-08-02",
-        "peakRank": 20,
+        "peakRank": 21,
         "low7Rank": null
       },
       {
@@ -112,7 +112,7 @@
         "peakDay": "2003-03-25",
         "low7": 404.0,
         "low7Day": "2003-08-07",
-        "peakRank": 12,
+        "peakRank": 13,
         "low7Rank": null
       },
       {
@@ -125,7 +125,7 @@
         "peakDay": "2004-11-21",
         "low7": 404.0,
         "low7Day": "2004-07-11",
-        "peakRank": 15,
+        "peakRank": 16,
         "low7Rank": null
       },
       {
@@ -138,7 +138,7 @@
         "peakDay": "2005-03-03",
         "low7": 404.9,
         "low7Day": "2005-07-13",
-        "peakRank": 26,
+        "peakRank": 27,
         "low7Rank": null
       },
       {
@@ -164,7 +164,7 @@
         "peakDay": "2007-02-06",
         "low7": 404.2,
         "low7Day": "2007-07-19",
-        "peakRank": 12,
+        "peakRank": 13,
         "low7Rank": null
       },
       {
@@ -177,7 +177,7 @@
         "peakDay": "2008-01-29",
         "low7": 404.6,
         "low7Day": "2008-06-23",
-        "peakRank": 18,
+        "peakRank": 19,
         "low7Rank": null
       },
       {
@@ -190,7 +190,7 @@
         "peakDay": "2009-12-17",
         "low7": 404.2,
         "low7Day": "2009-08-03",
-        "peakRank": 25,
+        "peakRank": 26,
         "low7Rank": null
       },
       {
@@ -216,7 +216,7 @@
         "peakDay": "2011-04-25",
         "low7": 404.1,
         "low7Day": "2011-08-01",
-        "peakRank": 23,
+        "peakRank": 24,
         "low7Rank": null
       },
       {
@@ -242,7 +242,7 @@
         "peakDay": "2013-01-07",
         "low7": 404.1,
         "low7Day": "2013-07-15",
-        "peakRank": 19,
+        "peakRank": 20,
         "low7Rank": null
       },
       {
@@ -268,7 +268,7 @@
         "peakDay": "2015-01-06",
         "low7": 403.4,
         "low7Day": "2015-07-23",
-        "peakRank": 11,
+        "peakRank": 12,
         "low7Rank": null
       },
       {
@@ -281,7 +281,7 @@
         "peakDay": "2016-01-07",
         "low7": 404.5,
         "low7Day": "2016-08-03",
-        "peakRank": 27,
+        "peakRank": 28,
         "low7Rank": null
       },
       {
@@ -294,7 +294,7 @@
         "peakDay": "2017-04-13",
         "low7": 403.0,
         "low7Day": "2017-07-16",
-        "peakRank": 15,
+        "peakRank": 16,
         "low7Rank": null
       },
       {
@@ -346,7 +346,7 @@
         "peakDay": "2021-03-24",
         "low7": 404.4,
         "low7Day": "2021-07-24",
-        "peakRank": 21,
+        "peakRank": 22,
         "low7Rank": null
       },
       {
@@ -359,7 +359,7 @@
         "peakDay": "2022-03-03",
         "low7": 404.5,
         "low7Day": "2022-07-25",
-        "peakRank": 22,
+        "peakRank": 23,
         "low7Rank": null
       },
       {
@@ -398,25 +398,38 @@
         "peakDay": "2025-03-31",
         "low7": 403.7,
         "low7Day": "2025-08-17",
-        "peakRank": 28,
+        "peakRank": 29,
         "low7Rank": null
       },
       {
         "year": 2026,
         "days": 365,
-        "complete": false,
-        "toDate": true,
+        "complete": true,
+        "toDate": false,
         "provisional": false,
         "peak": 2431.2,
         "peakDay": "2026-05-05",
         "low7": 197.2,
         "low7Day": "2026-12-28",
+        "peakRank": 11,
+        "low7Rank": null
+      },
+      {
+        "year": 2027,
+        "days": 1,
+        "complete": false,
+        "toDate": true,
+        "provisional": false,
+        "peak": 428.5,
+        "peakDay": "2027-01-01",
+        "low7": null,
+        "low7Day": null,
         "peakRank": null,
         "low7Rank": null
       }
     ],
     "lowsRanked": false,
-    "lowsNote": "The model's 7-day low stays between 402.7 and 406.4 m³/s in every complete year, so the years are not ranked by it (decided after seeing the record).",
+    "lowsNote": "The model's 7-day low stays between 197.2 and 406.4 m³/s in every complete year, so the years are not ranked by it (decided after seeing the record).",
     "typical": {
       "first": 1997,
       "last": 2025,
@@ -1528,10 +1541,10 @@
       ]
     },
     "latest": {
-      "day": "2026-12-31",
-      "value": 406.4,
+      "day": "2027-01-01",
+      "value": 428.5,
       "provisional": false,
-      "higherShare": 1.0,
+      "higherShare": 0.59,
       "values": 203
     }
   },

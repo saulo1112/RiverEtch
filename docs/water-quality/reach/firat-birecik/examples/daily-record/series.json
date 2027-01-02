@@ -298,5 +298,15 @@
   "fetchedUtc": "2027-01-01T06:31:58+00:00",
   "records": 71,
   "days": 365
+ },
+ {
+  "year": 2027,
+  "recordId": "firat-birecik:daily-record:2027",
+  "file": "records/2027_20270102T053629Z.json",
+  "recordSha256": "f442b68df19a5f21fb71f71ade22af018aa0117492d4560ecda4f2260e3a062e",
+  "date": "2027-01-01",
+  "fetchedUtc": "2027-01-02T05:36:29+00:00",
+  "records": 1,
+  "days": 1
  }
 ]
